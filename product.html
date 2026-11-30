@@ -1994,7 +1994,7 @@
       }
 
       grid.innerHTML = selected.map(item => {
-        const primary = item.images && item.images.length > 0 ? item.images[0] : "assets/package-love-you.png';
+        const primary = item.images && item.images.length > 0 ? item.images[0] : 'assets/package-love-you.png';
         const secondary = item.images && item.images.length > 1 ? item.images[1] : primary;
         const discountBadge = item.discount_pct ? `<span class="heirloom-card-disc">${item.discount_pct}% OFF</span>` : '';
         const compareHtml = item.compare_at ? `<span class="heirloom-card-compare">&#8377; ${item.compare_at.toLocaleString('en-IN')}</span>` : '';
@@ -2002,12 +2002,12 @@
         return `
           <div class="heirloom-card">
             <div class="heirloom-card-media">
-              <a href="${item.url}"></a>
+              <a href="product.html?handle=${item.handle}"></a>
               <img class="primary" src="${primary}" alt="${item.title}" loading="lazy">
             </div>
             <div class="heirloom-card-content">
               <div class="heirloom-card-brand">SARLAXMI DEMI-FINE</div>
-              <a class="heirloom-card-title" href="${item.url}">${item.title}</a>
+              <a class="heirloom-card-title" href="product.html?handle=${item.handle}">${item.title}</a>
               <div class="heirloom-card-price-row">
                 <span class="heirloom-card-price">&#8377; ${item.price.toLocaleString('en-IN')}</span>
                 ${compareHtml}

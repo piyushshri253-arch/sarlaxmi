@@ -1515,14 +1515,14 @@
             <button class="heirloom-card-wishlist" type="button" aria-label="Add to Wishlist" onclick="toggleWishlist(this, '${p.title}')">
               <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" stroke-width="2"></path></svg>
             </button>
-            <a href="${p.url}">
+            <a href="product.html?handle=${p.handle}">
               <img class="heirloom-card-img primary" src="${p.img1}" alt="${p.title}" loading="lazy">
               ${p.img2 ? `<img class="heirloom-card-img secondary" src="${p.img2}" alt="${p.title} Alternate" loading="lazy">` : ''}
             </a>
           </div>
           <div class="heirloom-card-body">
             <div class="heirloom-card-category">SARLAXMI DEMI-FINE</div>
-            <a href="${p.url}" class="heirloom-card-title" title="${p.title}">${p.title}</a>
+            <a href="product.html?handle=${p.handle}" class="heirloom-card-title" title="${p.title}">${p.title}</a>
             <div class="heirloom-card-price-row">
               <span class="heirloom-card-price">&#8377; ${p.price.toLocaleString('en-IN')}</span>
               ${p.compare_at ? `<span class="heirloom-card-compare">&#8377; ${p.compare_at.toLocaleString('en-IN')}</span>` : ''}

@@ -5697,7 +5697,7 @@
           : '';
 
         return `
-          <div class="sarlaxmi-lux-card" style="--i: ${idx}; cursor: pointer;" onclick="window.location.href='${p.url}'">
+          <div class="sarlaxmi-lux-card" style="--i: ${idx}; cursor: pointer;" onclick="window.location.href="product.html?handle=${p.handle}"">
             <div class="sarlaxmi-card-media">
               <span class="sarlaxmi-card-badge">${discountPercent}% OFF</span>
               <span class="sarlaxmi-card-intent-badge">${p.intent}</span>
@@ -5719,7 +5719,7 @@
 
             <div class="sarlaxmi-card-body">
               <div class="sarlaxmi-card-brand-tag">● SARLAXMI SACRED</div>
-              <a href="${p.url}" class="sarlaxmi-card-title" title="${p.title}">${p.title}</a>
+              <a href="product.html?handle=${p.handle}" class="sarlaxmi-card-title" title="${p.title}">${p.title}</a>
 
               <div class="sarlaxmi-card-price-row">
                 <span class="sarlaxmi-card-price-current">&#8377; ${p.price.toLocaleString('en-IN')}</span>
@@ -5871,12 +5871,12 @@
         window.switchVrTab('earrings');
         const leftEl = document.getElementById('vrEarringLeft');
         const rightEl = document.getElementById('vrEarringRight');
-        if (leftEl) leftEl.src = "assets/vr_earring_left.png';
-        if (rightEl) rightEl.src = "assets/vr_earring_right.png';
+        if (leftEl) leftEl.src = 'assets/vr_earring_left.png';
+        if (rightEl) rightEl.src = 'assets/vr_earring_right.png';
       } else {
         window.switchVrTab('necklace');
         if (vrJewelleryImg) {
-          vrJewelleryImg.src = "assets/vr_roselle_necklace.png';
+          vrJewelleryImg.src = 'assets/vr_roselle_necklace.png';
         }
       }
 

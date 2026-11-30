@@ -1696,7 +1696,7 @@
           `<img src="${p.img2}" alt="${p.title}" class="workwear-card-img-secondary" loading="lazy">` : '';
 
         return `
-          <div class="workwear-card" data-id="${p.id}" onclick="window.location.href='${p.url}'">
+          <div class="workwear-card" data-id="${p.id}" onclick="window.location.href="product.html?handle=${p.handle}"">
             <div class="workwear-card-media">
               ${badgeHTML}
               <button type="button" class="workwear-card-heart" onclick="event.stopPropagation(); toggleWishlist(this, '${cleanTitle}')" aria-label="Save to Wishlist">
@@ -1708,7 +1708,7 @@
 
             <div class="workwear-card-body">
               <div class="workwear-card-brand">SARLAXMI DEMI-FINE</div>
-              <a href="${p.url}" class="workwear-card-title" title="${p.title}">${p.title}</a>
+              <a href="product.html?handle=${p.handle}" class="workwear-card-title" title="${p.title}">${p.title}</a>
               
               <div class="workwear-card-price-row">
                 <span class="workwear-card-price">&#8377; ${p.price.toLocaleString('en-IN')}</span>

@@ -1717,7 +1717,7 @@
           `<img src="${p.img2}" alt="${p.title}" class="baddie-card-img-secondary" loading="lazy">` : '';
 
         return `
-          <div class="baddie-card" data-id="${p.id}" onclick="window.location.href='${p.url}'">
+          <div class="baddie-card" data-id="${p.id}" onclick="window.location.href="product.html?handle=${p.handle}"">
             <div class="baddie-card-media">
               ${badgeHTML}
               <button type="button" class="baddie-card-heart" onclick="event.stopPropagation(); toggleWishlist(this, '${cleanTitle}')" aria-label="Save to Wishlist">
@@ -1729,7 +1729,7 @@
 
             <div class="baddie-card-body">
               <div class="baddie-card-brand">SARLAXMI DEMI-FINE</div>
-              <a href="${p.url}" class="baddie-card-title" title="${p.title}">${p.title}</a>
+              <a href="product.html?handle=${p.handle}" class="baddie-card-title" title="${p.title}">${p.title}</a>
               
               <div class="baddie-card-price-row">
                 <span class="baddie-card-price">&#8377; ${p.price.toLocaleString('en-IN')}</span>
