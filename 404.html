@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>SarLaxmi 18K Real Gold Jewellery - Loading...</title>
+  <script>
+    (function() {
+      var pathname = window.location.pathname;
+      // Extract repo name if on GitHub Pages
+      var parts = pathname.split('/').filter(Boolean);
+      var isGitHub = window.location.hostname.endsWith('github.io');
+      var repoPrefix = isGitHub && parts.length > 0 ? '/' + parts[0] + '/' : '/';
+      
+      // Clean path
+      var relativePath = pathname;
+      if (isGitHub && parts.length > 0 && pathname.startsWith('/' + parts[0])) {
+        relativePath = pathname.slice(parts[0].length + 1);
+      }
+      relativePath = relativePath.replace(/^\/+/, '').replace(/\/+$/, '');
+
+      var target = 'index.html';
+      if (!relativePath || relativePath === 'index') {
+        target = 'index.html';
+      } else if (relativePath === 'cart') {
+        target = 'cart.html';
+      } else if (relativePath === 'about') {
+        target = 'about.html';
+      } else if (relativePath === 'contact') {
+        target = 'contact.html';
+      } else if (relativePath === 'policy') {
+        target = 'policy.html';
+      } else if (relativePath === 'collections/the-heirloom' || relativePath === 'the-heirloom') {
+        target = 'the-heirloom.html';
+      } else if (relativePath === 'collections/the-baddie' || relativePath === 'the-baddie') {
+        target = 'the-baddie.html';
+      } else if (relativePath === 'collections/trendy-workwear' || relativePath === 'trendy-workwear') {
+        target = 'trendy-workwear.html';
+      } else if (relativePath === 'collections/gifting' || relativePath === 'gifting') {
+        target = 'gifting.html';
+      } else if (relativePath === 'collections/lucky-and-spiritual' || relativePath === 'lucky-and-spiritual') {
+        target = 'lucky-and-spiritual.html';
+      } else if (relativePath === 'collections/self-love' || relativePath === 'self-love') {
+        target = 'self-love.html';
+      } else if (relativePath === 'collections/packages' || relativePath === 'packages') {
+        target = 'packages.html';
+      } else if (relativePath.startsWith('products/')) {
+        var handle = relativePath.split('/')[1] || '';
+        target = 'product.html?handle=' + encodeURIComponent(handle);
+      } else if (relativePath.startsWith('collections/')) {
+        var col = relativePath.split('/')[1] || 'all';
+        target = 'collection.html?collection=' + encodeURIComponent(col);
+      }
+
+      window.location.replace(repoPrefix + target + window.location.search + window.location.hash);
+    })();
+  </script>
+  <style>
+    body { font-family: sans-serif; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; background: #FCFAF6; color: #7A1818; }
+  </style>
+</head>
+<body>
+  <p>Loading SarLaxmi 18K Real Gold Store...</p>
+</body>
+</html>

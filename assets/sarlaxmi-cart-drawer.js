@@ -324,7 +324,7 @@
         '.sarlaxmi-icon-btn[title*="Bag"]',
         '.header__icon--cart',
         'a[href*="/checkout"]',
-        'a[href*="/cart"]',
+        'a[href*="cart.html"]',
         'a[aria-label="Shopping Cart"]',
         'a[aria-label="Shopping Bag"]',
         '.sarlaxmi-cart-count',
@@ -387,7 +387,7 @@
             price: 1199,
             compare_at: 1499,
             img: 'https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_7728d204-410c-42a8-8d87-3e1a4eedbab2.jpg?v=1774924520',
-            url: '/products/double-layered-heart-bracelet',
+            url: 'product.html?handle=double-layered-heart-bracelet',
             qty: savedCount
           }
         ]);
