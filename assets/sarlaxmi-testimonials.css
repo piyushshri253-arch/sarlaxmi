@@ -1,0 +1,168 @@
+/* Sarlaxmi Customer Reviews - Tanishq Testimonials Grid */
+.sarlaxmi-reviews {
+  background-color: #FAF6F2;
+  position: relative;
+  overflow: hidden;
+}
+
+.sarlaxmi-reviews__header {
+  margin-bottom: 4rem;
+}
+
+.sarlaxmi-reviews__eyebrow {
+  display: inline-block;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #701424;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.sarlaxmi-reviews__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  color: #120306;
+  font-weight: 600;
+  margin: 0 0 1rem;
+  line-height: 1.2;
+}
+
+.sarlaxmi-reviews__subtitle {
+  font-size: 1.45rem;
+  color: #666666;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.sarlaxmi-reviews__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.5rem;
+  gap: 1.5rem;
+}
+
+.sarlaxmi-reviews__divider::before,
+.sarlaxmi-reviews__divider::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #C69A57, transparent);
+}
+
+/* 4-Column Review Grid */
+.sarlaxmi-reviews__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5rem;
+}
+
+@media screen and (max-width: 1024px) {
+  .sarlaxmi-reviews__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .sarlaxmi-reviews__grid {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+}
+
+.sarlaxmi-review-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(198, 154, 87, 0.3);
+  border-radius: 12px;
+  padding: 3rem 2.4rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+.sarlaxmi-review-card:hover {
+  transform: translateY(-6px);
+  border-color: #701424;
+  box-shadow: 0 16px 36px rgba(112, 20, 36, 0.12);
+}
+
+.sarlaxmi-review-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.6rem;
+}
+
+.sarlaxmi-review-card__rating {
+  color: #C69A57;
+  font-size: 1.4rem;
+  letter-spacing: 0.15em;
+}
+
+.sarlaxmi-review-card__verified {
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #27ae60;
+  background: rgba(39, 174, 96, 0.1);
+  padding: 0.25rem 0.7rem;
+  border-radius: 20px;
+}
+
+.sarlaxmi-review-card__text {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 1.5rem;
+  line-height: 1.6;
+  color: #333333;
+  margin: 0 0 2.5rem;
+  flex-grow: 1;
+}
+
+.sarlaxmi-review-card__author {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  border-top: 1px solid rgba(198, 154, 87, 0.2);
+  padding-top: 1.6rem;
+}
+
+.sarlaxmi-review-card__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #701424 0%, #A31D36 100%);
+  color: #FAF6F2;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #C69A57;
+  flex-shrink: 0;
+}
+
+.sarlaxmi-review-card__details {
+  display: flex;
+  flex-direction: column;
+}
+
+.sarlaxmi-review-card__name {
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #120306;
+  margin: 0 0 0.2rem;
+}
+
+.sarlaxmi-review-card__location {
+  font-size: 1.1rem;
+  color: #888888;
+}

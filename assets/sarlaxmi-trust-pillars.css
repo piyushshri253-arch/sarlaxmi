@@ -1,0 +1,137 @@
+/**
+ * Sarlaxmi Advantage (CaratLane Advantage 4-Card Trust Section)
+ */
+
+.sarlaxmi-advantage {
+  background: #FAF6F2;
+  position: relative;
+  overflow: hidden;
+}
+
+.sarlaxmi-advantage__header {
+  margin-bottom: 2.8rem;
+}
+
+.sarlaxmi-advantage__eyebrow {
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #701424;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.sarlaxmi-advantage__title {
+  font-family: 'Century Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(2rem, 2.6vw, 3rem);
+  font-weight: 700;
+  color: #120306;
+  margin: 0 0 0.6rem;
+  letter-spacing: -0.01em;
+}
+
+.sarlaxmi-advantage__subtitle {
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.2rem;
+  color: #666666;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.45;
+}
+
+.sarlaxmi-advantage__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.6rem;
+  width: 100%;
+}
+
+.sarlaxmi-advantage__card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 2.2rem 1.6rem;
+  border: 1px solid rgba(198, 154, 87, 0.22);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.8rem;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.sarlaxmi-advantage__card:hover {
+  transform: translateY(-6px);
+  border-color: #701424;
+  box-shadow: 0 14px 32px rgba(112, 20, 36, 0.12);
+}
+
+.sarlaxmi-advantage__icon-wrap {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #FDF4F5;
+  border: 1.5px solid rgba(112, 20, 36, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.4rem;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.sarlaxmi-advantage__card:hover .sarlaxmi-advantage__icon-wrap {
+  transform: scale(1.1);
+  background: #F9ECEE;
+}
+
+.sarlaxmi-advantage__card-title {
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #120306;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.sarlaxmi-advantage__card-desc {
+  font-size: 1.1rem;
+  color: #666666;
+  line-height: 1.5;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.sarlaxmi-advantage__pill {
+  display: inline-block;
+  background: #FBF7F0;
+  color: #701424;
+  border: 1px solid rgba(198, 154, 87, 0.35);
+  border-radius: 999px;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.4rem 1.1rem;
+  margin-top: 0.5rem;
+}
+
+/* Responsive */
+@media screen and (max-width: 989px) {
+  .sarlaxmi-advantage__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.4rem;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .sarlaxmi-advantage__grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .sarlaxmi-advantage__card {
+    padding: 1.8rem 1.4rem;
+  }
+}

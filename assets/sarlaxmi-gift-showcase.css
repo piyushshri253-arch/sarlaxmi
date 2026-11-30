@@ -1,0 +1,326 @@
+/* Sarlaxmi Curated Emotion Gift Showcase */
+.sarlaxmi-gift {
+  background: linear-gradient(180deg, #FAF6F2 0%, #F5EFEB 100%);
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(198, 154, 87, 0.2);
+  border-bottom: 1px solid rgba(198, 154, 87, 0.2);
+}
+
+.sarlaxmi-gift__header {
+  margin-bottom: 4rem;
+}
+
+.sarlaxmi-gift__eyebrow {
+  display: inline-block;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #701424;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.sarlaxmi-gift__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  color: #120306;
+  font-weight: 600;
+  margin: 0 0 1rem;
+  line-height: 1.2;
+}
+
+.sarlaxmi-gift__subtitle {
+  font-size: 1.45rem;
+  color: #555555;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.sarlaxmi-gift__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.5rem;
+  gap: 1.5rem;
+}
+
+.sarlaxmi-gift__divider::before,
+.sarlaxmi-gift__divider::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #C69A57, transparent);
+}
+
+/* Layout */
+.sarlaxmi-gift__layout {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+/* 4-Column Gift Grid */
+.sarlaxmi-gift__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5rem;
+}
+
+@media screen and (max-width: 1024px) {
+  .sarlaxmi-gift__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .sarlaxmi-gift__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.sarlaxmi-gift-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(198, 154, 87, 0.35);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 8px 24px rgba(112, 20, 36, 0.06);
+}
+
+.sarlaxmi-gift-card:hover {
+  transform: translateY(-8px);
+  border-color: #701424;
+  box-shadow: 0 16px 36px rgba(112, 20, 36, 0.16);
+}
+
+.sarlaxmi-gift-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: #FAF6F2;
+}
+
+.sarlaxmi-gift-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sarlaxmi-gift-card:hover .sarlaxmi-gift-card__img {
+  transform: scale(1.08);
+}
+
+.sarlaxmi-gift-card__emotion-badge {
+  position: absolute;
+  top: 1.2rem;
+  left: 1.2rem;
+  background: #701424;
+  color: #FAF6F2;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  padding: 0.35rem 0.9rem;
+  border-radius: 20px;
+  border: 1px solid #C69A57;
+  box-shadow: 0 4px 10px rgba(112, 20, 36, 0.3);
+}
+
+.sarlaxmi-gift-card__body {
+  padding: 2rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.sarlaxmi-gift-card__includes {
+  display: block;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #C69A57;
+  margin-bottom: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sarlaxmi-gift-card__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #120306;
+  margin: 0 0 0.8rem;
+  line-height: 1.25;
+}
+
+.sarlaxmi-gift-card__desc {
+  font-size: 1.3rem;
+  color: #666666;
+  line-height: 1.5;
+  margin: 0 0 1.5rem;
+}
+
+.sarlaxmi-gift-card__pricing {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  margin-bottom: 1.8rem;
+  margin-top: auto;
+}
+
+.sarlaxmi-gift-card__price {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #701424;
+}
+
+.sarlaxmi-gift-card__compare {
+  font-size: 1.3rem;
+  color: #999999;
+  text-decoration: line-through;
+}
+
+.sarlaxmi-gift-card__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  background: linear-gradient(135deg, #701424 0%, #8E1B30 100%);
+  color: #FAF6F2;
+  border: 1px solid #C69A57;
+  text-decoration: none;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 1.1rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(112, 20, 36, 0.2);
+}
+
+.sarlaxmi-gift-card__cta:hover {
+  background: #C69A57;
+  color: #120306;
+  border-color: #FAF6F2;
+  box-shadow: 0 6px 20px rgba(198, 154, 87, 0.4);
+}
+
+/* Builder Spotlight Banner */
+.sarlaxmi-gift__builder-banner {
+  background: radial-gradient(circle at 80% 50%, rgba(198, 154, 87, 0.18) 0%, transparent 60%), #120306;
+  border: 1px solid #C69A57;
+  border-radius: 16px;
+  padding: 4.5rem 4rem;
+  color: #FAF6F2;
+  box-shadow: 0 16px 40px rgba(18, 3, 6, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+@media screen and (max-width: 767px) {
+  .sarlaxmi-gift__builder-banner {
+    padding: 3rem 2rem;
+  }
+}
+
+.sarlaxmi-gift__builder-tag {
+  display: inline-block;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.25em;
+  color: #C69A57;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.sarlaxmi-gift__builder-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.4rem, 3.6vw, 3.6rem);
+  font-weight: 500;
+  margin: 0 0 1.2rem;
+  color: #FAF6F2;
+}
+
+.sarlaxmi-gift__builder-text {
+  font-size: 1.45rem;
+  color: rgba(250, 246, 242, 0.85);
+  max-width: 750px;
+  line-height: 1.6;
+  margin: 0 0 2.5rem;
+}
+
+.sarlaxmi-gift__builder-steps {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.sarlaxmi-gift__step {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(250, 246, 242, 0.08);
+  padding: 0.8rem 1.6rem;
+  border-radius: 30px;
+  border: 1px solid rgba(198, 154, 87, 0.4);
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.sarlaxmi-gift__step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #C69A57;
+  color: #120306;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 800;
+}
+
+.sarlaxmi-gift__step-arrow {
+  color: #C69A57;
+  font-size: 1.5rem;
+}
+
+.sarlaxmi-gift__builder-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
+  background: linear-gradient(135deg, #C69A57 0%, #D4AF37 100%);
+  color: #120306;
+  text-decoration: none;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 1.3rem 3rem;
+  border-radius: 40px;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(198, 154, 87, 0.35);
+}
+
+.sarlaxmi-gift__builder-btn:hover {
+  background: #FAF6F2;
+  color: #701424;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(250, 246, 242, 0.3);
+}

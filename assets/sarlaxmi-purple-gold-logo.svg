@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 48" width="210" height="42" fill="none">
+  <!-- Luxurious Gold Floral / Starburst Emblem -->
+  <g transform="translate(4, 3)">
+    <!-- Central Ring -->
+    <circle cx="21" cy="21" r="4.5" stroke="#C69A57" stroke-width="1.8" fill="#FAF5FF"/>
+    <circle cx="21" cy="21" r="2.2" fill="#4F3267"/>
+    
+    <!-- 8 Symmetrical Petals in Elegant Gold -->
+    <!-- North & South -->
+    <path d="M21 16.5 C18 10.5, 18 5, 21 1.5 C24 5, 24 10.5, 21 16.5 Z" stroke="#C69A57" stroke-width="1.6" fill="#FFFBF5"/>
+    <path d="M21 25.5 C18 31.5, 18 37, 21 40.5 C24 37, 24 31.5, 21 25.5 Z" stroke="#C69A57" stroke-width="1.6" fill="#FFFBF5"/>
+    
+    <!-- East & West -->
+    <path d="M25.5 21 C31.5 18, 37 18, 40.5 21 C37 24, 31.5 24, 25.5 21 Z" stroke="#C69A57" stroke-width="1.6" fill="#FFFBF5"/>
+    <path d="M16.5 21 C10.5 18, 5 18, 1.5 21 C5 24, 10.5 24, 16.5 21 Z" stroke="#C69A57" stroke-width="1.6" fill="#FFFBF5"/>
+    
+    <!-- Diagonals -->
+    <path d="M24.2 17.8 C29.5 13.5, 33.5 9.5, 35.5 7 C32.5 9, 28.5 13, 24.2 17.8 Z" stroke="#C69A57" stroke-width="1.4" fill="#FFFBF5"/>
+    <path d="M17.8 24.2 C12.5 28.5, 8.5 32.5, 6.5 35 C9.5 33, 13.5 29, 17.8 24.2 Z" stroke="#C69A57" stroke-width="1.4" fill="#FFFBF5"/>
+    <path d="M24.2 24.2 C29.5 28.5, 33.5 32.5, 35.5 35 C32.5 33, 28.5 29, 24.2 24.2 Z" stroke="#C69A57" stroke-width="1.4" fill="#FFFBF5"/>
+    <path d="M17.8 17.8 C12.5 13.5, 8.5 9.5, 6.5 7 C9.5 9, 13.5 13, 17.8 17.8 Z" stroke="#C69A57" stroke-width="1.4" fill="#FFFBF5"/>
+  </g>
+
+  <!-- SARLAXMI Brand Wordmark in CaratLane Purple Theme -->
+  <text x="56" y="27" 
+        font-family="'Figtree', 'Inter', sans-serif" 
+        font-size="20" 
+        font-weight="800" 
+        letter-spacing="0.14em" 
+        fill="#4F3267">
+    SARLAXMI
+  </text>
+  
+  <text x="57" y="39" 
+        font-family="'Figtree', 'Inter', sans-serif" 
+        font-size="8" 
+        font-weight="700" 
+        letter-spacing="0.42em" 
+        fill="#C69A57">
+    JEWELLERY
+  </text>
+</svg>

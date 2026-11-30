@@ -1,0 +1,2536 @@
+<!doctype html>
+<html class="js" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, height=device-height, minimum-scale=1.0">
+  <link rel="canonical" href="http://127.0.0.1:9292/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Cinzel:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <title>Sarlaxmi Jewellery – Handcrafted 18K Real Gold & Waterproof Demi-Fine Jewellery</title>
+  <meta name="description" content="Discover 100% Certified 18K Real Gold, Waterproof, Anti-Tarnish Demi-Fine & Solitaire Jewellery handcrafted for daily elegance.">
+
+  <!-- Core Theme & Component Stylesheets -->
+  <link rel="stylesheet" href="/assets/base.css">
+  <link rel="stylesheet" href="/assets/component-list-menu.css">
+  <link rel="stylesheet" href="/assets/component-search.css">
+  <link rel="stylesheet" href="/assets/component-mega-menu.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-hero-slider.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-spotlight-carousel.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-campaign-duo.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-trust-pillars.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-bento-grid.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-featured-collections.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-budget-picks.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-store-locator.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-testimonials.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-newsletter.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-footer.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-offer-popup.css">
+
+  <script src="/assets/sarlaxmi-hero-slider.js" defer="defer"></script>
+  <script src="/assets/sarlaxmi-spotlight-carousel.js" defer="defer"></script>
+  <script src="/assets/sarlaxmi-budget-picks.js" defer="defer"></script>
+  <script src="/assets/sarlaxmi-offer-popup.js" defer="defer"></script>
+
+  <style>
+
+    /* ---------------- CARATLANE EXACT THEME & TYPOGRAPHY ---------------- */
+    :root {
+      --cl-purple: #4F3267;
+      --cl-purple-dark: #371E4B;
+      --cl-purple-light: #6B3B8B;
+      --cl-violet: #8863FB;
+      --cl-pink: #DE57E5;
+      --cl-pink-badge: #FF3B77;
+      --cl-gold: #C69A57;
+      --cl-gold-bg: #FFF9EE;
+      --cl-gold-border: #E5C378;
+      --cl-border: #E5E0DA;
+      --cl-text-dark: #282524;
+      --cl-text-muted: #8C827A;
+      --font-body: 'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-heading: 'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-serif: 'Playfair Display', 'Cinzel', Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: var(--font-body) !important;
+    }
+
+    body {
+      font-family: var(--font-body) !important;
+      color: var(--cl-text-dark);
+      background-color: #FAF8F5;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Header Container */
+    .cl-header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: #FFFFFF;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+      width: 100%;
+    }
+
+    /* Row 1: Brand Logo, Search Bar, Utilities */
+    .cl-header-main {
+      background: #FFFFFF;
+      border-bottom: 1px solid #ECE8E4;
+      padding: 10px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      max-width: 1440px;
+      margin: 0 auto;
+      box-sizing: border-box;
+    }
+
+    .cl-brand-logo {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .cl-brand-logo img {
+      height: 42px;
+      width: auto;
+      display: block;
+    }
+
+    /* CaratLane Search Bar */
+    .cl-search-container {
+      flex: 1;
+      max-width: 480px;
+      margin: 0 16px;
+    }
+    .cl-search-form {
+      display: flex;
+      align-items: center;
+      border: 1.5px solid var(--cl-violet);
+      border-radius: 22px;
+      background: #FFFFFF;
+      height: 38px;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+    .cl-search-form:focus-within {
+      box-shadow: 0 0 0 3px rgba(136, 99, 251, 0.2);
+    }
+    .cl-search-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 0 16px;
+      font-family: var(--font-body) !important;
+      font-size: 13.5px;
+      color: var(--cl-text-dark);
+      outline: none;
+    }
+    .cl-search-input::placeholder {
+      color: var(--cl-text-muted);
+      font-weight: 400;
+    }
+    .cl-search-btn {
+      width: 44px;
+      height: 100%;
+      border: none;
+      background: linear-gradient(135deg, #9B51E0 0%, #8863FB 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .cl-search-btn:hover {
+      background: #7C3AED;
+    }
+
+    /* Utilities on Right */
+    .cl-utilities-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .cl-util-pill {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border: 1px solid var(--cl-border);
+      border-radius: 12px;
+      font-family: var(--font-body) !important;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--cl-text-dark);
+      text-decoration: none;
+      background: #FFFFFF;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .cl-util-pill:hover {
+      border-color: var(--cl-violet);
+      background: #FAF7FF;
+    }
+
+    .cl-util-pill--treasure {
+      background: #FAF5FF;
+      border-color: #E9D5FF;
+    }
+    .cl-pill-badge-new {
+      position: absolute;
+      top: -8px;
+      right: 12px;
+      background: var(--cl-pink-badge);
+      color: #FFFFFF;
+      font-size: 8.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 1px 6px;
+      border-radius: 6px;
+      line-height: 1.2;
+    }
+
+    .cl-util-pill--egold {
+      background: var(--cl-gold-bg);
+      border: 1.5px solid var(--cl-gold-border);
+      color: #8F6915;
+    }
+    .cl-egold-tag {
+      background: linear-gradient(135deg, #F59E0B, #D97706);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 800;
+      border-radius: 8px;
+      padding: 1px 5px;
+      letter-spacing: 0.02em;
+    }
+
+    .cl-pincode-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      line-height: 1.2;
+      cursor: pointer;
+      padding: 0 4px;
+      white-space: nowrap;
+    }
+    .cl-pincode-sub {
+      font-size: 9.5px;
+      color: var(--cl-text-muted);
+      font-weight: 500;
+    }
+    .cl-pincode-main {
+      font-size: 12px;
+      font-weight: 700;
+      color: #9B51E0;
+    }
+
+    .cl-country-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--cl-text-dark);
+      cursor: pointer;
+      background: #F5F2EE;
+      padding: 6px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+
+    .cl-profile-avatar {
+      width: 30px;
+      height: 30px;
+      border: 1.5px solid var(--cl-text-dark);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--cl-text-dark);
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .cl-profile-avatar:hover {
+      border-color: var(--cl-violet);
+      color: var(--cl-violet);
+    }
+
+    .cl-icon-btn {
+      color: var(--cl-text-dark);
+      text-decoration: none;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+    }
+    .cl-cart-badge {
+      position: absolute;
+      top: -3px;
+      right: -5px;
+      background: var(--cl-purple);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 700;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Row 2: Signature Purple Category Bar */
+    .cl-category-strip {
+      background: var(--cl-purple);
+      width: 100%;
+    }
+    .cl-category-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 42px;
+      box-sizing: border-box;
+    }
+    .cl-nav-list {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      height: 100%;
+    }
+    .cl-nav-item {
+      position: relative;
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+    .cl-nav-link {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: var(--font-body) !important;
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      padding: 0 6px;
+      height: 100%;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.15s ease;
+      white-space: nowrap;
+    }
+    .cl-nav-link:hover {
+      color: #F3E8FF;
+    }
+
+    /* Silver by Sarlaxmi Pink Highlight */
+    .cl-nav-item--shaya {
+      position: relative;
+    }
+    .cl-nav-item--shaya .cl-nav-link {
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .cl-nav-item--shaya::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 6px;
+      right: 6px;
+      height: 3.5px;
+      background: var(--cl-pink);
+      border-radius: 2px 2px 0 0;
+    }
+
+    /* Dropdown Mega Menus */
+    .cl-mega-menu {
+      left: 0 !important;
+      position: absolute;
+      top: 42px;
+      left: -100px;
+      background: #FFFFFF;
+      box-shadow: 0 16px 36px rgba(0,0,0,0.12);
+      border: 1px solid #EAD8C7;
+      border-radius: 0 0 12px 12px;
+      padding: 24px 32px;
+      width: 820px;
+      display: none;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+    .cl-nav-item:hover .cl-mega-menu {
+      left: 0 !important;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr) 220px;
+      gap: 24px;
+    }
+    .cl-mega-col h4 {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--cl-purple);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 0 0 14px 0;
+      border-bottom: 1.5px solid #F3E8FF;
+      padding-bottom: 6px;
+    }
+    .cl-mega-col ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .cl-mega-col a {
+      color: #4A4A4A;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .cl-mega-col a:hover {
+      color: var(--cl-purple);
+      transform: translateX(3px);
+      display: inline-block;
+    }
+    .cl-mega-promo {
+      background: #FAF5FF;
+      border: 1px solid #E9D5FF;
+      border-radius: 8px;
+      padding: 14px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .cl-mega-promo img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .cl-mega-promo p {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--cl-purple);
+      margin: 0 0 6px 0;
+    }
+    .cl-mega-promo a {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--cl-pink);
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+    /* Floating WhatsApp/Call Support Widget on Bottom Right */
+    .cl-floating-support-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #7C3AED;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(124, 58, 237, 0.45);
+      z-index: 99999;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cl-floating-support-btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 8px 24px rgba(124, 58, 237, 0.6);
+    }
+
+    /* Golden Sale Friday Slide */
+    .cl-golden-sale-card {
+      width: 100%;
+      height: 100%;
+      min-height: clamp(480px, 50vw, 600px);
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+      background: #2B0311;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cl-golden-sale-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+    .cl-golden-sale-overlay-link {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+    }
+    .cl-golden-sale-bg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Update theme accents */
+    .sarlaxmi-assurance-docked__item.is-active,
+    .sarlaxmi-pill-btn,
+    .sarlaxmi-spotlight__tab.is-active {
+      background: var(--cl-purple) !important;
+      border-color: var(--cl-purple) !important;
+      color: #FFFFFF !important;
+    }
+    .sarlaxmi-card-btn, .sarlaxmi-advantage-card__tag {
+      color: var(--cl-purple) !important;
+    }
+
+    :root {
+      --font-body-family: 'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-heading-family: 'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --color-wine: #701424;
+      --color-wine-dark: #4D0B16;
+      --color-gold: #C69A57;
+      --color-gold-bright: #D4AF37;
+      --color-bg-champagne: #FAF6F2;
+      --color-bg-soft: #FCFBF8;
+      --color-text-dark: #221528;
+      --color-text-muted: #665B6D;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-pill: 50px;
+    }
+
+    body {
+      font-family: var(--font-body-family);
+      color: var(--color-text-dark);
+      background-color: #FFFFFF;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading-family);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin: 0;
+    }
+
+    #MainContent {
+      display: block !important;
+      width: 100% !important;
+    }
+
+    .page-width {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 20px;
+      box-sizing: border-box;
+      width: 100%;
+    }
+
+    .sarlaxmi-hero-wrapper {
+      max-width: 1360px;
+      margin: 0 auto;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    /* Top Announcement Bar */
+    .sarlaxmi-top-bar {
+      background: #470814;
+      color: #FAF6F2;
+      text-align: center;
+      padding: 7px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    /* Utility sub-strip */
+    .sarlaxmi-sub-bar {
+      background: #5B0C1B;
+      color: #FAF6F2;
+      padding: 6px 32px;
+      font-size: 11.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .sarlaxmi-sub-bar-left, .sarlaxmi-sub-bar-right {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    .sarlaxmi-sub-bar a {
+      color: #FAF6F2;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Main Header Row */
+    .sarlaxmi-header-main {
+      background: #FFFFFF;
+      padding: 12px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .sarlaxmi-brand-logo {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+    .sarlaxmi-brand-logo img {
+      height: 38px;
+      width: auto;
+    }
+    .sarlaxmi-header-search {
+      flex: 1;
+      max-width: 440px;
+      position: relative;
+    }
+    .sarlaxmi-search-input-pill {
+      width: 100%;
+      height: 42px;
+      background: #FAF6F2;
+      border: 1px solid #EAD8C7;
+      border-radius: 50px;
+      padding: 0 48px 0 18px;
+      font-size: 13.5px;
+      color: #333333;
+      outline: none;
+      box-sizing: border-box;
+      font-family: inherit;
+    }
+    .sarlaxmi-search-submit-btn {
+      position: absolute;
+      right: 4px;
+      top: 4px;
+      width: 34px;
+      height: 34px;
+      background: #470814;
+      border: none;
+      border-radius: 50%;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .sarlaxmi-header-pills {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .sarlaxmi-pill-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid #EAD8C7;
+      background: #FFFFFF;
+      color: #221528;
+      position: relative;
+    }
+    .sarlaxmi-pill-link--treasure {
+      border-color: #DE3163;
+    }
+    .sarlaxmi-badge-new {
+      background: #DE3163;
+      color: #FFFFFF;
+      font-size: 9px;
+      font-weight: 800;
+      padding: 2px 5px;
+      border-radius: 10px;
+      position: absolute;
+      top: -8px;
+      right: 12px;
+      letter-spacing: 0.05em;
+    }
+    .sarlaxmi-pill-link--egold {
+      background: #FFFBF0;
+      border-color: #E6C875;
+      color: #8C6A1D;
+    }
+
+    .sarlaxmi-pincode-wrap {
+      display: flex;
+      flex-direction: column;
+      font-size: 10.5px;
+      line-height: 1.2;
+    }
+    .sarlaxmi-pincode-label {
+      color: #888888;
+    }
+    .sarlaxmi-pincode-val {
+      color: #DE3163;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    .sarlaxmi-currency-select {
+      background: #F4F2F0;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #333333;
+    }
+
+    .sarlaxmi-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .sarlaxmi-action-icon {
+      color: #221528;
+      text-decoration: none;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .sarlaxmi-cart-count {
+      position: absolute;
+      top: -6px;
+      right: -8px;
+      background: #470814;
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 800;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Wine Category Strip */
+    .sarlaxmi-nav-bar {
+      background: #470814;
+      padding: 0 20px;
+      box-shadow: 0 4px 15px rgba(71,8,20,0.15);
+      position: relative;
+      z-index: 100;
+    }
+    .sarlaxmi-nav-container {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+    .header__inline-menu {
+      width: 100%;
+    }
+    .header__inline-menu .list-menu--inline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      width: 100%;
+    }
+    .header__inline-menu li {
+      position: static !important;
+    }
+    .header__menu-item {
+      color: #FAF6F2 !important;
+      font-size: 13px !important;
+      font-weight: 600 !important;
+      padding: 12px 10px !important;
+      text-decoration: none !important;
+      cursor: pointer;
+      display: block;
+      transition: color 0.2s;
+      white-space: nowrap;
+    }
+    .header__menu-item:hover {
+      color: #D4AF37 !important;
+    }
+
+    /* Full Width Mega Menu */
+    .mega-menu__content.sarlaxmi-mega-menu {
+      position: absolute !important;
+      left: 0 !important;
+      right: 0 !important;
+      width: 100% !important;
+      background: #FFFFFF !important;
+      border-top: 3px solid #D4AF37 !important;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15) !important;
+      padding: 32px 40px !important;
+      box-sizing: border-box !important;
+      z-index: 9999 !important;
+    }
+    .sarlaxmi-mega-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+    }
+    .sarlaxmi-menu-col {
+      flex: 1;
+    }
+    .sarlaxmi-col-heading {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #470814;
+      text-transform: uppercase;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #D4AF37;
+      margin-bottom: 14px;
+    }
+    .sarlaxmi-col-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .sarlaxmi-menu-link {
+      color: #444444;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 500;
+      transition: color 0.2s, transform 0.2s;
+    }
+    .sarlaxmi-menu-link:hover {
+      color: #470814;
+      transform: translateX(4px);
+    }
+    .sarlaxmi-featured-card {
+      flex: 0 0 240px;
+      background: #FAF6F2;
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      border: 1px solid #EAD8C7;
+    }
+    .sarlaxmi-featured-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .sarlaxmi-featured-card h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: #470814;
+      margin-bottom: 4px;
+    }
+    .sarlaxmi-featured-card p {
+      font-size: 11.5px;
+      color: #666666;
+      margin: 0 0 12px 0;
+    }
+    .sarlaxmi-featured-card .featured-shop-btn {
+      display: inline-block;
+      background: #470814;
+      color: #FFFFFF;
+      padding: 8px 18px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .sarlaxmi-featured-card .featured-shop-btn:hover {
+      background: #6B1122;
+    }
+
+    /* CSS hover trigger for mega menu */
+    details.mega-menu {
+      position: static !important;
+    }
+    details.mega-menu > summary {
+      list-style: none;
+    }
+    details.mega-menu > summary::-webkit-details-marker {
+      display: none;
+    }
+    @media (hover: hover) {
+      details.mega-menu:hover > .mega-menu__content {
+        display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+      }
+      details.mega-menu:not(:hover) > .mega-menu__content {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="gradient">
+
+  <!-- CARATLANE EXACT 2-ROW HEADER -->
+  <header class="cl-header-wrapper">
+    <!-- Row 1: Brand, Search, Utilities -->
+    <div class="cl-header-main">
+      <a href="/" class="cl-brand-logo">
+        <img src="/assets/sarlaxmi-purple-gold-logo.svg" alt="Sarlaxmi Jewellery">
+      </a>
+
+      <div class="cl-search-container">
+        <form action="/search" method="get" class="cl-search-form" role="search">
+          <input type="text" name="q" placeholder="Search Price" class="cl-search-input" autocomplete="off">
+          <button type="submit" class="cl-search-btn" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.5" y2="16.5"></line></svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="cl-utilities-row">
+        <!-- Treasure Chest Pill with NEW badge -->
+        <a href="/pages/treasure-chest" class="cl-util-pill cl-util-pill--treasure">
+          <span class="cl-pill-badge-new">NEW</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#7C3AED" stroke-width="2"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13"/><path d="M3 13h18"/><path d="M12 8a3 3 0 0 0-3-3H7a2 2 0 0 0 0 4h5z"/><path d="M12 8a3 3 0 0 1 3-3h2a2 2 0 0 1 0 4h-5z"/></svg>
+          <span>Treasure Chest</span>
+        </a>
+
+        <!-- Stores Pill -->
+        <a href="#store-locator" class="cl-util-pill">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#E11D48" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span>Stores</span>
+        </a>
+
+        <!-- eGold Pill -->
+        <a href="/pages/egold" class="cl-util-pill cl-util-pill--egold">
+          <span class="cl-egold-tag">eGold</span>
+        </a>
+
+        <!-- Delivery & Stores / Enter Pincode -->
+        <div class="cl-pincode-box" onclick="alert('Enter your 6-digit Pincode to check fast doorstep delivery.');">
+          <span class="cl-pincode-sub">Delivery &amp; Stores</span>
+          <span class="cl-pincode-main">Enter Pincode</span>
+        </div>
+
+        <!-- Flag & Language -->
+        <div class="cl-country-pill">
+          <span>🇮🇳</span>
+          <span>ENG ▾</span>
+        </div>
+
+        <!-- User Profile Avatar Circle -->
+        <a href="/account" class="cl-profile-avatar" aria-label="Account">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v2"/></svg>
+        </a>
+
+        <!-- Wishlist -->
+        <a href="/pages/wishlist" class="cl-icon-btn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#282524" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+        </a>
+
+        <!-- Bag -->
+        <a href="/cart" class="cl-icon-btn" aria-label="Cart">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#282524" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cl-cart-badge">1</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Row 2: Signature Purple Category Bar with Mega Menus -->
+    <div class="cl-category-strip">
+      <div class="cl-category-inner">
+        <ul class="cl-nav-list">
+          <!-- Rings -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">Rings</a>
+            <div class="cl-mega-menu">
+              <div class="cl-mega-col">
+                <h4>BY STYLE</h4>
+                <ul>
+                  <li><a href="/collections/all">Solitaire Rings</a></li>
+                  <li><a href="/collections/all">Daily Wear Bands</a></li>
+                  <li><a href="/collections/all">Cocktail Statement Rings</a></li>
+                  <li><a href="/collections/all">Stackable Gold Rings</a></li>
+                  <li><a href="/collections/all">Clover &amp; Floral Rings</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-col">
+                <h4>BY METAL &amp; PURITY</h4>
+                <ul>
+                  <li><a href="/collections/all">18K Real Gold PVD</a></li>
+                  <li><a href="/collections/all">925 Sterling Silver</a></li>
+                  <li><a href="/collections/all">Rose Gold Finish</a></li>
+                  <li><a href="/collections/all">Waterproof Anti-Tarnish</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-col">
+                <h4>POPULAR EDITS</h4>
+                <ul>
+                  <li><a href="/collections/all">Under ₹1,499</a></li>
+                  <li><a href="/collections/all">Trending Reels Viral</a></li>
+                  <li><a href="/collections/all">Bridal Trousseau</a></li>
+                  <li><a href="/collections/all">Gifting Sets</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-promo">
+                <img src="/assets/real-beads-ring-1.jpg" alt="Anchor Ring">
+                <p>Anchor 18K Gold Bead Ring</p>
+                <a href="/collections/all">Shop Rings →</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Earrings -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">Earrings</a>
+            <div class="cl-mega-menu">
+              <div class="cl-mega-col">
+                <h4>BY DESIGN</h4>
+                <ul>
+                  <li><a href="/collections/all">Solitaire Studs</a></li>
+                  <li><a href="/collections/all">Chandelier Polki Jhumkas</a></li>
+                  <li><a href="/collections/all">Everyday Huggies</a></li>
+                  <li><a href="/collections/all">Drop &amp; Dangler Earrings</a></li>
+                  <li><a href="/collections/all">Ear Cuffs &amp; Climbers</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-col">
+                <h4>BY OCCASION</h4>
+                <ul>
+                  <li><a href="/collections/all">Daily Office Chic</a></li>
+                  <li><a href="/collections/all">Cocktail Parties</a></li>
+                  <li><a href="/collections/all">Festive Celebrations</a></li>
+                  <li><a href="/collections/all">Bridal Elegance</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-col">
+                <h4>PRICE FILTER</h4>
+                <ul>
+                  <li><a href="/collections/all">Under ₹999</a></li>
+                  <li><a href="/collections/all">₹1,000 - ₹1,999</a></li>
+                  <li><a href="/collections/all">₹2,000 &amp; Above</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-promo">
+                <img src="/assets/real-golden-whim-ear-studs-1.jpg" alt="Golden Whim Studs">
+                <p>Golden Whim 18K Studs</p>
+                <a href="/collections/all">Shop Earrings →</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Bracelets & Bangles -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">Bracelets &amp; Bangles</a>
+            <div class="cl-mega-menu">
+              <div class="cl-mega-col">
+                <h4>BY STYLE</h4>
+                <ul>
+                  <li><a href="/collections/all">Open Cuff Bangles</a></li>
+                  <li><a href="/collections/all">Chain Charm Bracelets</a></li>
+                  <li><a href="/collections/all">Cartier Style Screwed Cuffs</a></li>
+                  <li><a href="/collections/all">Tennis Diamond Bracelets</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-col">
+                <h4>BESTSELLERS</h4>
+                <ul>
+                  <li><a href="/collections/all">Petra Minimal Cuff</a></li>
+                  <li><a href="/collections/all">Odyssey Statement Cuff</a></li>
+                  <li><a href="/collections/all">Garland Solitaire Bangle</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-col">
+                <h4>METALS</h4>
+                <ul>
+                  <li><a href="/collections/all">Yellow Gold</a></li>
+                  <li><a href="/collections/all">925 Silver</a></li>
+                  <li><a href="/collections/all">Dual Tone</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-promo">
+                <img src="/assets/real-cartier-bracelet-1.jpg" alt="Cartier Bracelet">
+                <p>Cartier Luxe 18K Bracelet</p>
+                <a href="/collections/all">Shop Cuffs →</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Solitaires -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">Solitaires</a>
+          </li>
+
+          <!-- Mangalsutras -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">Mangalsutras</a>
+          </li>
+
+          <!-- Necklaces & Pendants -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">Necklaces &amp; Pendants</a>
+            <div class="cl-mega-menu">
+              <div class="cl-mega-col">
+                <h4>BY LENGTH</h4>
+                <ul>
+                  <li><a href="/collections/all">Chokers &amp; Collar</a></li>
+                  <li><a href="/collections/all">Layered Necklaces</a></li>
+                  <li><a href="/collections/all">Princess Length Pendants</a></li>
+                  <li><a href="/collections/all">Polki Bridal Sets</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-col">
+                <h4>POPULAR ICONS</h4>
+                <ul>
+                  <li><a href="/collections/all">Celestial Heart Pendant</a></li>
+                  <li><a href="/collections/all">Solenne Multi-Layer Chain</a></li>
+                  <li><a href="/collections/all">The Alabaster Soul Pendant</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-col">
+                <h4>SPECIAL COLLECTIONS</h4>
+                <ul>
+                  <li><a href="/collections/all">FALAK Royal Polki</a></li>
+                  <li><a href="/collections/all">DIYA Everyday Sparkle</a></li>
+                  <li><a href="/collections/all">CHANDRAKOR Heritage</a></li>
+                </ul>
+              </div>
+              <div class="cl-mega-promo">
+                <img src="/assets/real-the-golden-muse-necklace-1.jpg" alt="Golden Muse">
+                <p>The Golden Muse 18K</p>
+                <a href="/collections/all">Shop Necklaces →</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Silver by Sarlaxmi (Highlighted with exact pink underline) -->
+          <li class="cl-nav-item cl-nav-item--shaya">
+            <a href="/collections/all" class="cl-nav-link">Silver by Sarlaxmi</a>
+          </li>
+
+          <!-- Gifting -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">Gifting</a>
+          </li>
+
+          <!-- Collections -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">Collections</a>
+          </li>
+
+          <!-- More Jewellery -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">More Jewellery</a>
+          </li>
+
+          <!-- Trending -->
+          <li class="cl-nav-item">
+            <a href="/collections/all" class="cl-nav-link">Trending</a>
+          </li>
+
+          <!-- Corporate -->
+          <li class="cl-nav-item">
+            <a href="/pages/corporate" class="cl-nav-link">Corporate</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- FLOATING CALL / WHATSAPP SUPPORT ON BOTTOM RIGHT -->
+  <a href="https://wa.me/917737710399?text=Hello%20Sarlaxmi%20Jewellery%2C%20I%20want%20to%20inquire%20about%20a%20design" class="cl-floating-support-btn" target="_blank" aria-label="Customer Support">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+  </a>
+
+  <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+
+    <!-- =========================================================================
+         SECTION 1: HERO CAROUSEL BANNER (EXACTLY AS IN WHATSAPP VIDEO)
+         ========================================================================= -->
+    <div class="sarlaxmi-hero-wrapper page-width" style="padding-top: 14px;">
+      <sarlaxmi-hero-slider
+        id="SarlaxmiHeroSlider-0"
+        class="sarlaxmi-slider"
+        data-autoplay="true"
+        data-speed="6000"
+        role="region"
+        aria-label="Sarlaxmi Hero Slideshow"
+      >
+        <!-- Ambient Golden Sparkle Dust Layer -->
+        <div class="sarlaxmi-slider__ambient-shimmer" aria-hidden="true">
+          <span class="ambient-particle p1"></span>
+          <span class="ambient-particle p2"></span>
+          <span class="ambient-particle p3"></span>
+          <span class="ambient-particle p4"></span>
+          <span class="ambient-particle p5"></span>
+        </div>
+
+        <div class="sarlaxmi-slider__track">
+          <!-- SLIDE 1 (EXACT SCREENSHOT): GOLDEN SALE FRIDAY - FLAT 50% OFF -->
+          <div class="sarlaxmi-slide sarlaxmi-slide--goldensale is-active" data-slide-index="0">
+            <div class="cl-golden-sale-card">
+              <img src="/assets/caratlane-golden-sale-banner.jpg" alt="Golden Sale Friday - Flat 50% Off On Making Charges" class="cl-golden-sale-bg">
+            </div>
+          </div>
+
+
+          <!-- SLIDE 1 (1/3): CARATLANE-STYLE VIDEO/MODEL EDITORIAL (WINE VELVET) -->
+          <div class="sarlaxmi-slide sarlaxmi-slide--caratlane" data-slide-index="1">
+            <div class="sarlaxmi-caratlane-wrapper">
+              <!-- Left Editorial & Offer Panel (Wine Velvet) -->
+              <div class="sarlaxmi-caratlane__left-panel">
+                <div class="sarlaxmi-caratlane__content">
+                  <span class="sarlaxmi-caratlane__eyebrow">SARLAXMI SIGNATURE EDIT</span>
+                  <h1 class="sarlaxmi-caratlane__title">The Royal Solitaire &amp; Polki Edit</h1>
+                  <p class="sarlaxmi-caratlane__subtitle">Handcrafted 18K Real Gold &amp; Waterproof Demi-Fine Jewellery. Shower, swim, and celebrate without ever fading.</p>
+
+                  <!-- Festive & Bank Offer Cards -->
+                  <div class="sarlaxmi-caratlane__offers">
+                    <div class="sarlaxmi-offer-card sarlaxmi-offer-card--festive" data-coupon="FESTIVE15">
+                      <div class="sarlaxmi-offer-card__badge">FESTIVE EDIT</div>
+                      <div class="sarlaxmi-offer-card__info">
+                        <span class="sarlaxmi-offer-card__title">FLAT 15% OFF</span>
+                        <span class="sarlaxmi-offer-card__sub">Use Code: <strong>FESTIVE15</strong></span>
+                      </div>
+                      <button type="button" class="sarlaxmi-offer-copy-btn" title="Tap to Copy Code">TAP TO COPY</button>
+                    </div>
+
+                    <div class="sarlaxmi-offer-card sarlaxmi-offer-card--bank">
+                      <div class="sarlaxmi-offer-card__badge sarlaxmi-offer-card__badge--gold">INSTANT ₹200 OFF</div>
+                      <div class="sarlaxmi-offer-card__info">
+                        <span class="sarlaxmi-offer-card__title">ON ORDERS ABOVE ₹1,499</span>
+                        <span class="sarlaxmi-offer-card__sub">Auto-Applied at Checkout • Free Shipping</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="sarlaxmi-caratlane__cta-row">
+                    <a href="/collections/all" class="sarlaxmi-slider-btn sarlaxmi-slider-btn--wine">
+                      <span>Shop The Edit</span>
+                      <span class="btn-arrow">→</span>
+                    </a>
+                    <span class="sarlaxmi-caratlane__validity">✦ 100% Anti-Tarnish • 18K Real Gold PVD • Shower-Safe</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Media Panel (High Definition Campaign Model in velvet gown) -->
+              <div class="sarlaxmi-caratlane__video-panel">
+                <picture>
+                  <img
+                    src="/assets/sarlaxmi-hero-campaign-model.jpg"
+                    alt="The Royal Solitaire & Polki Edit"
+                    class="sarlaxmi-caratlane-video"
+                    loading="eager"
+                    width="900"
+                    height="600"
+                  >
+                </picture>
+                <div class="sarlaxmi-caratlane__video-overlay"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 2 (2/3): TIMELESS JEWELLERY CAMPAIGN WITH HOTSPOTS (AS IN VIDEO FRAME 08 & 11) -->
+          <div class="sarlaxmi-slide" data-slide-index="3">
+            <div class="sarlaxmi-slide__media-wrap">
+              <picture class="sarlaxmi-slide__picture">
+                <img
+                  src="/assets/sarlaxmi-hero-slide-1.jpg"
+                  alt="Crafted in Tradition, Designed for Your Today"
+                  class="sarlaxmi-slide__media"
+                  loading="lazy"
+                >
+              </picture>
+              <div class="sarlaxmi-slide__overlay" style="background: linear-gradient(to right, rgba(20,3,7,0.85) 0%, rgba(20,3,7,0.45) 45%, transparent 75%);"></div>
+            </div>
+
+            <div class="page-width sarlaxmi-slide__container">
+              <div class="sarlaxmi-slide__content" style="max-width: 580px;">
+                <div class="sarlaxmi-slide__eyebrow-wrapper">
+                  <span class="sarlaxmi-slide__eyebrow" style="color: #D4AF37; font-weight: 700; letter-spacing: 0.2em;">TIMELESS JEWELLERY</span>
+                  <span class="sarlaxmi-slide__eyebrow-line" style="background: #D4AF37;"></span>
+                </div>
+
+                <h2 class="sarlaxmi-slide__heading" style="font-size: 2.7rem; line-height: 1.18; color: #FAF6F2;">
+                  Crafted in Tradition, Designed for <em style="font-style: italic; color: #E6C875; font-family: serif;">Your Today</em>
+                </h2>
+
+                <p class="sarlaxmi-slide__subheading" style="font-size: 1.15rem; color: #EAD8C7; margin: 14px 0 24px 0; line-height: 1.55;">
+                  A fine collection of waterproof, anti-tarnish 18K gold, diamond and traditional demi-fine jewellery for every occasion.
+                </p>
+
+                <div class="sarlaxmi-slide__actions" style="display: flex; gap: 14px; align-items: center;">
+                  <a href="/collections/all" class="sarlaxmi-slider-btn sarlaxmi-slider-btn--wine" style="background: #470814; border: 1px solid #D4AF37; color: #FFFFFF; padding: 12px 28px; border-radius: 50px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+                    <span>Explore Collection</span>
+                    <span class="btn-arrow">→</span>
+                  </a>
+
+                  <a href="/collections/all" class="sarlaxmi-slider-btn sarlaxmi-slider-btn--outline" style="background: rgba(20,3,7,0.6); border: 1px solid rgba(255,255,255,0.3); color: #FAF6F2; padding: 12px 26px; border-radius: 50px; font-weight: 600; text-decoration: none;">
+                    <span>Explore Gift Sets</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Hotspot Pins -->
+            <div class="sarlaxmi-hotspots" aria-label="Interactive Jewellery Tags">
+              <!-- Hotspot 1: Necklace -->
+              <div class="sarlaxmi-hotspot hs-1" style="top: 60%; left: 78%;">
+                <button type="button" class="sarlaxmi-hotspot__trigger" aria-label="View Royal Kundan & Emerald Choker">
+                  <span class="sarlaxmi-hotspot__pulse"></span>
+                  <span class="sarlaxmi-hotspot__diamond">✧</span>
+                </button>
+                <div class="sarlaxmi-hotspot__card">
+                  <span class="hotspot-tag">18K GOLD PVD • WATERPROOF</span>
+                  <h4 class="hotspot-title">Royal Kundan &amp; Emerald Choker</h4>
+                  <div class="hotspot-pricing">
+                    <span class="hotspot-price">₹2,499</span>
+                    <span class="hotspot-compare">₹4,999</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hotspot 2: Earring (Clicked in video frame 11) -->
+              <div class="sarlaxmi-hotspot hs-2" style="top: 44%; left: 83%;">
+                <button type="button" class="sarlaxmi-hotspot__trigger" aria-label="View Chandelier Polki Jhumkas">
+                  <span class="sarlaxmi-hotspot__pulse"></span>
+                  <span class="sarlaxmi-hotspot__diamond">✧</span>
+                </button>
+                <div class="sarlaxmi-hotspot__card">
+                  <span class="hotspot-tag">DEMI-FINE • HANDCRAFTED</span>
+                  <h4 class="hotspot-title">Chandelier Polki Jhumkas</h4>
+                  <div class="hotspot-pricing">
+                    <span class="hotspot-price">₹1,299</span>
+                    <span class="hotspot-compare">₹2,499</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hotspot 3: Ring -->
+              <div class="sarlaxmi-hotspot hs-3" style="top: 58%; left: 69%;">
+                <button type="button" class="sarlaxmi-hotspot__trigger" aria-label="View Imperial Uncut Polki Ring">
+                  <span class="sarlaxmi-hotspot__pulse"></span>
+                  <span class="sarlaxmi-hotspot__diamond">✧</span>
+                </button>
+                <div class="sarlaxmi-hotspot__card">
+                  <span class="hotspot-tag">STATEMENT PIECE</span>
+                  <h4 class="hotspot-title">Imperial Uncut Polki Ring</h4>
+                  <div class="hotspot-pricing">
+                    <span class="hotspot-price">₹899</span>
+                    <span class="hotspot-compare">₹1,799</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE 3 (3/3): FESTIVE & WEDDING SPECIAL (AS IN VIDEO FRAME 18) -->
+          <div class="sarlaxmi-slide" data-slide-index="3">
+            <div class="sarlaxmi-slide__media-wrap">
+              <picture class="sarlaxmi-slide__picture">
+                <img
+                  src="/assets/sarlaxmi-hero-slide-2.jpg"
+                  alt="The Royal Heritage Edits, Curated for Celebrations"
+                  class="sarlaxmi-slide__media"
+                  loading="lazy"
+                >
+              </picture>
+              <div class="sarlaxmi-slide__overlay" style="background: linear-gradient(to right, rgba(20,3,7,0.85) 0%, rgba(20,3,7,0.45) 45%, transparent 75%);"></div>
+            </div>
+
+            <div class="page-width sarlaxmi-slide__container">
+              <div class="sarlaxmi-slide__content" style="max-width: 580px;">
+                <div class="sarlaxmi-slide__eyebrow-wrapper">
+                  <span class="sarlaxmi-slide__eyebrow" style="color: #D4AF37; font-weight: 700; letter-spacing: 0.2em;">FESTIVE &amp; WEDDING SPECIAL</span>
+                  <span class="sarlaxmi-slide__eyebrow-line" style="background: #D4AF37;"></span>
+                </div>
+
+                <div class="sarlaxmi-slide__offer-pill" style="display: inline-flex; align-items: center; gap: 6px; background: rgba(222,49,99,0.2); border: 1px solid #DE3163; color: #FAF6F2; padding: 4px 14px; border-radius: 50px; font-size: 12px; margin-bottom: 12px;">
+                  <span class="pill-sparkle" style="color: #FFD700;">✦</span>
+                  <span class="pill-text" style="font-weight: 700;">FESTIVE OFFER • FLAT 15% OFF</span>
+                </div>
+
+                <h2 class="sarlaxmi-slide__heading" style="font-size: 2.7rem; line-height: 1.18; color: #FAF6F2;">
+                  The Royal Heritage Edits, Curated for <em style="font-style: italic; color: #E6C875; font-family: serif;">Celebrations</em>
+                </h2>
+
+                <p class="sarlaxmi-slide__subheading" style="font-size: 1.15rem; color: #EAD8C7; margin: 14px 0 24px 0; line-height: 1.55;">
+                  Celebrate every festive milestone with our handcrafted demi-fine sets. Complimentary luxury velvet box &amp; handwritten gift cards.
+                </p>
+
+                <div class="sarlaxmi-slide__actions" style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap;">
+                  <a href="/collections/all" class="sarlaxmi-slider-btn sarlaxmi-slider-btn--wine" style="background: #470814; border: 1px solid #D4AF37; color: #FFFFFF; padding: 12px 28px; border-radius: 50px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 8px;">
+                    <span>Shop Festive Collection</span>
+                    <span class="btn-arrow">→</span>
+                  </a>
+
+                  <button
+                    type="button"
+                    class="sarlaxmi-slider-btn sarlaxmi-slider-btn--coupon sarlaxmi-copy-coupon-btn"
+                    data-copy-coupon="FESTIVE15"
+                    aria-label="Copy code FESTIVE15"
+                    style="background: rgba(20,3,7,0.7); border: 1px dashed #D4AF37; color: #FAF6F2; padding: 11px 22px; border-radius: 50px; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;"
+                  >
+                    <span class="coupon-icon">🏷️</span>
+                    <span class="coupon-label">Code: <strong style="color: #FFD700;">FESTIVE15</strong></span>
+                    <span class="coupon-copy-badge" style="background: #D4AF37; color: #111; font-size: 10px; font-weight: 800; padding: 2px 6px; border-radius: 4px;">TAP TO COPY</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Hotspot Pins -->
+            <div class="sarlaxmi-hotspots" aria-label="Interactive Jewellery Tags">
+              <!-- Hotspot 1: Gift box -->
+              <div class="sarlaxmi-hotspot hs-1" style="top: 74%; left: 76%;">
+                <button type="button" class="sarlaxmi-hotspot__trigger" aria-label="View Curated Velvet Gift Box">
+                  <span class="sarlaxmi-hotspot__pulse"></span>
+                  <span class="sarlaxmi-hotspot__diamond">✧</span>
+                </button>
+                <div class="sarlaxmi-hotspot__card">
+                  <span class="hotspot-tag">INCLUDES SILK RIBBON &amp; NOTE</span>
+                  <h4 class="hotspot-title">Curated Velvet Gift Box</h4>
+                  <div class="hotspot-pricing">
+                    <span class="hotspot-price">₹2,499</span>
+                    <span class="hotspot-compare">₹4,999</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hotspot 2: Necklace -->
+              <div class="sarlaxmi-hotspot hs-2" style="top: 55%; left: 76%;">
+                <button type="button" class="sarlaxmi-hotspot__trigger" aria-label="View Herringbone Layered Chain">
+                  <span class="sarlaxmi-hotspot__pulse"></span>
+                  <span class="sarlaxmi-hotspot__diamond">✧</span>
+                </button>
+                <div class="sarlaxmi-hotspot__card">
+                  <span class="hotspot-tag">18K REAL GOLD PVD</span>
+                  <h4 class="hotspot-title">Herringbone Layered Chain</h4>
+                  <div class="hotspot-pricing">
+                    <span class="hotspot-price">₹1,359</span>
+                    <span class="hotspot-compare">₹2,699</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Hotspot 3: Rings -->
+              <div class="sarlaxmi-hotspot hs-3" style="top: 68%; left: 67%;">
+                <button type="button" class="sarlaxmi-hotspot__trigger" aria-label="View Stackable Gold & Zircon Rings">
+                  <span class="sarlaxmi-hotspot__pulse"></span>
+                  <span class="sarlaxmi-hotspot__diamond">✧</span>
+                </button>
+                <div class="sarlaxmi-hotspot__card">
+                  <span class="hotspot-tag">WATERPROOF • ANTI-TARNISH</span>
+                  <h4 class="hotspot-title">Stackable Gold &amp; Zircon Rings</h4>
+                  <div class="hotspot-pricing">
+                    <span class="hotspot-price">₹959</span>
+                    <span class="hotspot-compare">₹1,899</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CaratLane Style Circular Arrows (< >) -->
+        <div class="sarlaxmi-caratlane-nav">
+          <button type="button" class="sarlaxmi-caratlane-arrow sarlaxmi-caratlane-arrow--prev" data-action="prev" aria-label="Previous Slide">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <button type="button" class="sarlaxmi-caratlane-arrow sarlaxmi-caratlane-arrow--next" data-action="next" aria-label="Next Slide">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </sarlaxmi-hero-slider>
+
+      <!-- CaratLane Style Bottom Centered Pill Indicator (1/3 • •) -->
+      <div class="sarlaxmi-caratlane-pill-indicator">
+        <span class="sarlaxmi-pill-counter">1/3</span>
+        <button type="button" class="sarlaxmi-pill-dot is-active" data-slide-target="0" aria-label="Go to slide 1"></button>
+        <button type="button" class="sarlaxmi-pill-dot" data-slide-target="1" aria-label="Go to slide 2"></button>
+        <button type="button" class="sarlaxmi-pill-dot" data-slide-target="2" aria-label="Go to slide 3"></button>
+      </div>
+    </div>
+
+    <!-- Floating Assurance Strip Docked Directly Below (As seen in video frame 08, 14, 18) -->
+    <div class="sarlaxmi-caratlane-assurance-bar" style="margin-top: 10px;">
+      <div class="page-width">
+        <div class="sarlaxmi-assurance-grid">
+          <div class="sarlaxmi-assurance-pill sarlaxmi-assurance-pill--highlight">
+            <span class="sarlaxmi-assurance-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14"></path></svg></span>
+            <div class="sarlaxmi-assurance-text">
+              <span class="sarlaxmi-assurance-title">Sarlaxmi Assurance</span>
+              <span class="sarlaxmi-assurance-desc">100% PURE DEMI-FINE CRAFT</span>
+            </div>
+          </div>
+
+          <div class="sarlaxmi-assurance-pill">
+            <span class="sarlaxmi-assurance-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg></span>
+            <div class="sarlaxmi-assurance-text">
+              <span class="sarlaxmi-assurance-title">100% Waterproof</span>
+              <span class="sarlaxmi-assurance-desc">Shower, Swim &amp; Gym Safe</span>
+            </div>
+          </div>
+
+          <div class="sarlaxmi-assurance-pill">
+            <span class="sarlaxmi-assurance-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="M9 12l2 2 4-4"></path></svg></span>
+            <div class="sarlaxmi-assurance-text">
+              <span class="sarlaxmi-assurance-title">Lifetime Color Warranty</span>
+              <span class="sarlaxmi-assurance-desc">Zero Tarnishing Guarantee</span>
+            </div>
+          </div>
+
+          <div class="sarlaxmi-assurance-pill">
+            <span class="sarlaxmi-assurance-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path></svg></span>
+            <div class="sarlaxmi-assurance-text">
+              <span class="sarlaxmi-assurance-title">Hypoallergenic Certified</span>
+              <span class="sarlaxmi-assurance-desc">316L Medical Steel &amp; Titanium</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- =========================================================================
+         SECTION 2: SPOTLIGHT SHOWCASE ("Girl, get your sparkle on.")
+         (EXACTLY AS IN WHATSAPP VIDEO FRAME 22)
+         ========================================================================= -->
+    <div class="sarlaxmi-spotlight-section page-width" style="padding-top: 40px; padding-bottom: 20px;">
+      <sarlaxmi-spotlight-showcase
+        id="SarlaxmiSpotlight-Main"
+        class="sarlaxmi-spotlight-wrapper"
+        data-total-tabs="2"
+        data-autorotate="true"
+        data-interval="6500"
+      >
+        <!-- Top Center Pill Indicators (CaratLane Style: Active is [1/2], Inactive is •) -->
+        <div class="sarlaxmi-spotlight-nav-header">
+          <div class="sarlaxmi-spotlight-indicators" role="tablist" aria-label="Campaign Selection">
+            <button
+              type="button"
+              class="sarlaxmi-spotlight-indicator-btn is-active"
+              data-tab-target="0"
+              role="tab"
+              aria-selected="true"
+              aria-label="Campaign Tab 1 of 2"
+            >
+              <span class="indicator-counter">1/2</span>
+              <span class="indicator-dot"></span>
+            </button>
+            <button
+              type="button"
+              class="sarlaxmi-spotlight-indicator-btn"
+              data-tab-target="1"
+              role="tab"
+              aria-selected="false"
+              aria-label="Campaign Tab 2 of 2"
+            >
+              <span class="indicator-counter">2/2</span>
+              <span class="indicator-dot"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Main Showcase Sliding Track -->
+        <div class="sarlaxmi-spotlight-viewport">
+          <div class="sarlaxmi-spotlight-track">
+
+            <!-- TAB 1: DEMI-FINE DIAMONDS ("Girl, get your sparkle on.") -->
+            <div class="sarlaxmi-spotlight-tab sarlaxmi-spotlight-tab--1 is-active" data-tab-index="0">
+              <div class="sarlaxmi-spotlight-card">
+                <!-- Left Campaign Promo Banner -->
+                <div class="sarlaxmi-spotlight__banner">
+                  <div class="sarlaxmi-spotlight__banner-media">
+                    <img
+                      src="/assets/sarlaxmi-spotlight-banner-1.jpg"
+                      alt="Girl, get your sparkle on."
+                      class="sarlaxmi-spotlight__banner-img"
+                      loading="lazy"
+                      width="700"
+                      height="450"
+                    >
+                  </div>
+
+                  <!-- Text Content Overlay -->
+                  <div class="sarlaxmi-spotlight__banner-overlay">
+                    <div class="sarlaxmi-spotlight__brand">
+                      <span class="spotlight-brand-title">SARLAXMI</span>
+                      <span class="spotlight-brand-sub">DEMI-FINE DIAMONDS</span>
+                    </div>
+
+                    <h3 class="sarlaxmi-spotlight__script">Girl, get your sparkle on.</h3>
+
+                    <div class="sarlaxmi-spotlight__offer-block">
+                      <span class="spotlight-offer-main">UP TO 20% OFF*</span>
+                      <span class="spotlight-offer-terms">on MRP of all Solitaire &amp; Gold Designs</span>
+                      <div class="spotlight-offer-line"></div>
+                      <span class="spotlight-offer-starting">Starting at just ₹799</span>
+                    </div>
+
+                    <a href="/collections/all" class="sarlaxmi-spotlight__link">
+                      <span>SHOP NOW</span>
+                      <span class="link-arrow">▸</span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Right Product Carousel (CaratLane Style) -->
+                <div class="sarlaxmi-spotlight__products">
+                  <div class="sarlaxmi-spotlight__track-viewport">
+                    <div class="sarlaxmi-spotlight__items-track">
+                      
+                      <!-- Prod 1: Anchor 18K Gold Bead Ring -->
+                      <div class="sarlaxmi-spotlight-item is-selected" data-item-index="0">
+                        <a href="/collections/all" class="sarlaxmi-spotlight-item__link">
+                          <div class="sarlaxmi-spotlight-item__thumb">
+                            <img src="/assets/sarlaxmi-prod-beads-ring.jpg" alt="Anchor 18K Gold Bead Ring" loading="lazy" width="220" height="220">
+                          </div>
+                          <div class="sarlaxmi-spotlight-item__info">
+                            <div class="sarlaxmi-spotlight-item__price-row">
+                              <span class="sarlaxmi-spotlight-item__price">₹1,199</span>
+                              <span class="sarlaxmi-spotlight-item__compare">₹2,399</span>
+                            </div>
+                            <h4 class="sarlaxmi-spotlight-item__title">Anchor 18K Gold Bead Ring</h4>
+                          </div>
+                        </a>
+                      </div>
+
+                      <!-- Prod 2: Daisy 925 Solitaire Clover Ring -->
+                      <div class="sarlaxmi-spotlight-item" data-item-index="1">
+                        <a href="/collections/all" class="sarlaxmi-spotlight-item__link">
+                          <div class="sarlaxmi-spotlight-item__thumb">
+                            <img src="/assets/sarlaxmi-prod-clover-ring.jpg" alt="Daisy 925 Solitaire Clover Ring" loading="lazy" width="220" height="220">
+                          </div>
+                          <div class="sarlaxmi-spotlight-item__info">
+                            <div class="sarlaxmi-spotlight-item__price-row">
+                              <span class="sarlaxmi-spotlight-item__price">₹1,499</span>
+                              <span class="sarlaxmi-spotlight-item__compare">₹2,999</span>
+                            </div>
+                            <h4 class="sarlaxmi-spotlight-item__title">Daisy 925 Solitaire Clover Ring</h4>
+                          </div>
+                        </a>
+                      </div>
+
+                      <!-- Prod 3: Sapphire Twilight Solitaire Band -->
+                      <div class="sarlaxmi-spotlight-item" data-item-index="2">
+                        <a href="/collections/all" class="sarlaxmi-spotlight-item__link">
+                          <div class="sarlaxmi-spotlight-item__thumb">
+                            <img src="/assets/sarlaxmi-prod-blue-stone-ring.jpg" alt="Sapphire Twilight Solitaire Band" loading="lazy" width="220" height="220">
+                          </div>
+                          <div class="sarlaxmi-spotlight-item__info">
+                            <div class="sarlaxmi-spotlight-item__price-row">
+                              <span class="sarlaxmi-spotlight-item__price">₹1,799</span>
+                              <span class="sarlaxmi-spotlight-item__compare">₹3,499</span>
+                            </div>
+                            <h4 class="sarlaxmi-spotlight-item__title">Sapphire Twilight Solitaire Band</h4>
+                          </div>
+                        </a>
+                      </div>
+
+                      <!-- Prod 4: Knot Nazar Amulet Solitaire -->
+                      <div class="sarlaxmi-spotlight-item" data-item-index="3">
+                        <a href="/collections/all" class="sarlaxmi-spotlight-item__link">
+                          <div class="sarlaxmi-spotlight-item__thumb">
+                            <img src="/assets/sarlaxmi-prod-evileye-ring.jpg" alt="Knot Nazar Amulet Solitaire" loading="lazy" width="220" height="220">
+                          </div>
+                          <div class="sarlaxmi-spotlight-item__info">
+                            <div class="sarlaxmi-spotlight-item__price-row">
+                              <span class="sarlaxmi-spotlight-item__price">₹1,299</span>
+                              <span class="sarlaxmi-spotlight-item__compare">₹2,499</span>
+                            </div>
+                            <h4 class="sarlaxmi-spotlight-item__title">Knot Nazar Amulet Solitaire</h4>
+                          </div>
+                        </a>
+                      </div>
+
+                      <!-- Prod 5: Florentine Diamond Heart Ring -->
+                      <div class="sarlaxmi-spotlight-item" data-item-index="4">
+                        <a href="/collections/all" class="sarlaxmi-spotlight-item__link">
+                          <div class="sarlaxmi-spotlight-item__thumb">
+                            <img src="/assets/sarlaxmi-prod-floral-heart-ring.jpg" alt="Florentine Diamond Heart Ring" loading="lazy" width="220" height="220">
+                          </div>
+                          <div class="sarlaxmi-spotlight-item__info">
+                            <div class="sarlaxmi-spotlight-item__price-row">
+                              <span class="sarlaxmi-spotlight-item__price">₹1,399</span>
+                              <span class="sarlaxmi-spotlight-item__compare">₹2,699</span>
+                            </div>
+                            <h4 class="sarlaxmi-spotlight-item__title">Florentine Diamond Heart Ring</h4>
+                          </div>
+                        </a>
+                      </div>
+
+                    </div>
+                  </div>
+
+                  <!-- Navigation Arrows & Shop All CTA -->
+                  <div class="sarlaxmi-spotlight__footer">
+                    <div class="sarlaxmi-spotlight__nav">
+                      <button type="button" class="sarlaxmi-spotlight-arrow sarlaxmi-spotlight-arrow--prev" data-action="prev" aria-label="Previous Product">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                      </button>
+                      <button type="button" class="sarlaxmi-spotlight-arrow sarlaxmi-spotlight-arrow--next is-active" data-action="next" aria-label="Next Product">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                      </button>
+                    </div>
+
+                    <a href="/collections/all" class="sarlaxmi-spotlight__shop-btn">
+                      <span>Shop Now</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 2: ROYAL POLKI & HERITAGE ("Elegance woven in tradition.") -->
+            <div class="sarlaxmi-spotlight-tab sarlaxmi-spotlight-tab--2" data-tab-index="1">
+              <div class="sarlaxmi-spotlight-card">
+                <!-- Left Campaign Promo Banner -->
+                <div class="sarlaxmi-spotlight__banner">
+                  <div class="sarlaxmi-spotlight__banner-media">
+                    <img
+                      src="/assets/sarlaxmi-spotlight-banner-2.jpg"
+                      alt="Elegance woven in tradition."
+                      class="sarlaxmi-spotlight__banner-img"
+                      loading="lazy"
+                      width="700"
+                      height="450"
+                    >
+                  </div>
+
+                  <!-- Text Content Overlay -->
+                  <div class="sarlaxmi-spotlight__banner-overlay">
+                    <div class="sarlaxmi-spotlight__brand">
+                      <span class="spotlight-brand-title">SARLAXMI</span>
+                      <span class="spotlight-brand-sub">ROYAL POLKI &amp; HERITAGE</span>
+                    </div>
+
+                    <h3 class="sarlaxmi-spotlight__script">Elegance woven in tradition.</h3>
+
+                    <div class="sarlaxmi-spotlight__offer-block">
+                      <span class="spotlight-offer-main">FLAT 15% OFF*</span>
+                      <span class="spotlight-offer-terms">on Royal Polki, Emerald &amp; Kundan Edits</span>
+                      <div class="spotlight-offer-line"></div>
+                      <span class="spotlight-offer-starting">Starting at just ₹1,199</span>
+                    </div>
+
+                    <a href="/collections/all" class="sarlaxmi-spotlight__link">
+                      <span>SHOP NOW</span>
+                      <span class="link-arrow">▸</span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Right Product Carousel -->
+                <div class="sarlaxmi-spotlight__products">
+                  <div class="sarlaxmi-spotlight__track-viewport">
+                    <div class="sarlaxmi-spotlight__items-track">
+                      
+                      <!-- Prod 1: Luna Emerald Heritage Choker -->
+                      <div class="sarlaxmi-spotlight-item is-selected" data-item-index="0">
+                        <a href="/collections/all" class="sarlaxmi-spotlight-item__link">
+                          <div class="sarlaxmi-spotlight-item__thumb">
+                            <img src="/assets/sarlaxmi-prod-luna-choker.jpg" alt="Luna Emerald Heritage Choker" loading="lazy" width="220" height="220">
+                          </div>
+                          <div class="sarlaxmi-spotlight-item__info">
+                            <div class="sarlaxmi-spotlight-item__price-row">
+                              <span class="sarlaxmi-spotlight-item__price">₹2,499</span>
+                              <span class="sarlaxmi-spotlight-item__compare">₹4,999</span>
+                            </div>
+                            <h4 class="sarlaxmi-spotlight-item__title">Luna Emerald Heritage Choker</h4>
+                          </div>
+                        </a>
+                      </div>
+
+                      <!-- Prod 2: Roselle 18K Real Gold Lariat -->
+                      <div class="sarlaxmi-spotlight-item" data-item-index="1">
+                        <a href="/collections/all" class="sarlaxmi-spotlight-item__link">
+                          <div class="sarlaxmi-spotlight-item__thumb">
+                            <img src="/assets/sarlaxmi-prod-roselle-necklace.jpg" alt="Roselle 18K Real Gold Lariat" loading="lazy" width="220" height="220">
+                          </div>
+                          <div class="sarlaxmi-spotlight-item__info">
+                            <div class="sarlaxmi-spotlight-item__price-row">
+                              <span class="sarlaxmi-spotlight-item__price">₹1,899</span>
+                              <span class="sarlaxmi-spotlight-item__compare">₹3,799</span>
+                            </div>
+                            <h4 class="sarlaxmi-spotlight-item__title">Roselle 18K Real Gold Lariat</h4>
+                          </div>
+                        </a>
+                      </div>
+
+                      <!-- Prod 3: Alabaster Freshwater Pearl Drop -->
+                      <div class="sarlaxmi-spotlight-item" data-item-index="2">
+                        <a href="/collections/all" class="sarlaxmi-spotlight-item__link">
+                          <div class="sarlaxmi-spotlight-item__thumb">
+                            <img src="/assets/sarlaxmi-prod-alabaster-necklace.jpg" alt="Alabaster Freshwater Pearl Drop" loading="lazy" width="220" height="220">
+                          </div>
+                          <div class="sarlaxmi-spotlight-item__info">
+                            <div class="sarlaxmi-spotlight-item__price-row">
+                              <span class="sarlaxmi-spotlight-item__price">₹1,699</span>
+                              <span class="sarlaxmi-spotlight-item__compare">₹3,299</span>
+                            </div>
+                            <h4 class="sarlaxmi-spotlight-item__title">Alabaster Freshwater Pearl Drop</h4>
+                          </div>
+                        </a>
+                      </div>
+
+                      <!-- Prod 4: Golden Whim Polki Chandbalis -->
+                      <div class="sarlaxmi-spotlight-item" data-item-index="3">
+                        <a href="/collections/all" class="sarlaxmi-spotlight-item__link">
+                          <div class="sarlaxmi-spotlight-item__thumb">
+                            <img src="/assets/sarlaxmi-prod-golden-whim-earrings.jpg" alt="Golden Whim Polki Chandbalis" loading="lazy" width="220" height="220">
+                          </div>
+                          <div class="sarlaxmi-spotlight-item__info">
+                            <div class="sarlaxmi-spotlight-item__price-row">
+                              <span class="sarlaxmi-spotlight-item__price">₹1,499</span>
+                              <span class="sarlaxmi-spotlight-item__compare">₹2,899</span>
+                            </div>
+                            <h4 class="sarlaxmi-spotlight-item__title">Golden Whim Polki Chandbalis</h4>
+                          </div>
+                        </a>
+                      </div>
+
+                    </div>
+                  </div>
+
+                  <!-- Navigation Arrows & Shop All CTA -->
+                  <div class="sarlaxmi-spotlight__footer">
+                    <div class="sarlaxmi-spotlight__nav">
+                      <button type="button" class="sarlaxmi-spotlight-arrow sarlaxmi-spotlight-arrow--prev" data-action="prev" aria-label="Previous Product">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                      </button>
+                      <button type="button" class="sarlaxmi-spotlight-arrow sarlaxmi-spotlight-arrow--next is-active" data-action="next" aria-label="Next Product">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                      </button>
+                    </div>
+
+                    <a href="/collections/all" class="sarlaxmi-spotlight__shop-btn">
+                      <span>Shop Now</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </sarlaxmi-spotlight-showcase>
+    </div>
+
+
+    <!-- =========================================================================
+         SECTION 3: CURATED BANNER DUO (AS IN WHATSAPP VIDEO FRAME 25)
+         "Silver by Sarlaxmi" & "DHRUVA - Our most brilliant diamond"
+         ========================================================================= -->
+    <div class="sarlaxmi-duo-section page-width" style="padding-top: 30px; padding-bottom: 30px;">
+      <div class="sarlaxmi-duo-grid">
+        <!-- Card 1: Silver by Sarlaxmi -->
+        <a href="/collections/all" class="sarlaxmi-duo-card sarlaxmi-duo-card--silver">
+          <div class="sarlaxmi-duo-card__bg">
+            <img
+              src="/assets/sarlaxmi-photo-3.jpg"
+              alt="Silver by Sarlaxmi"
+              class="sarlaxmi-duo-card__img"
+              loading="lazy"
+            >
+            <div class="sarlaxmi-duo-card__overlay sarlaxmi-duo-card__overlay--dark"></div>
+          </div>
+          <div class="sarlaxmi-duo-card__content">
+            <div class="sarlaxmi-duo-card__badge-row">
+              <span class="sarlaxmi-duo-card__brand">SARLAXMI</span>
+              <span class="sarlaxmi-duo-card__tag">CRAFTED IN 925 SILVER</span>
+            </div>
+            <h3 class="sarlaxmi-duo-card__title">Silver by Sarlaxmi</h3>
+            <span class="sarlaxmi-duo-card__cta">
+              <span>SHOP NOW</span>
+              <span class="cta-arrow">▸</span>
+            </span>
+          </div>
+        </a>
+
+        <!-- Card 2: DHRUVA - Our most brilliant diamond -->
+        <a href="/collections/all" class="sarlaxmi-duo-card sarlaxmi-duo-card--dhruva">
+          <div class="sarlaxmi-duo-card__bg">
+            <img
+              src="/assets/sarlaxmi-hero-slide-1.jpg"
+              alt="DHRUVA - Our most brilliant diamond"
+              class="sarlaxmi-duo-card__img"
+              loading="lazy"
+            >
+            <div class="sarlaxmi-duo-card__overlay sarlaxmi-duo-card__overlay--dark"></div>
+          </div>
+          <div class="sarlaxmi-duo-card__content">
+            <div class="sarlaxmi-duo-card__badge-row">
+              <span class="sarlaxmi-duo-card__brand">DHRUVA</span>
+              <span class="sarlaxmi-duo-card__tag">73 FACETS BY SARLAXMI</span>
+            </div>
+            <h3 class="sarlaxmi-duo-card__title">Our most brilliant diamond</h3>
+            <span class="sarlaxmi-duo-card__cta">
+              <span>SHOP NOW</span>
+              <span class="cta-arrow">▸</span>
+            </span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+
+    <!-- =========================================================================
+         SECTION 4: THE SARLAXMI ADVANTAGE (AS IN WHATSAPP VIDEO FRAME 25 & 26)
+         ========================================================================= -->
+    <div class="sarlaxmi-advantage" style="padding-top: 30px; padding-bottom: 50px;">
+      <div class="page-width">
+        <div class="sarlaxmi-advantage__header text-center" style="margin-bottom: 35px;">
+          <span class="sarlaxmi-advantage__eyebrow" style="color: #9E2A2B; font-weight: 700; font-size: 13px; letter-spacing: 0.15em;">CARATLANE ADVANTAGE</span>
+          <h2 class="sarlaxmi-advantage__title" style="font-size: 2.2rem; font-weight: 800; color: #1E070D; margin-top: 4px;">The Sarlaxmi Advantage</h2>
+          <p class="sarlaxmi-advantage__subtitle" style="font-size: 14.5px; color: #6E5B63; max-width: 650px; margin: 8px auto 0;">Every single piece is backed by our certified quality standards, 15-day exchange, and lifetime color warranty.</p>
+        </div>
+
+        <div class="sarlaxmi-advantage__grid">
+          <!-- Card 1: 100% Certified 18K Gold -->
+          <div class="sarlaxmi-advantage__card">
+            <div class="sarlaxmi-advantage__icon-wrap">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#9E2A2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3 class="sarlaxmi-advantage__card-title">100% Certified 18K Gold</h3>
+            <p class="sarlaxmi-advantage__card-desc">Molecularly bonded 18K real gold PVD coating over medical-grade 316L steel. Hypoallergenic &amp; shower-safe.</p>
+            <span class="sarlaxmi-advantage__tag">Zero Tarnishing</span>
+          </div>
+
+          <!-- Card 2: 15-Day Easy Exchange -->
+          <div class="sarlaxmi-advantage__card">
+            <div class="sarlaxmi-advantage__icon-wrap">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#9E2A2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l6.23-5.19"></path></svg>
+            </div>
+            <h3 class="sarlaxmi-advantage__card-title">15-Day Easy Exchange</h3>
+            <p class="sarlaxmi-advantage__card-desc">Love it or exchange it with zero stress. Seamless doorstep pick-ups and full replacement assistance.</p>
+            <span class="sarlaxmi-advantage__tag">Hassle-Free Returns</span>
+          </div>
+
+          <!-- Card 3: Lifetime Color Warranty -->
+          <div class="sarlaxmi-advantage__card">
+            <div class="sarlaxmi-advantage__icon-wrap">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#9E2A2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <h3 class="sarlaxmi-advantage__card-title">Lifetime Color Warranty</h3>
+            <p class="sarlaxmi-advantage__card-desc">Shower, sweat, and swim without fading. If the gold luster ever dulls, we replace it instantly.</p>
+            <span class="sarlaxmi-advantage__tag">Guaranteed For Life</span>
+          </div>
+
+          <!-- Card 4: Insured Doorstep Delivery -->
+          <div class="sarlaxmi-advantage__card">
+            <div class="sarlaxmi-advantage__icon-wrap">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#9E2A2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            </div>
+            <h3 class="sarlaxmi-advantage__card-title">Insured Doorstep Delivery</h3>
+            <p class="sarlaxmi-advantage__card-desc">Tamper-evident luxury packaging dispatched with priority insured transit directly to your door.</p>
+            <span class="sarlaxmi-advantage__tag">Free Above ₹499</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- =========================================================================
+         SECTION 5: TREASURE CHEST BENTO GRID
+         ========================================================================= -->
+    <div class="sarlaxmi-bento-section page-width" style="padding-top: 20px; padding-bottom: 40px;">
+      <div class="sarlaxmi-bento-container">
+        <!-- Left Tall Card: Sarlaxmi Treasure Chest -->
+        <a href="/pages/treasure-chest" class="sarlaxmi-bento-card sarlaxmi-bento-card--tall">
+          <div class="sarlaxmi-bento-card__bg">
+            <img
+              src="/assets/sarlaxmi-gift-box-main.jpg"
+              alt="Sarlaxmi Treasure Chest"
+              class="sarlaxmi-bento-card__img"
+              loading="lazy"
+            >
+            <div class="sarlaxmi-bento-card__overlay sarlaxmi-bento-card__overlay--gradient"></div>
+          </div>
+          <div class="sarlaxmi-bento-card__content sarlaxmi-bento-card__content--top">
+            <div class="sarlaxmi-bento-badge">
+              <span class="sarlaxmi-bento-badge__icon">🎁</span>
+              <span class="sarlaxmi-bento-badge__sub">SARLAXMI</span>
+            </div>
+            <h3 class="sarlaxmi-bento-card__headline">TREASURE CHEST</h3>
+            <p class="sarlaxmi-bento-card__tagline">9=10 Monthly Saving Scheme<br><strong>Pay 9 Instalments, the 10th is on Us!</strong></p>
+          </div>
+        </a>
+
+        <!-- Right Column: 2 Stacked Cards -->
+        <div class="sarlaxmi-bento-column">
+          <!-- Card 2: Plain Gold Designs -->
+          <a href="/collections/all" class="sarlaxmi-bento-card sarlaxmi-bento-card--stacked">
+            <div class="sarlaxmi-bento-card__bg">
+              <img
+                src="/assets/sarlaxmi-prod-beads-ring.jpg"
+                alt="Plain Gold Designs"
+                class="sarlaxmi-bento-card__img"
+                loading="lazy"
+              >
+              <div class="sarlaxmi-bento-card__overlay sarlaxmi-bento-card__overlay--purple"></div>
+            </div>
+            <div class="sarlaxmi-bento-card__content">
+              <h3 class="sarlaxmi-bento-card__title">Plain Gold Designs</h3>
+              <p class="sarlaxmi-bento-card__desc">New &amp; Most-Loved Styles for the Festive Season</p>
+            </div>
+          </a>
+
+          <!-- Card 3: Everyday 18K Real Gold PVD -->
+          <a href="/collections/all" class="sarlaxmi-bento-card sarlaxmi-bento-card--stacked">
+            <div class="sarlaxmi-bento-card__bg">
+              <img
+                src="/assets/sarlaxmi-prod-garland-bracelet.jpg"
+                alt="Everyday Demi-Fine"
+                class="sarlaxmi-bento-card__img"
+                loading="lazy"
+              >
+              <div class="sarlaxmi-bento-card__overlay sarlaxmi-bento-card__overlay--beige"></div>
+            </div>
+            <div class="sarlaxmi-bento-card__content">
+              <span class="sarlaxmi-bento-card__subtitle">For the finest in gold choose</span>
+              <h3 class="sarlaxmi-bento-card__title">Everyday 18K Real Gold</h3>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- =========================================================================
+         SECTION 6: CURATED SIGNATURE COLLECTIONS
+         ========================================================================= -->
+    <div class="sarlaxmi-collections-rail" style="padding-top: 20px; padding-bottom: 40px;">
+      <div class="page-width">
+        <div class="sarlaxmi-collections-rail__header text-center" style="margin-bottom: 28px;">
+          <h2 class="sarlaxmi-collections-rail__title" style="font-size: 2.2rem; font-weight: 800; color: #470814; letter-spacing: 0.05em; text-transform: uppercase;">Sarlaxmi Collections</h2>
+          <div class="sarlaxmi-collections-rail__accent-bar" style="width: 60px; height: 3px; background: #D4AF37; margin: 10px auto 0;"></div>
+        </div>
+
+        <div class="sarlaxmi-collections-rail__grid sarlaxmi-collections-rail__grid--3col">
+          <!-- Collection 1: Falak -->
+          <div class="sarlaxmi-collection-portrait">
+            <div class="sarlaxmi-collection-portrait__media">
+              <img src="/assets/sarlaxmi-collection-falak.jpg" alt="Falak Collection" loading="lazy">
+              <div class="sarlaxmi-collection-portrait__overlay"></div>
+            </div>
+            <div class="sarlaxmi-collection-portrait__content">
+              <span class="sarlaxmi-collection-portrait__tag">ROYAL BLUE TANZANITE</span>
+              <h3 class="sarlaxmi-collection-portrait__name">FALAK</h3>
+              <p class="sarlaxmi-collection-portrait__sub">True Blue Tanzanites &amp; Certified Solitaire Edits</p>
+              <a href="/collections/all" class="sarlaxmi-collection-portrait__btn">
+                <span>Explore Falak Edit</span>
+                <span class="btn-arr">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Collection 2: Diya -->
+          <div class="sarlaxmi-collection-portrait">
+            <div class="sarlaxmi-collection-portrait__media">
+              <img src="/assets/sarlaxmi-collection-agni.jpg" alt="Diya Collection" loading="lazy">
+              <div class="sarlaxmi-collection-portrait__overlay"></div>
+            </div>
+            <div class="sarlaxmi-collection-portrait__content">
+              <span class="sarlaxmi-collection-portrait__tag">IMPERIAL POLKI</span>
+              <h3 class="sarlaxmi-collection-portrait__name">DIYA</h3>
+              <p class="sarlaxmi-collection-portrait__sub">Imperial Kundan, Uncut Polki &amp; Ruby Chokers</p>
+              <a href="/collections/all" class="sarlaxmi-collection-portrait__btn">
+                <span>Explore Diya Edit</span>
+                <span class="btn-arr">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Collection 3: Chandrakor -->
+          <div class="sarlaxmi-collection-portrait">
+            <div class="sarlaxmi-collection-portrait__media">
+              <img src="/assets/sarlaxmi-collection-chandrakor.jpg" alt="Chandrakor Collection" loading="lazy">
+              <div class="sarlaxmi-collection-portrait__overlay"></div>
+            </div>
+            <div class="sarlaxmi-collection-portrait__content">
+              <span class="sarlaxmi-collection-portrait__tag">CRESCENT HEIRLOOM</span>
+              <h3 class="sarlaxmi-collection-portrait__name">CHANDRAKOR</h3>
+              <p class="sarlaxmi-collection-portrait__sub">Heritage Crescent Motifs &amp; 18K Real Gold PVD</p>
+              <a href="/collections/all" class="sarlaxmi-collection-portrait__btn">
+                <span>Explore Chandrakor Edit</span>
+                <span class="btn-arr">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- =========================================================================
+         SECTION 7: BEST PICKS FOR YOUR BUDGET (PRODUCT SHELF SLIDER)
+         ========================================================================= -->
+    <div class="sarlaxmi-picks" style="padding-top: 30px; padding-bottom: 40px;" id="SarlaxmiPicks-Main">
+      <div class="page-width">
+        <div style="text-align: center; margin-bottom: 24px;">
+          <span style="font-size: 13px; font-weight: 700; color: #C69A57; letter-spacing: 0.12em; text-transform: uppercase;">FIND JEWELLERY IN YOUR BUDGET</span>
+          <h2 style="font-size: 2.2rem; font-weight: 800; color: #4D0B16; text-transform: uppercase; margin-top: 4px;">Best Picks for Your Budget</h2>
+          <p style="font-size: 14.5px; color: #665B6D; margin-top: 6px;">Luxury shouldn't come at a premium. Discover waterproof 18K gold demi-fine jewellery handcrafted for every occasion.</p>
+        </div>
+
+        <!-- Header: Pill Tabs on Left (Latest | Bestsellers), Arrows on Right -->
+        <div class="sarlaxmi-picks__header">
+          <div class="sarlaxmi-picks__tabs" role="tablist" aria-label="Product Selection">
+            <button type="button" class="sarlaxmi-picks__tab is-active" data-shelf-target="latest" role="tab" aria-selected="true">
+              Latest
+            </button>
+            <button type="button" class="sarlaxmi-picks__tab" data-shelf-target="bestsellers" role="tab" aria-selected="false">
+              Bestsellers
+            </button>
+          </div>
+
+          <div class="sarlaxmi-picks__arrows">
+            <button type="button" class="sarlaxmi-picks-arrow sarlaxmi-picks-arrow--prev" data-dir="prev" aria-label="Previous Products">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="sarlaxmi-picks-arrow sarlaxmi-picks-arrow--next is-active" data-dir="next" aria-label="Next Products">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- SHELF 1: LATEST -->
+        <div class="sarlaxmi-picks__shelf is-active" id="shelf-latest" role="tabpanel">
+          <div class="sarlaxmi-picks__viewport">
+            <div class="sarlaxmi-picks__track">
+
+              <!-- Card 1 -->
+              <div class="sarlaxmi-pick-card">
+                <div class="sarlaxmi-pick-card__gallery">
+                  <div class="sarlaxmi-pick-card__badge-row">
+                    <span class="sarlaxmi-badge sarlaxmi-badge--discount">50% OFF</span>
+                  </div>
+                  <button type="button" class="sarlaxmi-pick-wishlist-btn" aria-label="Add to wishlist">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                  </button>
+                  <a href="/collections/all" class="sarlaxmi-pick-card__img-link">
+                    <img src="/assets/sarlaxmi-prod-floral-heart-ring.jpg" alt="Floral Heart Solitaire Ring" class="sarlaxmi-pick-card__img" loading="lazy">
+                  </a>
+                  <div class="sarlaxmi-pick-card__dots">
+                    <span class="dot is-active"></span><span class="dot"></span><span class="dot"></span>
+                  </div>
+                </div>
+                <div class="sarlaxmi-pick-card__info">
+                  <div class="sarlaxmi-pick-card__price-row">
+                    <span class="sarlaxmi-pick-price">₹959</span>
+                    <span class="sarlaxmi-pick-compare">₹1,899</span>
+                    <span class="sarlaxmi-pick-discount-label">50% off</span>
+                  </div>
+                  <h3 class="sarlaxmi-pick-card__title"><a href="/collections/all">Floral Heart Solitaire Ring</a></h3>
+                  <div class="sarlaxmi-pick-card__tag-row">
+                    <span class="sarlaxmi-sub-tag">18K Real Gold • Waterproof</span>
+                  </div>
+                  <a href="/collections/all" class="sarlaxmi-pick-explore-btn">
+                    <span>EXPLORE DESIGN</span>
+                    <span class="btn-arrow">›</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="sarlaxmi-pick-card">
+                <div class="sarlaxmi-pick-card__gallery">
+                  <div class="sarlaxmi-pick-card__badge-row">
+                    <span class="sarlaxmi-badge sarlaxmi-badge--discount">47% OFF</span>
+                  </div>
+                  <button type="button" class="sarlaxmi-pick-wishlist-btn" aria-label="Add to wishlist">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                  </button>
+                  <a href="/collections/all" class="sarlaxmi-pick-card__img-link">
+                    <img src="/assets/sarlaxmi-prod-beads-ring.jpg" alt="Beads Anti-Tarnish Ring" class="sarlaxmi-pick-card__img" loading="lazy">
+                  </a>
+                  <div class="sarlaxmi-pick-card__dots">
+                    <span class="dot is-active"></span><span class="dot"></span><span class="dot"></span>
+                  </div>
+                </div>
+                <div class="sarlaxmi-pick-card__info">
+                  <div class="sarlaxmi-pick-card__price-row">
+                    <span class="sarlaxmi-pick-price">₹689</span>
+                    <span class="sarlaxmi-pick-compare">₹1,299</span>
+                    <span class="sarlaxmi-pick-discount-label">47% off</span>
+                  </div>
+                  <h3 class="sarlaxmi-pick-card__title"><a href="/collections/all">Beads Anti-Tarnish Ring</a></h3>
+                  <div class="sarlaxmi-pick-card__tag-row">
+                    <span class="sarlaxmi-sub-tag">Shower-Safe • 316L Steel</span>
+                  </div>
+                  <a href="/collections/all" class="sarlaxmi-pick-explore-btn">
+                    <span>EXPLORE DESIGN</span>
+                    <span class="btn-arrow">›</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="sarlaxmi-pick-card">
+                <div class="sarlaxmi-pick-card__gallery">
+                  <div class="sarlaxmi-pick-card__badge-row">
+                    <span class="sarlaxmi-badge sarlaxmi-badge--discount">50% OFF</span>
+                  </div>
+                  <button type="button" class="sarlaxmi-pick-wishlist-btn" aria-label="Add to wishlist">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                  </button>
+                  <a href="/collections/all" class="sarlaxmi-pick-card__img-link">
+                    <img src="/assets/sarlaxmi-prod-solenne-layered.jpg" alt="Solenne 18K Layered Duo" class="sarlaxmi-pick-card__img" loading="lazy">
+                  </a>
+                  <div class="sarlaxmi-pick-card__dots">
+                    <span class="dot is-active"></span><span class="dot"></span><span class="dot"></span>
+                  </div>
+                </div>
+                <div class="sarlaxmi-pick-card__info">
+                  <div class="sarlaxmi-pick-card__price-row">
+                    <span class="sarlaxmi-pick-price">₹1,359</span>
+                    <span class="sarlaxmi-pick-compare">₹2,699</span>
+                    <span class="sarlaxmi-pick-discount-label">50% off</span>
+                  </div>
+                  <h3 class="sarlaxmi-pick-card__title"><a href="/collections/all">Solenne 18K Layered Duo</a></h3>
+                  <div class="sarlaxmi-pick-card__tag-row">
+                    <span class="sarlaxmi-sub-tag">18K Real Gold PVD</span>
+                  </div>
+                  <a href="/collections/all" class="sarlaxmi-pick-explore-btn">
+                    <span>EXPLORE DESIGN</span>
+                    <span class="btn-arrow">›</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Card 4 -->
+              <div class="sarlaxmi-pick-card">
+                <div class="sarlaxmi-pick-card__gallery">
+                  <div class="sarlaxmi-pick-card__badge-row">
+                    <span class="sarlaxmi-badge sarlaxmi-badge--discount">48% OFF</span>
+                  </div>
+                  <button type="button" class="sarlaxmi-pick-wishlist-btn" aria-label="Add to wishlist">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                  </button>
+                  <a href="/collections/all" class="sarlaxmi-pick-card__img-link">
+                    <img src="/assets/sarlaxmi-prod-golden-whim-earrings.jpg" alt="Golden Whim Polki Chandbalis" class="sarlaxmi-pick-card__img" loading="lazy">
+                  </a>
+                  <div class="sarlaxmi-pick-card__dots">
+                    <span class="dot is-active"></span><span class="dot"></span><span class="dot"></span>
+                  </div>
+                </div>
+                <div class="sarlaxmi-pick-card__info">
+                  <div class="sarlaxmi-pick-card__price-row">
+                    <span class="sarlaxmi-pick-price">₹1,499</span>
+                    <span class="sarlaxmi-pick-compare">₹2,899</span>
+                    <span class="sarlaxmi-pick-discount-label">48% off</span>
+                  </div>
+                  <h3 class="sarlaxmi-pick-card__title"><a href="/collections/all">Golden Whim Polki Chandbalis</a></h3>
+                  <div class="sarlaxmi-pick-card__tag-row">
+                    <span class="sarlaxmi-sub-tag">Heritage • Handcrafted</span>
+                  </div>
+                  <a href="/collections/all" class="sarlaxmi-pick-explore-btn">
+                    <span>EXPLORE DESIGN</span>
+                    <span class="btn-arrow">›</span>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- =========================================================================
+         SECTION 8: STORE LOCATOR / MAISON EXPERIENCE
+         ========================================================================= -->
+    <div class="sarlaxmi-locator-section page-width" id="store-locator" style="padding-top: 30px; padding-bottom: 40px;">
+      <div class="sarlaxmi-locator-container">
+        <div class="sarlaxmi-locator-video-wrap">
+          <img src="/assets/sarlaxmi-store-video-poster.jpg" alt="Sarlaxmi Flagship Store" class="sarlaxmi-locator-video">
+          <div class="sarlaxmi-locator-overlay"></div>
+        </div>
+        <div class="sarlaxmi-locator-content">
+          <span class="sarlaxmi-locator-eyebrow">MAISON EXPERIENCE</span>
+          <h2 class="sarlaxmi-locator-heading">Find your favorite designs at a Store Nearby</h2>
+          <p class="sarlaxmi-locator-desc">Experience the brilliance in person. Walk into any of our flagship boutiques for complimentary ultrasonic jewellery cleaning and expert bridal consultations.</p>
+          <form class="sarlaxmi-locator-form" onsubmit="event.preventDefault(); alert('Locating nearest stores in Mumbai, Delhi, Bengaluru & Jaipur.');">
+            <input type="text" placeholder="Enter Pincode or City" required class="sarlaxmi-locator-input">
+            <button type="submit" class="sarlaxmi-locator-btn">LOCATE</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- =========================================================================
+         SECTION 9: SOCIAL PROOF & CUSTOMER REVIEWS
+         ========================================================================= -->
+    <div class="page-width" style="padding-top: 20px; padding-bottom: 40px;">
+      <div style="text-align: center; margin-bottom: 28px;">
+        <span style="font-size: 13px; font-weight: 700; color: #C69A57; letter-spacing: 0.12em; text-transform: uppercase;">SOCIAL PROOF</span>
+        <h2 style="font-size: 2.2rem; font-weight: 800; color: #470814; letter-spacing: 0.04em; text-transform: uppercase; margin-top: 4px;">#MYSARLAXMI — AS SEEN ON YOU</h2>
+        <p style="font-size: 14.5px; color: #665B6D; margin-top: 6px;">Tag @SarlaxmiJewels on Instagram to get featured in our royal gallery</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+        <div style="position: relative; border-radius: 14px; overflow: hidden; height: 260px;">
+          <img src="/assets/sarlaxmi-photo-1.jpg" alt="Customer look 1" style="width: 100%; height: 100%; object-fit: cover;">
+          <span style="position: absolute; bottom: 12px; left: 12px; background: rgba(0,0,0,0.65); color: #FFF; font-size: 11px; padding: 4px 10px; border-radius: 20px; font-weight: 600;">🛍️ Shop Solitaire Ring</span>
+        </div>
+        <div style="position: relative; border-radius: 14px; overflow: hidden; height: 260px;">
+          <img src="/assets/sarlaxmi-photo-3.jpg" alt="Customer look 2" style="width: 100%; height: 100%; object-fit: cover;">
+          <span style="position: absolute; bottom: 12px; left: 12px; background: rgba(0,0,0,0.65); color: #FFF; font-size: 11px; padding: 4px 10px; border-radius: 20px; font-weight: 600;">🛍️ Shop Chandbalis</span>
+        </div>
+        <div style="position: relative; border-radius: 14px; overflow: hidden; height: 260px;">
+          <img src="/assets/sarlaxmi-photo-4.jpg" alt="Customer look 3" style="width: 100%; height: 100%; object-fit: cover;">
+          <span style="position: absolute; bottom: 12px; left: 12px; background: rgba(0,0,0,0.65); color: #FFF; font-size: 11px; padding: 4px 10px; border-radius: 20px; font-weight: 600;">🛍️ Shop Lariat</span>
+        </div>
+        <div style="position: relative; border-radius: 14px; overflow: hidden; height: 260px;">
+          <img src="/assets/sarlaxmi-prod-blue-stone-ring.jpg" alt="Customer look 4" style="width: 100%; height: 100%; object-fit: cover;">
+          <span style="position: absolute; bottom: 12px; left: 12px; background: rgba(0,0,0,0.65); color: #FFF; font-size: 11px; padding: 4px 10px; border-radius: 20px; font-weight: 600;">🛍️ Shop Sapphire Ring</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reviews Grid -->
+    <div class="page-width" style="padding-top: 10px; padding-bottom: 50px;">
+      <div style="text-align: center; margin-bottom: 28px;">
+        <span style="font-size: 13px; font-weight: 700; color: #C69A57; letter-spacing: 0.12em; text-transform: uppercase;">REAL TESTIMONIALS</span>
+        <h2 style="font-size: 2.2rem; font-weight: 800; color: #470814; letter-spacing: 0.04em; text-transform: uppercase; margin-top: 4px;">OUR CUSTOMER STORIES</h2>
+        <p style="font-size: 14.5px; color: #665B6D; margin-top: 6px;">Rated 4.9/5 stars by over 50,000+ happy jewellery lovers across India</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;">
+        <div style="background: #FAF6F2; border: 1px solid #EAD8C7; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div style="color: #D4AF37; font-size: 16px; margin-bottom: 12px;">★★★★★</div>
+            <p style="font-size: 14.5px; line-height: 1.6; color: #333333; font-style: italic; margin: 0;">"The shine after 6 months of daily wear and showers is still 100% brand new! Sarlaxmi has genuinely replaced high-end gold jewellery for my office looks."</p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(0,0,0,0.06);">
+            <div style="width: 38px; height: 38px; background: #470814; color: #FFF; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;">P</div>
+            <div>
+              <div style="font-weight: 700; font-size: 14px; color: #221528;">Pooja Sharma <span style="color: #2E7D32; font-size: 12px;">✓ Verified Buyer</span></div>
+              <div style="font-size: 11.5px; color: #888888;">Bandra, Mumbai</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background: #FAF6F2; border: 1px solid #EAD8C7; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div style="color: #D4AF37; font-size: 16px; margin-bottom: 12px;">★★★★★</div>
+            <p style="font-size: 14.5px; line-height: 1.6; color: #333333; font-style: italic; margin: 0;">"The luxury unboxing velvet box and certificate felt exactly like shopping at Tanishq or CaratLane. Ordered 3 more pieces for my mother!"</p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(0,0,0,0.06);">
+            <div style="width: 38px; height: 38px; background: #470814; color: #FFF; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;">A</div>
+            <div>
+              <div style="font-weight: 700; font-size: 14px; color: #221528;">Ananya Mehra <span style="color: #2E7D32; font-size: 12px;">✓ Verified Buyer</span></div>
+              <div style="font-size: 11.5px; color: #888888;">Greater Kailash, Delhi</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="background: #FAF6F2; border: 1px solid #EAD8C7; border-radius: 16px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div style="color: #D4AF37; font-size: 16px; margin-bottom: 12px;">★★★★★</div>
+            <p style="font-size: 14.5px; line-height: 1.6; color: #333333; font-style: italic; margin: 0;">"Wore the Polki Chandbalis for my brother's sangeet and received endless compliments. Lightweight, zero itchiness, and so royal!"</p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 12px; margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(0,0,0,0.06);">
+            <div style="width: 38px; height: 38px; background: #470814; color: #FFF; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;">R</div>
+            <div>
+              <div style="font-weight: 700; font-size: 14px; color: #221528;">Ritu Kulkarni <span style="color: #2E7D32; font-size: 12px;">✓ Verified Buyer</span></div>
+              <div style="font-size: 11.5px; color: #888888;">Indiranagar, Bengaluru</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- =========================================================================
+         SECTION 10: VIP INSIDER NEWSLETTER
+         ========================================================================= -->
+    <div class="sarlaxmi-newsletter-section page-width" style="padding-bottom: 40px;">
+      <div class="sarlaxmi-newsletter-card" style="border-radius: 20px; background: linear-gradient(135deg, #4D0B16 0%, #2A040B 100%);">
+        <div class="sarlaxmi-newsletter-left">
+          <span class="sarlaxmi-newsletter-icon">🎁</span>
+          <div class="sarlaxmi-newsletter-headings">
+            <h3 class="sarlaxmi-newsletter-title">Join Sarlaxmi Insider</h3>
+            <p class="sarlaxmi-newsletter-sub">To discover enticing deals, latest arrivals, &amp; VIP secret sales</p>
+          </div>
+        </div>
+        <div class="sarlaxmi-newsletter-right">
+          <form class="sarlaxmi-newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Sarlaxmi VIP Insider!');">
+            <div class="sarlaxmi-newsletter-input-group" style="display: flex; gap: 10px; align-items: center; width: 100%;">
+              <input type="email" placeholder="Enter Email" required class="sarlaxmi-newsletter-input" style="flex: 1; height: 48px; border-radius: 8px; padding: 0 16px; font-size: 15px; border: none; outline: none; background: #FFFFFF; color: #111111;">
+              <button type="submit" class="sarlaxmi-newsletter-btn" style="background:#DE3163; color:#FFFFFF; font-weight:700; height: 48px; padding: 0 24px; border-radius: 8px; border: none; cursor: pointer; font-size: 14px; letter-spacing: 0.05em; white-space: nowrap;">SUBMIT</button>
+            </div>
+            <div class="sarlaxmi-newsletter-radios" style="display: flex; gap: 20px; margin-top: 10px; color: #FAF6F2; font-size: 13px;">
+              <label style="cursor: pointer;"><input type="radio" name="gender" value="female" checked> Female</label>
+              <label style="cursor: pointer;"><input type="radio" name="gender" value="male"> Male</label>
+              <label style="cursor: pointer;"><input type="radio" name="gender" value="other"> Other</label>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- =========================================================================
+       SECTION 11: 5-COLUMN DIRECTORY MAISON FOOTER
+       ========================================================================= -->
+  <footer class="sarlaxmi-footer">
+    <div class="page-width">
+      <div class="sarlaxmi-footer-top" style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 30px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 36px;">
+        <div style="display: flex; align-items: center; gap: 20px;">
+          <img src="/assets/sarlaxmi-luxora-logo.svg" alt="Sarlaxmi" style="height: 32px; filter: brightness(0) invert(1);">
+          <span style="font-size: 12.5px; color: #AA9FA2;">India's Premier Demi-Fine Jewellery Maison • Handcrafted 18K Real Gold</span>
+        </div>
+        <div style="display: flex; gap: 24px; color: #FAF6F2; font-size: 13px;">
+          <span>📞 +91 98765 43210</span>
+          <span>✉ care@sarlaxmi.com</span>
+          <span>24x7 Customer Support</span>
+        </div>
+      </div>
+
+      <div class="sarlaxmi-footer-grid" style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 30px;">
+        <div class="sarlaxmi-footer-col">
+          <h4 class="sarlaxmi-footer-col-title">KNOW YOUR JEWELLERY</h4>
+          <ul class="sarlaxmi-footer-links">
+            <li><a href="/pages/diamond-guide">Diamond Buying Guide</a></li>
+            <li><a href="/pages/jewellery-care">Jewellery Care Guide</a></li>
+            <li><a href="/pages/gemstones">Gemstones Guide</a></li>
+            <li><a href="/pages/gold-purity">18K Gold vs 22K Gold</a></li>
+            <li><a href="/pages/daily-rates">Daily Gold Rate Index</a></li>
+          </ul>
+        </div>
+
+        <div class="sarlaxmi-footer-col">
+          <h4 class="sarlaxmi-footer-col-title">SARLAXMI ADVANTAGE</h4>
+          <ul class="sarlaxmi-footer-links">
+            <li><a href="/pages/returns">15-Day Easy Returns</a></li>
+            <li><a href="/pages/shipping">Free Insured Shipping</a></li>
+            <li><a href="/pages/warranty">Lifetime Exchange Warranty</a></li>
+            <li><a href="/pages/certificate">BIS Hallmarked Certificate</a></li>
+            <li><a href="/pages/gift-wrap">Complimentary Gift Packaging</a></li>
+          </ul>
+        </div>
+
+        <div class="sarlaxmi-footer-col">
+          <h4 class="sarlaxmi-footer-col-title">CUSTOMER CARE</h4>
+          <ul class="sarlaxmi-footer-links">
+            <li><a href="#track-order">Track Your Order</a></li>
+            <li><a href="/pages/returns">Return &amp; Refund Policy</a></li>
+            <li><a href="/pages/shipping">Shipping &amp; Delivery Terms</a></li>
+            <li><a href="/pages/virtual-appointment">Book Virtual Appointment</a></li>
+            <li><a href="/pages/faqs">FAQs &amp; Help Desk</a></li>
+          </ul>
+        </div>
+
+        <div class="sarlaxmi-footer-col">
+          <h4 class="sarlaxmi-footer-col-title">ABOUT MAISON</h4>
+          <ul class="sarlaxmi-footer-links">
+            <li><a href="/pages/our-story">Our Heritage &amp; Story</a></li>
+            <li><a href="/pages/artisans">Ethical Sourcing &amp; Artisans</a></li>
+            <li><a href="/pages/press">Press Releases &amp; Media</a></li>
+            <li><a href="/pages/careers">Boutique Careers</a></li>
+            <li><a href="/pages/corporate-gifting">Corporate &amp; Bulk Gifting</a></li>
+          </ul>
+        </div>
+
+        <div class="sarlaxmi-footer-col">
+          <h4 class="sarlaxmi-footer-col-title">EXPERIENCE APP</h4>
+          <p style="font-size: 12.5px; color: #AA9FA2; line-height: 1.5; margin: 0 0 14px 0;">Shop &amp; Save more on app by redeeming exclusive VIP reward points.</p>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <a href="#" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); color: #FFF; padding: 8px 14px; border-radius: 8px; font-size: 12px; font-weight: 600; text-decoration: none; display: flex; align-items: center; gap: 8px;">🍎 App Store</a>
+            <a href="#" style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); color: #FFF; padding: 8px 14px; border-radius: 8px; font-size: 12px; font-weight: 600; text-decoration: none; display: flex; align-items: center; gap: 8px;">🤖 Google Play</a>
+          </div>
+          <div style="margin-top: 14px; display: flex; gap: 8px; font-size: 16px;">
+            <span>📷</span><span>📱</span><span>💼</span><span>📌</span><span>▶</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sarlaxmi-footer-bottom" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; color: #887B80;">
+        <div>&copy; 2026 Sarlaxmi Fine Jewellery Pvt. Ltd. All rights reserved. Handcrafted with Love in India.</div>
+        <div style="display: flex; gap: 14px;">
+          <span>UPI / GPay</span>
+          <span>VISA</span>
+          <span>MASTERCARD</span>
+          <span>RUPAY</span>
+          <span>NET BANKING</span>
+          <span>100% SECURE CHECKOUT</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 15% Welcome Offer Popup -->
+  <div id="sarlaxmi-offer-popup" class="sarlaxmi-popup-overlay" style="display: none;">
+    <div class="sarlaxmi-popup-modal">
+      <button type="button" class="sarlaxmi-popup-close" id="sarlaxmi-popup-close-btn">&times;</button>
+      <div class="sarlaxmi-popup-media">
+        <img src="/assets/sarlaxmi-photo-1.jpg" alt="15% Off Jewellery" class="sarlaxmi-popup-img">
+        <div class="sarlaxmi-popup-media-badge">FLAT 15% OFF</div>
+      </div>
+      <div class="sarlaxmi-popup-body">
+        <span class="sarlaxmi-popup-eyebrow">WELCOME TO SARLAXMI</span>
+        <h3 class="sarlaxmi-popup-title">Unlock ₹500 + Flat 15% OFF</h3>
+        <p class="sarlaxmi-popup-desc">Subscribe to our VIP Insider list to get instant discount codes and early access to limited luxury drops.</p>
+        <form class="sarlaxmi-popup-form" onsubmit="event.preventDefault(); alert('Welcome Code WELCOME15 copied!'); document.getElementById('sarlaxmi-offer-popup').style.display = 'none';">
+          <input type="email" placeholder="Enter your email address" required class="sarlaxmi-popup-input">
+          <button type="submit" class="sarlaxmi-popup-btn">CLAIM 15% DISCOUNT</button>
+        </form>
+        <div class="sarlaxmi-popup-terms">✦ Valid on 18K Real Gold &amp; Demi-Fine • Free Shipping Included</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

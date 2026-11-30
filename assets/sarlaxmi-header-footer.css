@@ -1,0 +1,788 @@
+
+:root {
+  --sarlaxmi-maroon: #7E1517;
+  --sarlaxmi-maroon-dark: #5C0F11;
+  --sarlaxmi-maroon-light: #9E1B1E;
+  --sarlaxmi-maroon-subtle: #FDF4F4;
+  --sarlaxmi-gold: #C69A57;
+  --sarlaxmi-gold-bright: #D4AF37;
+  --sarlaxmi-gold-bg: #FFF9EE;
+  --sarlaxmi-gold-border: #E5C378;
+  --sarlaxmi-border: #E5E0DA;
+  --sarlaxmi-text-dark: #282524;
+  --sarlaxmi-text-muted: #8C827A;
+  --font-body: 'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+}
+
+    /* ---------------- HEADER MAIN WRAPPER ---------------- */
+    .sarlaxmi-header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: #FFFFFF;
+      box-shadow: 0 2px 12px rgba(126, 21, 23, 0.08);
+      width: 100%;
+    }
+
+    /* ROW 1: BRAND LOGO + SEARCH + UTILITIES */
+    .sarlaxmi-header-top {
+      background: #FFFFFF;
+      border-bottom: 1px solid #ECE8E4;
+      width: 100%;
+    }
+
+    .sarlaxmi-header-top-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 8px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 68px;
+    }
+
+    /* Logo link */
+    .sarlaxmi-brand-logo {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .sarlaxmi-brand-logo img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Search Bar */
+    .sarlaxmi-search-wrapper {
+      flex: 1;
+      max-width: 580px;
+      margin: 0 40px;
+    }
+    .sarlaxmi-search-form {
+      display: flex;
+      align-items: center;
+      border: 1.5px solid var(--sarlaxmi-maroon);
+      border-radius: 22px;
+      background: #FFFFFF;
+      height: 40px;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+    .sarlaxmi-search-form:focus-within {
+      box-shadow: 0 0 0 3px rgba(126, 21, 23, 0.15);
+      border-color: var(--sarlaxmi-maroon-dark);
+    }
+    .sarlaxmi-search-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 0 16px;
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      color: var(--sarlaxmi-text-dark);
+      outline: none;
+    }
+    .sarlaxmi-search-input::placeholder {
+      color: var(--sarlaxmi-text-muted);
+      font-weight: 400;
+    }
+    .sarlaxmi-search-btn {
+      width: 46px;
+      height: 100%;
+      border: none;
+      background: linear-gradient(135deg, #9E1B1E 0%, #7E1517 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .sarlaxmi-search-btn:hover {
+      background: var(--sarlaxmi-maroon-dark);
+    }
+
+    /* Utilities on Right */
+    .sarlaxmi-utilities {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-shrink: 0;
+    }
+
+    .sarlaxmi-util-pill {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border: 1px solid var(--sarlaxmi-border);
+      border-radius: 12px;
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--sarlaxmi-text-dark);
+      text-decoration: none;
+      background: #FFFFFF;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .sarlaxmi-util-pill:hover {
+      border-color: var(--sarlaxmi-maroon);
+      background: var(--sarlaxmi-maroon-subtle);
+    }
+
+    .sarlaxmi-util-pill--treasure {
+      background: #FFF8F8;
+      border-color: #F7D5D6;
+    }
+    .sarlaxmi-badge-new {
+      position: absolute;
+      top: -8px;
+      right: 14px;
+      background: #E11D48;
+      color: #FFFFFF;
+      font-size: 8.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 1px 6px;
+      border-radius: 6px;
+      line-height: 1.2;
+    }
+
+    .sarlaxmi-util-pill--egold {
+      background: var(--sarlaxmi-gold-bg);
+      border: 1.5px solid var(--sarlaxmi-gold-border);
+      color: #8F6915;
+    }
+    .sarlaxmi-egold-tag {
+      background: linear-gradient(135deg, #F59E0B, #D97706);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 800;
+      border-radius: 8px;
+      padding: 1px 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .sarlaxmi-pincode-wrap {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      line-height: 1.2;
+      cursor: pointer;
+      padding: 0 4px;
+      white-space: nowrap;
+    }
+    .sarlaxmi-pincode-sub {
+      font-size: 9.5px;
+      color: var(--sarlaxmi-text-muted);
+      font-weight: 500;
+    }
+    .sarlaxmi-pincode-main {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sarlaxmi-maroon);
+    }
+
+    .sarlaxmi-lang-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--sarlaxmi-text-dark);
+      cursor: pointer;
+      background: #F5F2EE;
+      padding: 6px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+
+    .sarlaxmi-profile-avatar {
+      width: 32px;
+      height: 32px;
+      border: 1.5px solid var(--sarlaxmi-text-dark);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sarlaxmi-text-dark);
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .sarlaxmi-profile-avatar:hover {
+      border-color: var(--sarlaxmi-maroon);
+      color: var(--sarlaxmi-maroon);
+    }
+
+    .sarlaxmi-icon-btn {
+      color: var(--sarlaxmi-text-dark);
+      text-decoration: none;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+      transition: color 0.2s;
+    }
+    .sarlaxmi-icon-btn:hover {
+      color: var(--sarlaxmi-maroon);
+    }
+    .sarlaxmi-cart-count {
+      position: absolute;
+      top: -3px;
+      right: -5px;
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 700;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ---------------- ROW 2: CATEGORY NAVIGATION BAR ---------------- */
+    .sarlaxmi-category-strip {
+      background: var(--sarlaxmi-maroon);
+      width: 100%;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+    }
+    .sarlaxmi-category-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 44px;
+      position: relative;
+    }
+    .sarlaxmi-nav-list {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      height: 100%;
+    }
+    .sarlaxmi-nav-item {
+      position: relative;
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+    .sarlaxmi-nav-link {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      padding: 0 8px;
+      height: 100%;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.15s ease;
+      white-space: nowrap;
+      position: relative;
+    }
+    .sarlaxmi-nav-link:hover {
+      color: #FFE6E6;
+    }
+
+    .sarlaxmi-nav-item--silver .sarlaxmi-nav-link {
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .sarlaxmi-nav-item--silver .sarlaxmi-nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 8px;
+      right: 8px;
+      height: 3.5px;
+      background: var(--sarlaxmi-gold-bright);
+      border-radius: 2px 2px 0 0;
+    }
+
+    /* ---------------- MEGA MENUS ---------------- */
+    .sarlaxmi-mega-menu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: max-content;
+      max-width: 580px;
+      margin: 0;
+      background: #FFFFFF;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.16);
+      border: 1px solid #EAD8C7;
+      border-radius: 0 0 16px 16px;
+      padding: 28px 36px;
+      display: none;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+
+    .sarlaxmi-nav-item:hover .sarlaxmi-mega-menu {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr) 240px;
+      gap: 28px;
+      animation: sarlaxmiFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes sarlaxmiFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .sarlaxmi-mega-col h4 {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sarlaxmi-maroon);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 0 0 14px 0;
+      border-bottom: 1.5px solid #F7E8E8;
+      padding-bottom: 6px;
+    }
+    .sarlaxmi-mega-col ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .sarlaxmi-mega-col a {
+      color: #4A4A4A;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .sarlaxmi-mega-col a:hover {
+      color: var(--sarlaxmi-maroon);
+      transform: translateX(3px);
+      display: inline-block;
+      font-weight: 600;
+    }
+
+    .sarlaxmi-mega-promo {
+      background: #FFF9F8;
+      border: 1px solid #F5D5D5;
+      border-radius: 10px;
+      padding: 14px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .sarlaxmi-mega-promo img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+    .sarlaxmi-mega-promo p {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--sarlaxmi-maroon);
+      margin: 0 0 4px 0;
+    }
+    .sarlaxmi-mega-promo a {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--sarlaxmi-gold-bright);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* -------------------------------------------------------------------------
+       FOOTER STYLES
+    ------------------------------------------------------------------------- */
+
+    .sarlaxmi-revamped-footer {
+      width: 100%;
+      background: #3B080A;
+      color: #F5EFEB;
+      position: relative;
+    }
+
+    /* TOP TRUST PILLARS BAR */
+    .sarlaxmi-footer-trust-bar {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 24px 0;
+      background: rgba(0, 0, 0, 0.15);
+    }
+
+    .sarlaxmi-footer-trust-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .sarlaxmi-footer-trust-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .sarlaxmi-footer-trust-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: #F8D898;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .sarlaxmi-footer-trust-text h5 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin: 0 0 2px;
+      letter-spacing: 0.02em;
+    }
+
+    .sarlaxmi-footer-trust-text p {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.7);
+      margin: 0;
+    }
+
+    /* MAIN FOOTER 4-COLUMNS */
+    .sarlaxmi-footer-main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 60px 24px 44px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.3fr;
+      gap: 40px;
+    }
+
+    .sarlaxmi-footer-col-title {
+      font-family: var(--font-serif) !important;
+      font-size: 16px;
+      font-weight: 600;
+      color: #FFFFFF;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 20px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .sarlaxmi-footer-col-title::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 28px;
+      height: 2px;
+      background: #D4AF37;
+    }
+
+    /* COL 1: CONTACTS & BRAND */
+    .sarlaxmi-footer-brand-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .sarlaxmi-footer-logo-link {
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+
+    .sarlaxmi-footer-logo-img {
+      height: 48px;
+      width: auto;
+      filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
+    }
+
+    .sarlaxmi-footer-about-text {
+      font-size: 13px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.78);
+      margin: 0 0 8px;
+    }
+
+    .sarlaxmi-footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.5;
+    }
+
+    .sarlaxmi-footer-contact-item svg {
+      color: #F8D898;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .sarlaxmi-footer-contact-item a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .sarlaxmi-footer-contact-item a:hover {
+      color: #F8D898;
+    }
+
+    /* COL 2 & 3: LINKS LIST */
+    .sarlaxmi-footer-links-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .sarlaxmi-footer-links-list a {
+      color: rgba(255, 255, 255, 0.78);
+      text-decoration: none;
+      font-size: 13.5px;
+      transition: color 0.2s ease, transform 0.2s ease;
+      display: inline-block;
+    }
+
+    .sarlaxmi-footer-links-list a:hover {
+      color: #FFFFFF;
+      transform: translateX(4px);
+    }
+
+    /* COL 4: NEWSLETTER */
+    .sarlaxmi-footer-news-desc {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.82);
+      line-height: 1.5;
+      margin: 0 0 16px;
+    }
+
+    .sarlaxmi-footer-subscribe-box {
+      display: flex;
+      background: #FFFFFF;
+      border-radius: 28px;
+      padding: 4px 4px 4px 18px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+      margin-bottom: 10px;
+    }
+
+    .sarlaxmi-footer-subscribe-input {
+      border: none;
+      outline: none;
+      background: transparent;
+      font-size: 13px;
+      color: #1A1A1A;
+      flex-grow: 1;
+      min-width: 0;
+    }
+
+    .sarlaxmi-footer-subscribe-btn {
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 24px;
+      padding: 10px 22px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-footer-subscribe-btn:hover {
+      background: var(--sarlaxmi-maroon-dark);
+      transform: scale(1.04);
+    }
+
+    .sarlaxmi-footer-spam-note {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.55);
+      font-style: italic;
+      margin: 0 0 20px;
+    }
+
+    /* SOCIAL ICONS */
+    .sarlaxmi-footer-socials {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sarlaxmi-footer-social-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-footer-social-btn:hover {
+      background: #D4AF37;
+      color: #1E0E02;
+      border-color: #D4AF37;
+      transform: translateY(-3px);
+    }
+
+    /* BOTTOM COPYRIGHT & PAYMENT BAR */
+    .sarlaxmi-footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 22px 0;
+      background: rgba(0, 0, 0, 0.25);
+    }
+
+    .sarlaxmi-footer-bottom-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .sarlaxmi-footer-payments {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sarlaxmi-payment-pill {
+      background: rgba(255, 255, 255, 0.95);
+      color: #1A1A1A;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.04em;
+    }
+
+    /* BACK TO TOP BUTTON */
+    .sarlaxmi-back-to-top {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      color: var(--sarlaxmi-maroon);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-back-to-top:hover {
+      transform: translateY(-4px);
+      background: #F8D898;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .sarlaxmi-mood-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+      .sarlaxmi-footer-trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+      .sarlaxmi-footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 36px;
+      }
+      .sarlaxmi-insider-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 28px;
+      }
+      .sarlaxmi-insider-right {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sarlaxmi-mood-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+      .sarlaxmi-footer-trust-grid {
+        grid-template-columns: 1fr;
+      }
+      .sarlaxmi-footer-main {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+      }
+      .sarlaxmi-footer-bottom-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 14px;
+      }
+    }
+
+  
+    /* -------------------------------------------------------------------------
+       GOKWIK PAYMENT GATEWAY & 1-CLICK CHECKOUT STYLING
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-payment-pill.gokwik-pill {
+      background: linear-gradient(135deg, #7E1517 0%, #4D090B 100%) !important;
+      color: #F8D898 !important;
+      border: 1px solid rgba(212, 175, 55, 0.5) !important;
+
+
+/* ACTIVE NAV LINK INDICATOR */
+.sarlaxmi-nav-link.active,
+.sarlaxmi-nav-item.active > .sarlaxmi-nav-link {
+  color: var(--sarlaxmi-gold-bright) !important;
+  font-weight: 700 !important;
+  position: relative;
+}
+.sarlaxmi-nav-link.active::after,
+.sarlaxmi-nav-item.active > .sarlaxmi-nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0px;
+  left: 8px;
+  right: 8px;
+  height: 3.5px;
+  background: var(--sarlaxmi-gold-bright);
+  border-radius: 2px 2px 0 0;
+}

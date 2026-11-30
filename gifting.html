@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Luxury Gifting & Curated Care Packages | Sarlaxmi Fine Jewellery</title>
+  <meta name="description" content="Discover SarLaxmi's royal care packages and bespoke gifting edits. Certified 18K Real Gold demi-fine jewellery paired with artisanal treats and wax-sealed notes.">
+  <link rel="canonical" href="https://sarlaxmi.com/collections/gifting">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Figtree:ital,wght@0,300..900;1,300..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  
+  <!-- Master Header & Footer CSS -->
+  <link rel="stylesheet" href="/assets/sarlaxmi-header-footer.css">
+  <!-- Unified Cart Drawer CSS -->
+  <link rel="stylesheet" href="/assets/sarlaxmi-cart-drawer.css">
+
+  <style>
+    :root {
+      --sarlaxmi-maroon: #7E1517;
+      --sarlaxmi-maroon-dark: #3B080A;
+      --sarlaxmi-maroon-deep: #2A0507;
+      --sarlaxmi-gold: #C69A57;
+      --sarlaxmi-gold-bright: #E5B869;
+      --sarlaxmi-sand: #FAF7F2;
+      --sarlaxmi-cream: #FFFDF9;
+      --sarlaxmi-border: #E8E2D9;
+      --sarlaxmi-text-dark: #1E1B18;
+      --sarlaxmi-text-muted: #7A726A;
+      --font-body: 'Figtree', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-display: 'Cinzel', serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--sarlaxmi-sand);
+      color: var(--sarlaxmi-text-dark);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* -------------------------------------------------------------------------
+       HERO CAMPAIGN BANNER (CARATLANE / SARLAXMI OFFICIAL 1400x500 FORMAT)
+       ------------------------------------------------------------------------- */
+    .gifting-hero-section {
+      width: 100%;
+      max-width: 1360px;
+      margin: 20px auto 35px;
+      padding: 0 16px;
+    }
+
+    .gifting-banner-container {
+      position: relative;
+      width: 100%;
+      height: 480px;
+      border-radius: 24px;
+      overflow: hidden;
+      background-color: #20080C;
+      background-image: url('/assets/gifting_real_banner.jpg');
+      background-size: cover;
+      background-position: right center;
+      background-repeat: no-repeat;
+      box-shadow: 0 16px 40px rgba(42, 5, 7, 0.16);
+      display: flex;
+      align-items: center;
+    }
+
+    /* Side Arrow Navigation Buttons */
+    .gifting-banner-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 20px;
+      transition: all 0.25s ease;
+      z-index: 5;
+    }
+    .gifting-banner-arrow:hover {
+      background: var(--sarlaxmi-maroon);
+      border-color: var(--sarlaxmi-gold-bright);
+      color: #FFFFFF;
+      transform: translateY(-50%) scale(1.08);
+    }
+    .gifting-banner-arrow.prev { left: 20px; }
+    .gifting-banner-arrow.next { right: 20px; }
+
+    /* Banner Editorial Content on Left */
+    .gifting-banner-content {
+      position: relative;
+      z-index: 3;
+      max-width: 580px;
+      padding: 40px 24px 40px 60px;
+      color: #FFFFFF;
+    }
+
+    .gifting-banner-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(198, 154, 87, 0.2);
+      border: 1px solid var(--sarlaxmi-gold);
+      color: var(--sarlaxmi-gold-bright);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 18px;
+    }
+
+    .gifting-banner-title {
+      font-family: var(--font-serif);
+      font-size: 46px;
+      line-height: 1.15;
+      font-weight: 500;
+      color: #FFFFFF;
+      margin-bottom: 16px;
+      letter-spacing: -0.01em;
+    }
+
+    .gifting-banner-title em {
+      font-style: italic;
+      color: var(--sarlaxmi-gold-bright);
+    }
+
+    .gifting-banner-desc {
+      font-size: 15px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 26px;
+      max-width: 480px;
+    }
+
+    .gifting-banner-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 28px;
+      background: #FFFFFF;
+      color: var(--sarlaxmi-maroon-dark);
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 30px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+      transition: all 0.3s ease;
+    }
+    .gifting-banner-btn:hover {
+      background: var(--sarlaxmi-gold-bright);
+      color: #1A0D00;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(229, 184, 105, 0.4);
+    }
+
+    /* -------------------------------------------------------------------------
+       CATEGORY FILTER PILLS & SORT CONTROLS
+       ------------------------------------------------------------------------- */
+    .gifting-nav-strip {
+      max-width: 1360px;
+      margin: 0 auto 20px;
+      padding: 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 10px;
+    }
+
+    .gifting-pill {
+      padding: 9px 18px;
+      border-radius: 25px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--sarlaxmi-border);
+      background: #FFFFFF;
+      color: var(--sarlaxmi-text-dark);
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .gifting-pill:hover {
+      border-color: var(--sarlaxmi-maroon);
+      color: var(--sarlaxmi-maroon);
+    }
+    .gifting-pill.active {
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      border-color: var(--sarlaxmi-maroon);
+      box-shadow: 0 4px 12px rgba(126, 21, 23, 0.2);
+    }
+
+    /* Sub-bar with Breadcrumb & Count */
+    .gifting-sub-bar {
+      max-width: 1360px;
+      margin: 0 auto 25px;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: 13px;
+      color: var(--sarlaxmi-text-muted);
+    }
+
+    .gifting-breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .gifting-breadcrumb a {
+      color: var(--sarlaxmi-text-muted);
+      text-decoration: none;
+    }
+    .gifting-breadcrumb a:hover {
+      color: var(--sarlaxmi-maroon);
+    }
+    .gifting-breadcrumb span.active {
+      color: var(--sarlaxmi-maroon);
+      font-weight: 600;
+    }
+
+    .gifting-sort-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .gifting-sort-select {
+      padding: 8px 14px;
+      border: 1px solid var(--sarlaxmi-border);
+      border-radius: 8px;
+      font-size: 13px;
+      background: #FFFFFF;
+      color: var(--sarlaxmi-text-dark);
+      cursor: pointer;
+      outline: none;
+    }
+
+    /* -------------------------------------------------------------------------
+       PRODUCTS GRID (IDENTICAL TO THE-HEIRLOOM & THE-BADDIE)
+       ------------------------------------------------------------------------- */
+    .gifting-grid-wrap {
+      max-width: 1360px;
+      margin: 0 auto 60px;
+      padding: 0 16px;
+    }
+
+    .gifting-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    @media (max-width: 1100px) {
+      .gifting-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    @media (max-width: 768px) {
+      .gifting-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+      .gifting-banner-container {
+        height: auto;
+        min-height: 420px;
+      }
+      .gifting-banner-content {
+        padding: 30px 20px;
+      }
+      .gifting-banner-title {
+        font-size: 32px;
+      }
+      .gifting-banner-arrow {
+        display: none;
+      }
+    }
+
+    /* Product Card */
+    .gifting-card {
+      background: #FFFFFF;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--sarlaxmi-border);
+      display: flex;
+      flex-direction: column;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .gifting-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+      border-color: #D9CFC4;
+    }
+
+    /* Media Box & Hover Flip */
+    .gifting-card-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #FAF7F2;
+      overflow: hidden;
+    }
+    .gifting-card-media a {
+      display: block;
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+    .gifting-card-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.4s ease, transform 0.5s ease;
+    }
+    .gifting-card-img.secondary {
+      opacity: 0;
+    }
+    .gifting-card:hover .gifting-card-img.primary {
+      opacity: 0;
+    }
+    .gifting-card:hover .gifting-card-img.secondary {
+      opacity: 1;
+      transform: scale(1.03);
+    }
+
+    /* Badges */
+    .gifting-card-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 4px;
+      z-index: 2;
+    }
+
+    .gifting-card-wishlist {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: #4A4540;
+      transition: all 0.2s ease;
+      z-index: 2;
+    }
+    .gifting-card-wishlist:hover {
+      background: #FFFFFF;
+      color: var(--sarlaxmi-maroon);
+      transform: scale(1.1);
+    }
+
+    /* Card Details */
+    .gifting-card-info {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .gifting-card-cat {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--sarlaxmi-gold);
+      margin-bottom: 6px;
+    }
+
+    .gifting-card-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--sarlaxmi-text-dark);
+      line-height: 1.35;
+      margin-bottom: 10px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 38px;
+    }
+
+    .gifting-card-pricing {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: auto;
+      margin-bottom: 14px;
+    }
+
+    .gifting-card-price {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--sarlaxmi-text-dark);
+    }
+
+    .gifting-card-compare {
+      font-size: 12.5px;
+      color: #9E948A;
+      text-decoration: line-through;
+    }
+
+    .gifting-card-discount {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #2E7D32;
+    }
+
+    /* Add to Cart Button */
+    .gifting-card-btn {
+      width: 100%;
+      padding: 10px 14px;
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .gifting-card-btn:hover {
+      background: var(--sarlaxmi-maroon-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(126, 21, 23, 0.25);
+    }
+
+    /* -------------------------------------------------------------------------
+       BESPOKE GIFT BUILDER PROMO STRIP (INTERACTIVE LUXURY ADDITION)
+       ------------------------------------------------------------------------- */
+    .gifting-bespoke-strip {
+      max-width: 1360px;
+      margin: 20px auto 60px;
+      padding: 0 16px;
+    }
+    .gifting-bespoke-card {
+      background: linear-gradient(135deg, #3B080A 0%, #20080C 100%);
+      border-radius: 20px;
+      padding: 40px;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+      box-shadow: 0 12px 30px rgba(42, 5, 7, 0.15);
+      border: 1px solid rgba(198, 154, 87, 0.3);
+    }
+    .gifting-bespoke-text h3 {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      color: #FFFFFF;
+      margin-bottom: 10px;
+    }
+    .gifting-bespoke-text p {
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.85);
+      max-width: 650px;
+      line-height: 1.55;
+    }
+    .gifting-bespoke-action .btn-build {
+      padding: 14px 30px;
+      background: var(--sarlaxmi-gold-bright);
+      color: #1A0D00;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .gifting-bespoke-action .btn-build:hover {
+      background: #FFFFFF;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MASTER CENTRALIZED HEADER -->
+  <header class="sarlaxmi-header-wrapper">
+    <!-- ROW 1: BRAND LOGO + SEARCH BAR + UTILITY PILLS -->
+    <div class="sarlaxmi-header-top">
+      <div class="sarlaxmi-header-top-inner">
+        <!-- Official Sarlaxmi User Logo -->
+        <a href="/" class="sarlaxmi-brand-logo">
+          <img src="/assets/sarlaxmi-official-user-logo.png" alt="Sarlaxmi Jewellery">
+        </a>
+
+        <!-- Search Bar with Maroon Border & Maroon Search Button -->
+        <div class="sarlaxmi-search-wrapper">
+          <form action="/search" method="get" class="sarlaxmi-search-form" role="search">
+            <input type="text" name="q" placeholder="Search" class="sarlaxmi-search-input" autocomplete="off">
+            <button type="submit" class="sarlaxmi-search-btn" aria-label="Search">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.5" y2="16.5"></line></svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right Actions: Clean Luxury Wishlist & Cart -->
+        <div class="sarlaxmi-utilities">
+          <a href="/pages/wishlist" class="sarlaxmi-icon-btn" aria-label="Wishlist" title="View Wishlist">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#282524" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </a>
+
+          <a href="/cart" class="sarlaxmi-icon-btn" aria-label="Cart" title="View Shopping Bag">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#282524" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="sarlaxmi-cart-count">1</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 2: DEEP MAROON (#7E1517) CATEGORY BAR WITH MEGA MENUS -->
+    <div class="sarlaxmi-category-strip">
+      <div class="sarlaxmi-category-inner">
+        <ul class="sarlaxmi-nav-list">
+          
+          <!-- 1. Home -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/" class="sarlaxmi-nav-link">Home</a>
+          </li>
+
+          <!-- 2. Shop (Dropdown from Image 3) -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/all" class="sarlaxmi-nav-link">Shop ▾</a>
+            <div class="sarlaxmi-mega-menu" style="width: auto; min-width: 540px; padding: 24px 28px;">
+              <div class="sarlaxmi-mega-col" style="min-width: 220px;">
+                <h4 style="color: var(--sarlaxmi-maroon); font-size: 11.5px; letter-spacing: 0.12em;">CATEGORIES</h4>
+                <ul style="gap: 10px;">
+                  <li><a href="/collections/anklets">Anklets</a></li>
+                  <li><a href="/collections/arm-cuffs">Arm Cuffs</a></li>
+                  <li><a href="/collections/earrings">Earrings</a></li>
+                  <li><a href="/collections/bracelets">Bracelets</a></li>
+                  <li><a href="/collections/necklaces">Necklaces</a></li>
+                </ul>
+              </div>
+              <div class="sarlaxmi-mega-col" style="min-width: 220px;">
+                <h4 style="color: var(--sarlaxmi-maroon); font-size: 11.5px; letter-spacing: 0.12em;">MORE SPECIALS</h4>
+                <ul style="gap: 10px;">
+                  <li><a href="/collections/nose-pins-waist-chains">Nose Pins and Waist Chains</a></li>
+                  <li><a href="/collections/pony-bands">Pony Bands</a></li>
+                  <li><a href="/collections/rings">Rings</a></li>
+                  <li><a href="/collections/the-luxe-edit">The Luxe Edit</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <!-- 3. Lucky and Spritual -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/lucky-and-spritual" class="sarlaxmi-nav-link">Lucky and Spritual</a>
+          </li>
+
+          <!-- 4. Self Love -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/self-love" class="sarlaxmi-nav-link">Self Love</a>
+          </li>
+
+          <!-- 5. The Baddie -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/the-baddie" class="sarlaxmi-nav-link">The Baddie</a>
+          </li>
+
+          <!-- 6. The Heirloom -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/the-heirloom" class="sarlaxmi-nav-link">The Heirloom</a>
+          </li>
+
+          <!-- 7. Trendy Workwear -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/trendy-workwear" class="sarlaxmi-nav-link">Trendy Workwear</a>
+          </li>
+
+          <!-- 8. Gifting Packages (Dropdown) -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/gifting" class="sarlaxmi-nav-link active">Gifting Packages ▾</a>
+            <div class="sarlaxmi-mega-menu" style="width: auto; min-width: 280px; padding: 20px 24px;">
+              <div class="sarlaxmi-mega-col" style="min-width: 220px;">
+                <h4 style="color: var(--sarlaxmi-maroon); font-size: 11.5px; letter-spacing: 0.12em;">CURATED GIFT BOXES</h4>
+                <ul style="gap: 10px;">
+                  <li><a href="/products/get-well-soon-package">Get Well Soon Package</a></li>
+                  <li><a href="/products/heartbreak-package">Heartbreak Package</a></li>
+                  <li><a href="/products/congratulations-package">Congratulations Package</a></li>
+                  <li><a href="/products/all-the-best-package">All the Best Package</a></li>
+                  <li><a href="/products/love-you-package">Love You Package</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <!-- 9. About Us -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/pages/about-us" class="sarlaxmi-nav-link">About Us</a>
+          </li>
+
+          <!-- 10. Contact -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/pages/contact" class="sarlaxmi-nav-link">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO LUXURY CAMPAIGN BANNER -->
+    <section class="gifting-hero-section">
+      <div class="gifting-banner-container">
+        <!-- Arrow Navigation Buttons -->
+        <button class="gifting-banner-arrow prev" aria-label="Previous Slide">&#8249;</button>
+        <button class="gifting-banner-arrow next" aria-label="Next Slide">&#8250;</button>
+
+        <!-- Banner Text on Left -->
+        <div class="gifting-banner-content">
+          <div class="gifting-banner-pill">&#10022; THE LUXURY GIFTING EDIT</div>
+          <h1 class="gifting-banner-title">
+            Treasures wrapped in <em>love</em>, crafted to cherish.
+          </h1>
+          <p class="gifting-banner-desc">
+            Bespoke care packages featuring certified 18KT gold demi-fine jewellery, velvet keepsake boxes, artisanal sweets, and personalized wax-sealed letters.
+          </p>
+          <a href="#giftingGrid" class="gifting-banner-btn">
+            EXPLORE GIFT HAMPERS &#9654;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORY FILTER PILLS -->
+    <div class="gifting-nav-strip">
+      <button class="gifting-pill active" onclick="filterGifts('all', this)">&#10022; All Gifts &amp; Hampers (19)</button>
+      <button class="gifting-pill" onclick="filterGifts('Curated Care Packages', this)">&#127873; Curated Care Packages (5)</button>
+      <button class="gifting-pill" onclick="filterGifts('Romantic Jewellery', this)">&#128150; Romantic Jewellery (7)</button>
+      <button class="gifting-pill" onclick="filterGifts('Bestseller Gifts', this)">&#10024; Bestseller Gifts (5)</button>
+      <button class="gifting-pill" onclick="filterGifts('Gift Sets & Combos', this)">&#128141; Gift Sets &amp; Combos (2)</button>
+    </div>
+
+    <!-- SUB-BAR WITH BREADCRUMB & SORT -->
+    <div class="gifting-sub-bar" id="giftingGrid">
+      <div class="gifting-breadcrumb">
+        <a href="/">Home</a>
+        <span>&rsaquo;</span>
+        <a href="/collections">Collections</a>
+        <span>&rsaquo;</span>
+        <span class="active">Gifting Packages</span>
+      </div>
+
+      <div class="gifting-sort-wrap">
+        <span id="giftingProductCount">Showing 19 Luxury Gift Items</span>
+        <select class="gifting-sort-select" onchange="sortGifts(this.value)">
+          <option value="featured">Featured Gifts</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="discount-desc">Biggest Savings</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- 4-COLUMN PRODUCTS GRID -->
+    <section class="gifting-grid-wrap">
+      <div class="gifting-grid" id="giftingGridContainer">
+        <!-- Rendered dynamically by JavaScript -->
+      </div>
+    </section>
+
+    <!-- BESPOKE HAMPER BUILDER STRIP -->
+    <div class="gifting-bespoke-strip">
+      <div class="gifting-bespoke-card">
+        <div class="gifting-bespoke-text">
+          <h3>Build Your Own Custom Care Package</h3>
+          <p>Handpick your loved one's favorite 18K solid gold pieces, select a luxury keepsake velvet box, pair with artisanal gourmet confections, and include a personalized handwritten wax-sealed letter delivered with zero billing invoices.</p>
+        </div>
+        <div class="gifting-bespoke-action">
+          <button class="btn-build" onclick="alert('Bespoke Care Package Concierge: Please add your chosen jewels and mention custom gift notes in cart!')">
+            <span>START CUSTOM HAMPER &#9654;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- MASTER CENTRALIZED LUXURY MAROON FOOTER -->
+  <footer class="sarlaxmi-revamped-footer" role="contentinfo">
+    
+    <!-- TOP TRUST PILLARS STRIP -->
+    <div class="sarlaxmi-footer-trust-bar">
+      <div class="sarlaxmi-footer-trust-grid">
+        <div class="sarlaxmi-footer-trust-item">
+          <div class="sarlaxmi-footer-trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div class="sarlaxmi-footer-trust-text">
+            <h5>100% Certified Jewels</h5>
+            <p>18KT Real Gold & Demi-Fine Quality</p>
+          </div>
+        </div>
+
+        <div class="sarlaxmi-footer-trust-item">
+          <div class="sarlaxmi-footer-trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </div>
+          <div class="sarlaxmi-footer-trust-text">
+            <h5>Free Insured Shipping</h5>
+            <p>Pan-India Express Safe Transit</p>
+          </div>
+        </div>
+
+        <div class="sarlaxmi-footer-trust-item">
+          <div class="sarlaxmi-footer-trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+          </div>
+          <div class="sarlaxmi-footer-trust-text">
+            <h5>2-Day Easy Return & Exchange</h5>
+            <p>Hassle-Free Pickups within 48 Hours</p>
+          </div>
+        </div>
+
+        <div class="sarlaxmi-footer-trust-item">
+          <div class="sarlaxmi-footer-trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <div class="sarlaxmi-footer-trust-text">
+            <h5>Rajasthan Heritage</h5>
+            <p>Handcrafted Master Craftsmanship</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN 4-COLUMN FOOTER BODY -->
+    <div class="sarlaxmi-footer-main">
+      
+      <!-- COL 1: CONTACTS & BRAND STORY -->
+      <div class="sarlaxmi-footer-brand-wrap">
+        <a href="/" class="sarlaxmi-footer-logo-link" aria-label="Sarlaxmi Home">
+          <img src="/assets/sarlaxmi-official-user-logo-tight.png" alt="Sarlaxmi Jewellery Logo" class="sarlaxmi-footer-logo-img">
+        </a>
+        <p class="sarlaxmi-footer-about-text">
+          Sarlaxmi offers premium Demi-fine jewellery and handcrafted royal gold designs for every occasion, celebrating the empowered modern woman.
+        </p>
+        
+        <div class="sarlaxmi-footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span><strong>Phone:</strong> <a href="tel:+917737710399">+91-7737710399</a></span>
+        </div>
+
+        <div class="sarlaxmi-footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span><strong>Email:</strong> <a href="mailto:sarlaxmijewels@gmail.com">sarlaxmijewels@gmail.com</a></span>
+        </div>
+
+        <div class="sarlaxmi-footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <span><strong>Address:</strong> C-192, Panchsheel nagar, near Bravia residency, Ajmer, Rajasthan. Pincode:- 305004</span>
+        </div>
+      </div>
+
+      <!-- COL 2: SHOP COLLECTIONS -->
+      <div>
+        <h4 class="sarlaxmi-footer-col-title">Collections</h4>
+        <ul class="sarlaxmi-footer-links-list">
+          <li><a href="/collections/rings">Rings & Bands</a></li>
+          <li><a href="/collections/earrings">Earrings & Drops</a></li>
+          <li><a href="/collections/necklaces">Necklaces & Chokers</a></li>
+          <li><a href="/collections/bracelets">Bracelets & Cuffs</a></li>
+          <li><a href="/collections/anklets">Anklets & Payals</a></li>
+          <li><a href="/collections/gold-coins">24K Gold Coins</a></li>
+          <li><a href="/collections/gifting">Gift Your Loved Ones</a></li>
+          <li><a href="/collections/new-arrivals">New Arrivals</a></li>
+        </ul>
+      </div>
+
+      <!-- COL 3: QUICK LINKS & POLICIES -->
+      <div>
+        <h4 class="sarlaxmi-footer-col-title">Quick Links</h4>
+        <ul class="sarlaxmi-footer-links-list">
+          <li><a href="/pages/about-us">About Us</a></li>
+          <li><a href="/pages/contact">Contact Us</a></li>
+          <li><a href="/pages/terms-and-condition">Terms & Conditions</a></li>
+          <li><a href="/pages/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/pages/shipping-policy">Shipping Policy</a></li>
+          <li><a href="/pages/return-and-refunds">2-Day Return & Exchange Policy</a></li>
+          <li><a href="/pages/faqs">Jewellery Care & FAQs</a></li>
+        </ul>
+      </div>
+
+      <!-- COL 4: NEWSLETTER & SOCIAL -->
+      <div>
+        <h4 class="sarlaxmi-footer-col-title">Our Newsletter</h4>
+        <p class="sarlaxmi-footer-news-desc">Join our list and get Latest Updates on Offers & New Launches.</p>
+        
+        <form class="sarlaxmi-footer-subscribe-box" onsubmit="event.preventDefault(); window.handleFooterSubscribe(this);">
+          <input type="email" required placeholder="Your email address" class="sarlaxmi-footer-subscribe-input" aria-label="Subscribe email">
+          <button type="submit" class="sarlaxmi-footer-subscribe-btn">Subscribe</button>
+        </form>
+        <p class="sarlaxmi-footer-spam-note">*Don't worry, we don't spam.</p>
+
+        <!-- SOCIAL ICONS -->
+        <div class="sarlaxmi-footer-socials">
+          <a href="https://facebook.com" class="sarlaxmi-footer-social-btn" target="_blank" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="https://instagram.com" class="sarlaxmi-footer-social-btn" target="_blank" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="https://wa.me/917737710399" class="sarlaxmi-footer-social-btn" target="_blank" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM COPYRIGHT & PAYMENT BAR -->
+    <div class="sarlaxmi-footer-bottom">
+      <div class="sarlaxmi-footer-bottom-container">
+        <div>Copyright © 2026 SarLaxmi Jewellery. All rights reserved.</div>
+        
+        <div class="sarlaxmi-footer-payments">
+          
+          <span class="sarlaxmi-payment-pill">UPI</span>
+          <span class="sarlaxmi-payment-pill">VISA</span>
+          <span class="sarlaxmi-payment-pill">MASTERCARD</span>
+          <span class="sarlaxmi-payment-pill">RUPAY</span>
+          <span class="sarlaxmi-payment-pill">NETBANKING</span>
+          <span class="sarlaxmi-payment-pill">COD</span>
+        </div>
+
+        <button type="button" class="sarlaxmi-back-to-top" id="sarlaxmiBackToTop" aria-label="Back to top" title="Scroll to top">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </button>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- UNIFIED CART DRAWER SCRIPT -->
+  <script src="/assets/sarlaxmi-cart-drawer.js"></script>
+
+  <script>
+    // Embedded Gifting Products Data
+    const GIFT_PRODUCTS = [
+  {
+    "id": "pkg-love-you",
+    "handle": "love-you-package",
+    "title": "The Love You Care Package",
+    "category": "Curated Care Packages",
+    "price": 2799,
+    "compare_at": 3599,
+    "discount_pct": 22,
+    "img1": "/assets/package-love-you.png",
+    "img2": "/assets/sarlaxmi-pkg-love-you.jpg",
+    "url": "/products/love-you-package"
+  },
+  {
+    "id": "pkg-heartbreak",
+    "handle": "heartbreak-package",
+    "title": "The Heartbreak Comfort Package",
+    "category": "Curated Care Packages",
+    "price": 2499,
+    "compare_at": 3199,
+    "discount_pct": 22,
+    "img1": "/assets/package-heartbreak.png",
+    "img2": "/assets/sarlaxmi-pkg-heartbreak.jpg",
+    "url": "/products/heartbreak-package"
+  },
+  {
+    "id": "pkg-congrats",
+    "handle": "congratulations-package",
+    "title": "The Congratulations Package",
+    "category": "Curated Care Packages",
+    "price": 2899,
+    "compare_at": 3699,
+    "discount_pct": 22,
+    "img1": "/assets/package-congratulation.png",
+    "img2": "/assets/sarlaxmi-pkg-congrats.jpg",
+    "url": "/products/congratulations-package"
+  },
+  {
+    "id": "pkg-good-luck",
+    "handle": "wishing-good-luck-package",
+    "title": "The Blessings & Good Luck Package",
+    "category": "Curated Care Packages",
+    "price": 2399,
+    "compare_at": 2999,
+    "discount_pct": 20,
+    "img1": "/assets/package-all-the-best.png",
+    "img2": "/assets/sarlaxmi-pkg-goodluck.jpg",
+    "url": "/products/wishing-good-luck-package"
+  },
+  {
+    "id": "pkg-get-well",
+    "handle": "get-well-soon-package",
+    "title": "The Get Well Soon Package",
+    "category": "Curated Care Packages",
+    "price": 2299,
+    "compare_at": 2899,
+    "discount_pct": 21,
+    "img1": "/assets/package-get-well-soon.png",
+    "img2": "/assets/sarlaxmi-pkg-getwell.jpg",
+    "url": "/products/get-well-soon-package"
+  },
+  {
+    "id": "7506060509318",
+    "handle": "love-you-letter-necklace",
+    "title": "Love You Letter Necklace",
+    "category": "Romantic Jewellery",
+    "price": 989,
+    "compare_at": 1049,
+    "discount_pct": 6,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_b77b3279-077a-4c37-b8b9-35dc40cd2d45.jpg?v=1774924553",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_ce7e8347-52a7-4a7b-9f12-277d4acaf902.heic?v=1770989742",
+    "url": "/products/love-you-letter-necklace",
+    "img1": "/assets/gifting_prods/love-you-letter-necklace_1.jpg",
+    "img2": "/assets/gifting_prods/love-you-letter-necklace_2.jpg"
+  },
+  {
+    "id": "7506450776198",
+    "handle": "cute-ring-set-for-hands",
+    "title": "Cute Ring Set For Hands",
+    "category": "Gift Sets & Combos",
+    "price": 589,
+    "compare_at": 999,
+    "discount_pct": 41,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/IMG_7335.jpg?v=1775241197",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/IMG-9644.jpg?v=1774924536",
+    "url": "/products/cute-ring-set-for-hands",
+    "img1": "/assets/gifting_prods/cute-ring-set-for-hands_1.jpg",
+    "img2": "/assets/gifting_prods/cute-ring-set-for-hands_2.jpg"
+  },
+  {
+    "id": "7538042601606",
+    "handle": "cartier-round-bracelet",
+    "title": "The Halo Bolt Cartier inspired bracelet",
+    "category": "Bestseller Gifts",
+    "price": 1259,
+    "compare_at": 1499,
+    "discount_pct": 16,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_0bc69644-1081-4ace-a6fe-10e095907fed.jpg?v=1774924505",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_6b16e277-25c4-4b18-b24f-57c25741b0f9.heic?v=1770191449",
+    "url": "/products/cartier-round-bracelet",
+    "img1": "/assets/gifting_prods/cartier-round-bracelet_1.jpg",
+    "img2": "/assets/gifting_prods/cartier-round-bracelet_2.jpg"
+  },
+  {
+    "id": "7507287277702",
+    "handle": "double-layered-heart-bracelet",
+    "title": "Celeste Heart Bracelet",
+    "category": "Romantic Jewellery",
+    "price": 1199,
+    "compare_at": 1499,
+    "discount_pct": 20,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/Heartdoublelayeredbracelet.heic?v=1764858978",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_7728d204-410c-42a8-8d87-3e1a4eedbab2.jpg?v=1774924520",
+    "url": "/products/double-layered-heart-bracelet",
+    "img1": "/assets/gifting_prods/double-layered-heart-bracelet_1.jpg",
+    "img2": "/assets/gifting_prods/double-layered-heart-bracelet_2.jpg"
+  },
+  {
+    "id": "7506028626054",
+    "handle": "iconic-love-hearts-necklace",
+    "title": "Iconic Love Hearts Necklace",
+    "category": "Romantic Jewellery",
+    "price": 2189,
+    "compare_at": 2599,
+    "discount_pct": 16,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_42a0f71a-252f-4c77-9666-8e19820221d1.jpg?v=1774924556",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_1cae9ef7-1122-472d-b142-08cdc5b656df.heic?v=1770994459",
+    "url": "/products/iconic-love-hearts-necklace",
+    "img1": "/assets/gifting_prods/iconic-love-hearts-necklace_1.jpg",
+    "img2": "/assets/gifting_prods/iconic-love-hearts-necklace_2.jpg"
+  },
+  {
+    "id": "7506026659974",
+    "handle": "vintage-rain-drop-necklace-with-earrings",
+    "title": "Celeste Drop Necklace Set With Earrings",
+    "category": "Gift Sets & Combos",
+    "price": 1669,
+    "compare_at": 1999,
+    "discount_pct": 17,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/IMG-9098.jpg?v=1774924559",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/IMG-9099.jpg?v=1774924559",
+    "url": "/products/vintage-rain-drop-necklace-with-earrings",
+    "img1": "/assets/gifting_prods/vintage-rain-drop-necklace-with-earrings_1.jpg",
+    "img2": "/assets/gifting_prods/vintage-rain-drop-necklace-with-earrings_2.jpg"
+  },
+  {
+    "id": "7540860485766",
+    "handle": "floral-heart-ring",
+    "title": "Floral heart ring",
+    "category": "Romantic Jewellery",
+    "price": 959,
+    "compare_at": 1299,
+    "discount_pct": 26,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_9606176c-a308-42f5-8450-acbbd5f74c15.jpg?v=1774924532",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_3fa8e96d-cad2-43bf-855b-9213ee3c3964.jpg?v=1774924532",
+    "url": "/products/floral-heart-ring",
+    "img1": "/assets/gifting_prods/floral-heart-ring_1.jpg",
+    "img2": "/assets/gifting_prods/floral-heart-ring_2.jpg"
+  },
+  {
+    "id": "7506713215110",
+    "handle": "classic-gold-heart-studs",
+    "title": "The Molten Muse Heart Studs",
+    "category": "Romantic Jewellery",
+    "price": 1699,
+    "compare_at": 1999,
+    "discount_pct": 15,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/IMG-9093.jpg?v=1774924488",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/IMG-9092.jpg?v=1774924488",
+    "url": "/products/classic-gold-heart-studs",
+    "img1": "/assets/gifting_prods/classic-gold-heart-studs_1.jpg",
+    "img2": "/assets/gifting_prods/classic-gold-heart-studs_2.jpg"
+  },
+  {
+    "id": "7506873712774",
+    "handle": "black-clover-bracelet",
+    "title": "The Midnight Meadow Clover Bracelet",
+    "category": "Bestseller Gifts",
+    "price": 1099,
+    "compare_at": 1199,
+    "discount_pct": 8,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/IMG-9087.jpg?v=1774924513",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/IMG-9082.jpg?v=1774924513",
+    "url": "/products/black-clover-bracelet",
+    "img1": "/assets/gifting_prods/black-clover-bracelet_1.jpg",
+    "img2": "/assets/gifting_prods/black-clover-bracelet_2.jpg"
+  },
+  {
+    "id": "7522741223558",
+    "handle": "white-pearls-and-heart-bracelet",
+    "title": "Celestial Heart Pearls Bracelet",
+    "category": "Romantic Jewellery",
+    "price": 1279,
+    "compare_at": 1499,
+    "discount_pct": 15,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_6997ffce-44d2-43de-a743-cd6a98f4faa6.jpg?v=1774924481",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_9ef16e0e-640e-4170-8976-7ee6a8588aaa.jpg?v=1774924510",
+    "url": "/products/white-pearls-and-heart-bracelet",
+    "img1": "/assets/gifting_prods/white-pearls-and-heart-bracelet_1.jpg",
+    "img2": "/assets/gifting_prods/white-pearls-and-heart-bracelet_2.jpg"
+  },
+  {
+    "id": "7536748658822",
+    "handle": "the-whisp-of-love-earrings",
+    "title": "The Whisp of Love Earrings",
+    "category": "Romantic Jewellery",
+    "price": 1299,
+    "compare_at": 1699,
+    "discount_pct": 24,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_9956ad98-4277-4d09-93a5-0575707ae6db.jpg?v=1774924492",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_ee2271fe-052b-4936-9f19-e7788e4075bb.heic?v=1769861502",
+    "url": "/products/the-whisp-of-love-earrings",
+    "img1": "/assets/gifting_prods/the-whisp-of-love-earrings_1.jpg",
+    "img2": "/assets/gifting_prods/the-whisp-of-love-earrings_2.jpg"
+  },
+  {
+    "id": "7502524776582",
+    "handle": "classic-heart-pearls-necklace",
+    "title": "Classic heart pearls necklace",
+    "category": "Romantic Jewellery",
+    "price": 1359,
+    "compare_at": 1699,
+    "discount_pct": 20,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_273302e0-d02a-4a69-bacc-cee20c703ded.jpg?v=1774924559",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_45227750-9697-4568-ad61-89865f96616a.jpg?v=1774924558",
+    "url": "/products/classic-heart-pearls-necklace",
+    "img1": "/assets/gifting_prods/classic-heart-pearls-necklace_1.jpg",
+    "img2": "/assets/gifting_prods/classic-heart-pearls-necklace_2.jpg"
+  },
+  {
+    "id": "7522739388550",
+    "handle": "butterfly-charm-necklace",
+    "title": "Butterfly charm necklace",
+    "category": "Bestseller Gifts",
+    "price": 1229,
+    "compare_at": 1459,
+    "discount_pct": 16,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_163871df-4b26-4d7a-b233-d654e7a09d12.jpg?v=1774924538",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_67c12616-1101-46e9-a028-f25d66a89ee8.heic?v=1770982259",
+    "url": "/products/butterfly-charm-necklace",
+    "img1": "/assets/gifting_prods/butterfly-charm-necklace_1.jpg",
+    "img2": "/assets/gifting_prods/butterfly-charm-necklace_2.jpg"
+  },
+  {
+    "id": "7507271385222",
+    "handle": "diamond-tennis-bracelet",
+    "title": "The Dewdrop Dainty Bracelet",
+    "category": "Bestseller Gifts",
+    "price": 888,
+    "compare_at": 999,
+    "discount_pct": 11,
+    "img1_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/Diamondtennisbracelet.jpg?v=1774924444",
+    "img2_src": "https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_38031a63-9dfb-4e73-867a-d01ac2f2a417.jpg?v=1774924514",
+    "url": "/products/diamond-tennis-bracelet",
+    "img1": "/assets/gifting_prods/diamond-tennis-bracelet_1.jpg",
+    "img2": "/assets/gifting_prods/diamond-tennis-bracelet_2.jpg"
+  }
+];
+
+    let currentFilter = 'all';
+    let currentSort = 'featured';
+
+    function renderGifts() {
+      const container = document.getElementById('giftingGridContainer');
+      const countEl = document.getElementById('giftingProductCount');
+      if (!container) return;
+
+      // Filter
+      let list = GIFT_PRODUCTS.filter(p => {
+        if (currentFilter === 'all') return true;
+        return p.category === currentFilter;
+      });
+
+      // Sort
+      if (currentSort === 'price-asc') {
+        list.sort((a, b) => a.price - b.price);
+      } else if (currentSort === 'price-desc') {
+        list.sort((a, b) => b.price - a.price);
+      } else if (currentSort === 'discount-desc') {
+        list.sort((a, b) => b.discount_pct - a.discount_pct);
+      }
+
+      if (countEl) {
+        countEl.textContent = `Showing ${list.length} Luxury Gift Items`;
+      }
+
+      container.innerHTML = list.map(p => {
+        const isHamper = p.category === 'Curated Care Packages';
+        const badgeText = isHamper ? 'CURATED HAMPER' : '18K REAL GOLD';
+        const catSubtitle = isHamper ? 'SARLAXMI LUXURY HAMPER' : 'SARLAXMI DEMI-FINE';
+        
+        return `
+          <div class="gifting-card" data-category="${p.category}">
+            <div class="gifting-card-media">
+              <span class="gifting-card-badge">${badgeText}</span>
+              <button class="gifting-card-wishlist" type="button" aria-label="Add to Wishlist" onclick="alert('Added ${p.title.replace(/'/g, "\\'")} to your Wishlist!')">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </button>
+              <a href="${p.url}">
+                <img class="gifting-card-img primary" src="${p.img1}" alt="${p.title}" loading="lazy" onerror="this.src='/assets/package-love-you.png'">
+                <img class="gifting-card-img secondary" src="${p.img2 || p.img1}" alt="${p.title}" loading="lazy">
+              </a>
+            </div>
+            <div class="gifting-card-info">
+              <span class="gifting-card-cat">${catSubtitle}</span>
+              <a href="${p.url}" style="text-decoration:none; color:inherit;">
+                <h3 class="gifting-card-name">${p.title}</h3>
+              </a>
+              <div class="gifting-card-pricing">
+                <span class="gifting-card-price">&#8377; ${p.price.toLocaleString('en-IN')}</span>
+                ${p.compare_at ? `<span class="gifting-card-compare">&#8377; ${p.compare_at.toLocaleString('en-IN')}</span>` : ''}
+                ${p.discount_pct ? `<span class="gifting-card-discount">${p.discount_pct}% OFF</span>` : ''}
+              </div>
+              <button class="gifting-card-btn" type="button" onclick="addToCartFromCard('${p.id}', '${p.title.replace(/'/g, "\\'")}', ${p.price}, '${p.img1}', '${p.url}')">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                <span>+ ADD TO CART</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function filterGifts(category, btn) {
+      currentFilter = category;
+      document.querySelectorAll('.gifting-pill').forEach(el => el.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      renderGifts();
+    }
+
+    function sortGifts(val) {
+      currentSort = val;
+      renderGifts();
+    }
+
+    function addToCartFromCard(id, title, price, img, url) {
+      if (window.SarlaxmiCart && typeof window.SarlaxmiCart.addItem === 'function') {
+        window.SarlaxmiCart.addItem({
+          id: id,
+          title: title,
+          price: price,
+          image: img,
+          img: img,
+          url: url,
+          qty: 1
+        });
+        return;
+      }
+      if (window.sarlaxmiCart && typeof window.sarlaxmiCart.addItem === 'function') {
+        window.sarlaxmiCart.addItem({
+          id: id,
+          title: title,
+          price: price,
+          image: img,
+          img: img,
+          url: url,
+          qty: 1
+        });
+        return;
+      }
+      alert(`Added "${title}" to your bag!`);
+    }
+
+    // Initial render on load
+    document.addEventListener('DOMContentLoaded', () => {
+      renderGifts();
+    });
+  </script>
+</body>
+</html>

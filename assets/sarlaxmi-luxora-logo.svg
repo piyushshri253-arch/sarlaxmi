@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" width="220" height="48" fill="none">
+  <!-- Luxurious Gold Floral Emblem (Matching Luxora Reference) -->
+  <g transform="translate(4, 5)">
+    <!-- Central Ring -->
+    <circle cx="23" cy="23" r="4.5" stroke="#C69A57" stroke-width="1.8" fill="#FFF9F2"/>
+    <circle cx="23" cy="23" r="2" fill="#5C1420"/>
+    
+    <!-- 8 Symmetrical Petals in Elegant Gold -->
+    <!-- North & South -->
+    <path d="M23 18.5 C20 12, 20 6, 23 2 C26 6, 26 12, 23 18.5 Z" stroke="#C69A57" stroke-width="1.6" fill="none"/>
+    <path d="M23 27.5 C20 34, 20 40, 23 44 C26 40, 26 34, 23 27.5 Z" stroke="#C69A57" stroke-width="1.6" fill="none"/>
+    
+    <!-- East & West -->
+    <path d="M27.5 23 C34 20, 40 20, 44 23 C40 26, 34 26, 27.5 23 Z" stroke="#C69A57" stroke-width="1.6" fill="none"/>
+    <path d="M18.5 23 C12 20, 6 20, 2 23 C6 26, 12 26, 18.5 23 Z" stroke="#C69A57" stroke-width="1.6" fill="none"/>
+    
+    <!-- Diagonals -->
+    <path d="M26.2 19.8 C32 15, 36 11, 38 8 C35 10, 31 14, 26.2 19.8 Z" stroke="#C69A57" stroke-width="1.5" fill="none"/>
+    <path d="M19.8 26.2 C14 31, 10 35, 8 38 C11 36, 15 32, 19.8 26.2 Z" stroke="#C69A57" stroke-width="1.5" fill="none"/>
+    <path d="M26.2 26.2 C32 31, 36 35, 38 38 C35 36, 31 32, 26.2 26.2 Z" stroke="#C69A57" stroke-width="1.5" fill="none"/>
+    <path d="M19.8 19.8 C14 15, 10 11, 8 8 C11 10, 15 14, 19.8 19.8 Z" stroke="#C69A57" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- SARLAXMI Brand Wordmark -->
+  <text x="62" y="32" 
+        font-family="'Playfair Display', 'Cormorant Garamond', Georgia, serif" 
+        font-size="24" 
+        font-weight="700" 
+        letter-spacing="0.16em" 
+        fill="#5C1420">
+    SARLAXMI
+  </text>
+  
+  <text x="63" y="47" 
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="8.5" 
+        font-weight="600" 
+        letter-spacing="0.42em" 
+        fill="#5C1420">
+    JEWELLERY
+  </text>
+</svg>

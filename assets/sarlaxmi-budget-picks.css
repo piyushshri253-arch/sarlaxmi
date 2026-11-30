@@ -1,0 +1,498 @@
+/**
+ * Sarlaxmi Picks For You (CaratLane Luxury Style: [Latest] | [Bestsellers] Shelf)
+ * Features:
+ * - Multi-image gallery slider per card (3 images with dots and mini-arrows)
+ * - Sarlaxmi Logo Color Gradient, Larger Card Dimensions, Bold Luxury Aesthetics
+ */
+
+.sarlaxmi-picks {
+  background: #FAF6F2;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Header: Tabs on Left, Carousel Arrows on Right */
+.sarlaxmi-picks__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+/* CaratLane Pill Tab Switcher */
+.sarlaxmi-picks__tabs {
+  display: inline-flex;
+  align-items: center;
+  background: #EAE4DE;
+  border-radius: 999px;
+  padding: 5px;
+  border: 1px solid rgba(198, 154, 87, 0.25);
+}
+
+.sarlaxmi-picks__tab {
+  background: none;
+  border: none;
+  padding: 0.7rem 2rem;
+  border-radius: 999px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #6B6264;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+}
+
+.sarlaxmi-picks__tab.is-active {
+  background: #701424;
+  color: #FFFFFF;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(112, 20, 36, 0.35);
+}
+
+.sarlaxmi-picks__tab:not(.is-active):hover {
+  color: #701424;
+}
+
+/* Carousel Navigation Arrows on Right */
+.sarlaxmi-picks__arrows {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.sarlaxmi-picks-arrow {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(112, 20, 36, 0.3);
+  background: #FFFFFF;
+  color: #701424;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.sarlaxmi-picks-arrow:hover:not(:disabled) {
+  border-color: #701424;
+  background: #701424;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(112, 20, 36, 0.28);
+}
+
+.sarlaxmi-picks-arrow:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Shelves & Track */
+.sarlaxmi-picks__shelf {
+  display: none;
+}
+
+.sarlaxmi-picks__shelf.is-active {
+  display: block;
+}
+
+.sarlaxmi-picks__viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.sarlaxmi-picks__track {
+  display: flex;
+  gap: 1.5rem;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+  padding: 0.6rem 0.2rem 2rem;
+}
+
+/* ==========================================================================
+   SARLAXMI LUXURY PRODUCT CARD TILE
+   - Larger Dimensions (4 Cards per row on desktop instead of 5 cramped ones)
+   - Sarlaxmi Signature Logo Gradient (Wine Maroon to Champagne Gold blush)
+   ========================================================================== */
+.sarlaxmi-pick-card {
+  flex: 0 0 calc((100% - 4.5rem) / 4);
+  min-width: 275px;
+  position: relative;
+  background: linear-gradient(165deg, #FFFFFF 0%, #FFFBF8 25%, #FDF1F4 65%, #F6DEE5 100%);
+  border-radius: 20px;
+  padding: 1.15rem;
+  box-sizing: border-box;
+  box-shadow: 0 6px 24px rgba(112, 20, 36, 0.07);
+  border: 1.5px solid rgba(112, 20, 36, 0.18);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease, background 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.sarlaxmi-pick-card:hover {
+  transform: translateY(-7px);
+  border-color: #701424;
+  background: linear-gradient(165deg, #FFFFFF 0%, #FFF8F3 25%, #FCE8EE 65%, #F0D0D9 100%);
+  box-shadow: 0 18px 42px rgba(112, 20, 36, 0.18);
+}
+
+/* Offer Badge on Top-Left */
+.sarlaxmi-pick-card__badge {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  z-index: 10;
+  background: linear-gradient(135deg, #701424 0%, #9B1C33 100%);
+  color: #FFFFFF;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 0.28rem 0.65rem;
+  border-radius: 5px;
+  box-shadow: 0 3px 8px rgba(112, 20, 36, 0.3);
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+/* Wishlist Heart Button on Top-Right */
+.sarlaxmi-pick-card__wishlist {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(112, 20, 36, 0.1);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #6E6264;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+}
+
+.sarlaxmi-pick-card__wishlist:hover {
+  color: #701424;
+  border-color: #701424;
+  transform: scale(1.14);
+  box-shadow: 0 5px 14px rgba(112, 20, 36, 0.25);
+}
+
+.sarlaxmi-pick-card__link-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.sarlaxmi-pick-card__info-link {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* ==========================================================================
+   MULTI-IMAGE GALLERY SLIDER (Inside Card)
+   ========================================================================== */
+.sarlaxmi-pick-card__media.sarlaxmi-card-slider {
+  background: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid rgba(198, 154, 87, 0.3);
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  display: block;
+  box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.02);
+  user-select: none;
+}
+
+.sarlaxmi-card-slider__track {
+  display: flex;
+  width: 300%;
+  height: 100%;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+.sarlaxmi-card-slider__slide {
+  flex: 0 0 33.333333%;
+  width: 33.333333%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.sarlaxmi-card-slider__slide .sarlaxmi-pick-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sarlaxmi-pick-card:hover .sarlaxmi-card-slider__slide .sarlaxmi-pick-card__img {
+  transform: scale(1.05);
+}
+
+/* Mini Navigation Arrows */
+.sarlaxmi-card-mini-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 6;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(112, 20, 36, 0.2);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  color: #701424;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.sarlaxmi-card-mini-arrow--prev {
+  left: 8px;
+}
+
+.sarlaxmi-card-mini-arrow--next {
+  right: 8px;
+}
+
+.sarlaxmi-pick-card:hover .sarlaxmi-card-mini-arrow {
+  opacity: 0.9;
+}
+
+.sarlaxmi-card-mini-arrow:hover {
+  opacity: 1 !important;
+  background: #701424;
+  color: #FFFFFF;
+  border-color: #701424;
+  transform: translateY(-50%) scale(1.12);
+}
+
+/* Dots Indicator */
+.sarlaxmi-card-dots {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  padding: 4px 7px;
+  border-radius: 12px;
+  border: 1px solid rgba(198, 154, 87, 0.35);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.sarlaxmi-card-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(112, 20, 36, 0.3);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-block;
+}
+
+.sarlaxmi-card-dot:hover {
+  background: rgba(112, 20, 36, 0.65);
+}
+
+.sarlaxmi-card-dot.is-active {
+  width: 14px;
+  border-radius: 6px;
+  background: #701424;
+}
+
+/* Rating Pill on Bottom-Left of Image */
+.sarlaxmi-pick-card__rating {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 5;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #701424;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 20px;
+  border: 1px solid rgba(198, 154, 87, 0.35);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  pointer-events: none;
+}
+
+/* Product Info Area */
+.sarlaxmi-pick-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.1rem 0.35rem 0.35rem;
+  flex: 1;
+}
+
+.sarlaxmi-pick-card__pricing {
+  display: flex;
+  align-items: baseline;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.sarlaxmi-pick-card__price {
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #701424;
+  letter-spacing: -0.01em;
+}
+
+.sarlaxmi-pick-card__compare {
+  font-size: 1.15rem;
+  color: #8E8284;
+  text-decoration: line-through;
+}
+
+.sarlaxmi-pick-card__discount {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #059669;
+  background: rgba(5, 150, 105, 0.08);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+}
+
+.sarlaxmi-pick-card__title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #24161A;
+  line-height: 1.35;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0.15rem 0;
+}
+
+.sarlaxmi-pick-card__tag {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #8A6538;
+  background: #FAF3E8;
+  padding: 0.25rem 0.65rem;
+  border-radius: 5px;
+  border: 1px solid rgba(198, 154, 87, 0.25);
+  display: inline-block;
+  width: fit-content;
+  letter-spacing: 0.02em;
+}
+
+/* Call to Action Button */
+.sarlaxmi-pick-card__btn {
+  margin-top: 0.75rem;
+  background: linear-gradient(135deg, #701424 0%, #4D0E19 100%);
+  color: #FFFFFF;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  text-align: center;
+  padding: 0.78rem 1rem;
+  border-radius: 9px;
+  text-transform: uppercase;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 12px rgba(112, 20, 36, 0.25);
+  border: 1px solid rgba(198, 154, 87, 0.35);
+}
+
+.sarlaxmi-pick-card:hover .sarlaxmi-pick-card__btn {
+  background: linear-gradient(135deg, #8B1A2E 0%, #701424 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(112, 20, 36, 0.38);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Media Queries
+   -------------------------------------------------------------------------- */
+@media screen and (max-width: 1200px) {
+  .sarlaxmi-pick-card {
+    flex: 0 0 calc((100% - 3rem) / 3);
+    min-width: 260px;
+  }
+}
+
+@media screen and (max-width: 989px) {
+  .sarlaxmi-picks__track {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.5rem;
+  }
+
+  .sarlaxmi-picks__track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .sarlaxmi-pick-card {
+    flex: 0 0 260px;
+    scroll-snap-align: start;
+  }
+
+  /* Make mini-arrows always slightly visible on mobile/touch */
+  .sarlaxmi-card-mini-arrow {
+    opacity: 0.85;
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .sarlaxmi-pick-card {
+    flex: 0 0 220px;
+    padding: 0.85rem;
+    border-radius: 16px;
+  }
+
+  .sarlaxmi-pick-card__price {
+    font-size: 1.3rem;
+  }
+
+  .sarlaxmi-pick-card__title {
+    font-size: 1.1rem;
+  }
+
+  .sarlaxmi-pick-card__btn {
+    font-size: 0.85rem;
+    padding: 0.6rem 0.7rem;
+  }
+
+  .sarlaxmi-picks__tab {
+    padding: 0.55rem 1.4rem;
+    font-size: 1.1rem;
+  }
+}

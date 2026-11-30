@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&display=swap');
+
+/**
+ * Sarlaxmi Collections Rail
+ * Matched to CaratLane Featured Collections (IRIS, Diya, Ajrakh Luxury Tall Cards)
+ * Styled with Sarlaxmi Brand Logo Colors (Deep Wine Maroon #701424 & Champagne Gold #C69A57)
+ */
+
+.sarlaxmi-collections-rail {
+  background: #FAF6F2;
+  position: relative;
+  overflow: hidden;
+  padding-top: 48px;
+  padding-bottom: 56px;
+}
+
+.sarlaxmi-collections-rail__header {
+  margin-bottom: 2.4rem;
+  text-align: center;
+}
+
+.sarlaxmi-collections-rail__title {
+  font-family: 'Century Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(1.8rem, 2.4vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #701424; /* Deep Wine Maroon */
+  margin: 0 0 0.5rem 0;
+}
+
+/* Sarlaxmi Logo Gradient Accent Bar */
+.sarlaxmi-collections-rail__accent-bar {
+  width: 64px;
+  height: 3px;
+  margin: 0 auto;
+  background: linear-gradient(90deg, #701424 0%, #C69A57 50%, #701424 100%);
+  border-radius: 2px;
+}
+
+/* Three Big Tall Luxury Portrait Cards (Matching CaratLane IRIS, Diya, Ajrakh) */
+.sarlaxmi-collections-rail__grid {
+  display: grid;
+  width: 100%;
+}
+
+.sarlaxmi-collections-rail__grid--3col {
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 1.8rem !important;
+}
+
+.sarlaxmi-collection-tile {
+  position: relative;
+  display: block;
+  border-radius: 20px;
+  overflow: hidden;
+  /* Portrait aspect ratio ~0.78 matching CaratLane 310px x 379px */
+  aspect-ratio: 3 / 3.85;
+  text-decoration: none;
+  background: #180306;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1.5px solid rgba(198, 154, 87, 0.35); /* Warm Champagne Gold Border */
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.sarlaxmi-collection-tile:hover {
+  transform: translateY(-8px);
+  border-color: #C69A57;
+  box-shadow: 0 20px 45px rgba(112, 20, 36, 0.32), 0 0 25px rgba(198, 154, 87, 0.22);
+}
+
+.sarlaxmi-collection-tile__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.sarlaxmi-collection-tile__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sarlaxmi-collection-tile:hover .sarlaxmi-collection-tile__img {
+  transform: scale(1.05);
+}
+
+/* Sarlaxmi Logo Gradient Vignette Overlay */
+.sarlaxmi-collection-tile__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, 
+    rgba(20, 3, 6, 0) 30%, 
+    rgba(112, 20, 36, 0.42) 65%, 
+    rgba(46, 5, 12, 0.94) 90%, 
+    rgba(24, 2, 6, 0.98) 100%
+  );
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.sarlaxmi-collection-tile:hover .sarlaxmi-collection-tile__overlay {
+  background: linear-gradient(180deg, 
+    rgba(20, 3, 6, 0) 25%, 
+    rgba(112, 20, 36, 0.5) 60%, 
+    rgba(46, 5, 12, 0.96) 88%, 
+    rgba(24, 2, 6, 1) 100%
+  );
+}
+
+/* Brand Text Box Inside Card Bottom */
+.sarlaxmi-collection-tile__brand-box {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 2.2rem 1.6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  z-index: 2;
+  gap: 0.35rem;
+}
+
+/* Subtle Golden Shimmer Divider above Title */
+.sarlaxmi-collection-tile__brand-box::before {
+  content: '';
+  display: block;
+  width: 42px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #C69A57, transparent);
+  margin-bottom: 0.4rem;
+  opacity: 0.85;
+}
+
+.sarlaxmi-collection-tile__name {
+  color: #FFFFFF;
+  margin: 0;
+  line-height: 1.05;
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.6);
+}
+
+/* Card 1: Falak (High-Fashion Serif Caps like IRIS) */
+.sarlaxmi-collection-tile__name--serif {
+  font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.2rem, 2.6vw, 3rem);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* Card 2: Agni (Flowing Cursive Calligraphy Script like Diya) */
+.sarlaxmi-collection-tile__name--script {
+  font-family: 'Alex Brush', cursive, serif;
+  font-size: clamp(3.2rem, 3.8vw, 4.4rem);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 0.95;
+  color: #FFFDF9;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.7);
+}
+
+/* Card 3: Chandrakor (Heritage Royal Serif like Ajrakh) */
+.sarlaxmi-collection-tile__name--heritage {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.1rem, 2.5vw, 2.9rem);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Tagline underneath Collection Title */
+.sarlaxmi-collection-tile__tagline {
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #EADBC8; /* Warm Champagne Gold */
+  font-weight: 600;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  margin-top: 0.15rem;
+}
+
+/* View All Collections Button */
+.sarlaxmi-collections-rail__footer {
+  margin-top: 3rem !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+.sarlaxmi-collections-view-all-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: linear-gradient(135deg, #701424 0%, #8D1C30 100%) !important;
+  color: #FFFFFF !important;
+  font-family: 'Century Gothic', -apple-system, sans-serif !important;
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  padding: 1.1rem 3.4rem !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(198, 154, 87, 0.45) !important;
+  text-decoration: none !important;
+  box-shadow: 0 4px 18px rgba(112, 20, 36, 0.3) !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.sarlaxmi-collections-view-all-btn:hover {
+  background: linear-gradient(135deg, #8A1A2E 0%, #A3243B 100%) !important;
+  border-color: #C69A57 !important;
+  box-shadow: 0 8px 25px rgba(112, 20, 36, 0.45), 0 0 15px rgba(198, 154, 87, 0.3) !important;
+  transform: translateY(-2px) !important;
+  color: #FFFFFF !important;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 900px) {
+  .sarlaxmi-collections-rail__grid--3col {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  .sarlaxmi-collection-tile {
+    aspect-ratio: 4 / 3.2;
+    border-radius: 16px;
+  }
+
+  .sarlaxmi-collection-tile__brand-box {
+    padding: 1.6rem 1.2rem;
+  }
+}

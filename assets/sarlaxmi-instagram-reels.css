@@ -1,0 +1,235 @@
+/* Sarlaxmi Reels - Tanishq Video Reel Showcase */
+.sarlaxmi-reels {
+  background-color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+}
+
+.sarlaxmi-reels__header {
+  margin-bottom: 4rem;
+}
+
+.sarlaxmi-reels__eyebrow {
+  display: inline-block;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #701424;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.sarlaxmi-reels__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  color: #120306;
+  font-weight: 600;
+  margin: 0 0 1rem;
+  line-height: 1.2;
+}
+
+.sarlaxmi-reels__subtitle {
+  font-size: 1.45rem;
+  color: #666666;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.sarlaxmi-reels__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1.5rem;
+  gap: 1.5rem;
+}
+
+.sarlaxmi-reels__divider::before,
+.sarlaxmi-reels__divider::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #C69A57, transparent);
+}
+
+/* 4-Column Reels Grid */
+.sarlaxmi-reels__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.2rem;
+}
+
+@media screen and (max-width: 1024px) {
+  .sarlaxmi-reels__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.8rem;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .sarlaxmi-reels__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+  }
+  .sarlaxmi-reel-card__overlay {
+    padding: 1.2rem 1rem;
+  }
+  .sarlaxmi-reel-card__play {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+  }
+  .sarlaxmi-reel-card__product {
+    padding: 1rem;
+  }
+  .sarlaxmi-reel-card__prod-tag {
+    font-size: 0.7rem;
+  }
+  .sarlaxmi-reel-card__prod-title {
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+  .sarlaxmi-reel-card__prod-price {
+    font-size: 1.35rem;
+    margin-bottom: 0.6rem;
+  }
+  .sarlaxmi-reel-card__btn {
+    padding: 0.6rem;
+    font-size: 0.95rem;
+  }
+}
+
+.sarlaxmi-reel-card {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(112, 20, 36, 0.08);
+  border: 1px solid rgba(198, 154, 87, 0.35);
+  transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  background: #120306;
+}
+
+.sarlaxmi-reel-card:hover {
+  transform: translateY(-8px);
+  border-color: #C69A57;
+  box-shadow: 0 18px 40px rgba(112, 20, 36, 0.2);
+}
+
+.sarlaxmi-reel-card__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+}
+
+.sarlaxmi-reel-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sarlaxmi-reel-card:hover .sarlaxmi-reel-card__img {
+  transform: scale(1.08);
+}
+
+.sarlaxmi-reel-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(18, 3, 6, 0.2) 0%,
+    transparent 40%,
+    rgba(18, 3, 6, 0.95) 100%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2.2rem 2rem;
+  z-index: 2;
+}
+
+.sarlaxmi-reel-card__play {
+  align-self: flex-end;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(18, 3, 6, 0.65);
+  backdrop-filter: blur(8px);
+  border: 1.5px solid #C69A57;
+  color: #FAF6F2;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.sarlaxmi-reel-card:hover .sarlaxmi-reel-card__play {
+  background: #C69A57;
+  color: #120306;
+  transform: scale(1.1);
+}
+
+.sarlaxmi-reel-card__product {
+  background: rgba(18, 3, 6, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(198, 154, 87, 0.5);
+  border-radius: 10px;
+  padding: 1.4rem 1.6rem;
+  color: #FAF6F2;
+}
+
+.sarlaxmi-reel-card__prod-tag {
+  display: block;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #C69A57;
+  margin-bottom: 0.4rem;
+}
+
+.sarlaxmi-reel-card__prod-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #FAF6F2;
+  margin: 0 0 0.6rem;
+  line-height: 1.2;
+}
+
+.sarlaxmi-reel-card__prod-price {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #FAF6F2;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.sarlaxmi-reel-card__btn {
+  display: block;
+  text-align: center;
+  background: #701424;
+  color: #FAF6F2;
+  text-decoration: none;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.8rem;
+  border-radius: 4px;
+  border: 1px solid #C69A57;
+  transition: all 0.25s ease;
+}
+
+.sarlaxmi-reel-card__btn:hover {
+  background: #C69A57;
+  color: #120306;
+}

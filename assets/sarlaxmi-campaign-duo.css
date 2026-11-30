@@ -1,0 +1,134 @@
+/* ==========================================================================
+   SARLAXMI CAMPAIGN DUO (CaratLane 2 Side-by-Side Large Banners)
+   Matching Frame 004 & Frame 028 of user's screen recording
+   ========================================================================== */
+
+.sarlaxmi-duo-section {
+  margin-top: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.sarlaxmi-duo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.6rem;
+}
+
+@media screen and (max-width: 768px) {
+  .sarlaxmi-duo-grid {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+}
+
+.sarlaxmi-duo-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+.sarlaxmi-duo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
+}
+
+.sarlaxmi-duo-card__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.sarlaxmi-duo-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sarlaxmi-duo-card:hover .sarlaxmi-duo-card__img {
+  transform: scale(1.05);
+}
+
+.sarlaxmi-duo-card__overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.sarlaxmi-duo-card__overlay--dark {
+  background: linear-gradient(180deg, rgba(10, 20, 35, 0.1) 0%, rgba(10, 20, 35, 0.5) 60%, rgba(10, 20, 35, 0.9) 100%);
+}
+
+.sarlaxmi-duo-card__overlay--wine {
+  background: linear-gradient(180deg, rgba(30, 5, 12, 0.1) 0%, rgba(45, 8, 18, 0.55) 60%, rgba(45, 8, 18, 0.92) 100%);
+}
+
+.sarlaxmi-duo-card__content {
+  position: relative;
+  z-index: 2;
+  padding: 2.4rem;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.sarlaxmi-duo-card__badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sarlaxmi-duo-card__brand {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: #FFFFFF;
+}
+
+.sarlaxmi-duo-card__tag {
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #F6E2B3;
+  text-transform: uppercase;
+}
+
+.sarlaxmi-duo-card__title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2rem, 2.3vw, 2.6rem);
+  font-weight: 500;
+  margin: 0;
+  color: #FFFFFF;
+  line-height: 1.2;
+}
+
+.sarlaxmi-duo-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #FFFFFF;
+  margin-top: 0.4rem;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.sarlaxmi-duo-card:hover .sarlaxmi-duo-card__cta {
+  color: #D4AF37;
+  transform: translateX(4px);
+}

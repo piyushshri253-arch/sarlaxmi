@@ -1,0 +1,326 @@
+/* ==========================================================================
+   SARLAXMI LUXURY WELCOME OFFER POPUP
+   ========================================================================== */
+
+.sarlaxmi-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background: rgba(24, 6, 11, 0.68);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.4s ease;
+}
+
+.sarlaxmi-popup-overlay.is-active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Modal Card */
+.sarlaxmi-popup-card {
+  position: relative;
+  display: flex;
+  max-width: 820px;
+  width: 100%;
+  background: #FFFBF8;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.38), 0 0 40px rgba(112, 20, 36, 0.18);
+  border: 1.5px solid rgba(198, 154, 87, 0.38);
+  transform: scale(0.92) translateY(15px);
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sarlaxmi-popup-overlay.is-active .sarlaxmi-popup-card {
+  transform: scale(1) translateY(0);
+}
+
+/* Close Button */
+.sarlaxmi-popup-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 999;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(112, 20, 36, 0.25);
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(4px);
+  color: #701424;
+  font-size: 26px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.sarlaxmi-popup-close:hover {
+  background: #701424;
+  color: #FFFFFF;
+  transform: rotate(90deg);
+}
+
+/* Media Side (Left) */
+.sarlaxmi-popup-media {
+  flex: 0 0 44%;
+  position: relative;
+  overflow: hidden;
+  min-height: 460px;
+  background: #1C080E;
+}
+
+.sarlaxmi-popup-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.sarlaxmi-popup-media-badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: linear-gradient(135deg, #701424 0%, #9B1C33 100%);
+  color: #FFFFFF;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 0.3rem 0.75rem;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px rgba(112, 20, 36, 0.35);
+  text-transform: uppercase;
+}
+
+/* Content Side (Right) */
+.sarlaxmi-popup-content {
+  flex: 0 0 56%;
+  background: linear-gradient(165deg, #FFFFFF 0%, #FFF8FA 35%, #FBF0F3 75%, #F6DEE5 100%);
+  padding: 3.2rem 3rem;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.sarlaxmi-popup-brand {
+  margin-bottom: 0.6rem;
+}
+
+.sarlaxmi-popup-eyebrow {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: #701424;
+  text-transform: uppercase;
+}
+
+.sarlaxmi-popup-heading {
+  font-family: 'Playfair Display', Georgia, -apple-system, serif;
+  font-size: clamp(2rem, 2.5vw, 2.6rem);
+  font-weight: 700;
+  color: #260A12;
+  line-height: 1.2;
+  margin: 0 0 0.85rem;
+}
+
+.sarlaxmi-popup-heading span {
+  color: #701424;
+  font-style: italic;
+}
+
+.sarlaxmi-popup-subtext {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.12rem;
+  color: #635458;
+  line-height: 1.5;
+  margin: 0 0 1.6rem;
+}
+
+/* Form */
+.sarlaxmi-popup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  width: 100%;
+}
+
+.sarlaxmi-popup-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sarlaxmi-popup-input {
+  width: 100%;
+  padding: 0.95rem 1.2rem;
+  border-radius: 9px;
+  border: 1.5px solid rgba(198, 154, 87, 0.4);
+  background: #FFFFFF;
+  font-family: inherit;
+  font-size: 1.15rem;
+  color: #2D2426;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.sarlaxmi-popup-input:focus {
+  border-color: #701424;
+  box-shadow: 0 0 0 3px rgba(112, 20, 36, 0.12);
+}
+
+.sarlaxmi-popup-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #701424 0%, #4D0E19 100%);
+  color: #FFFFFF;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 0.95rem 1.5rem;
+  border-radius: 9px;
+  border: 1px solid rgba(198, 154, 87, 0.35);
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.25s ease;
+  box-shadow: 0 5px 16px rgba(112, 20, 36, 0.32);
+}
+
+.sarlaxmi-popup-btn:hover {
+  background: linear-gradient(135deg, #8B1A2E 0%, #701424 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(112, 20, 36, 0.42);
+}
+
+.sarlaxmi-popup-disclaimer {
+  font-size: 0.82rem;
+  color: #8C7B80;
+  line-height: 1.35;
+}
+
+/* Success State with Coupon */
+.sarlaxmi-popup-coupon-box {
+  background: #FFFFFF;
+  border: 2px dashed #C69A57;
+  border-radius: 12px;
+  padding: 1.2rem;
+  text-align: center;
+  margin-bottom: 1.2rem;
+  box-shadow: 0 4px 15px rgba(198, 154, 87, 0.15);
+}
+
+.sarlaxmi-popup-coupon-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #701424;
+  margin-bottom: 0.4rem;
+}
+
+.sarlaxmi-popup-coupon-code {
+  font-family: monospace, sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #701424;
+  letter-spacing: 0.15em;
+  margin-bottom: 0.6rem;
+}
+
+.sarlaxmi-popup-copy-btn {
+  background: #FAF3E8;
+  border: 1px solid rgba(198, 154, 87, 0.4);
+  color: #8A6538;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 0.45rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sarlaxmi-popup-copy-btn:hover {
+  background: #701424;
+  color: #FFFFFF;
+  border-color: #701424;
+}
+
+.sarlaxmi-popup-shop-btn {
+  display: block;
+  text-align: center;
+  background: linear-gradient(135deg, #701424 0%, #4D0E19 100%);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  padding: 0.9rem;
+  border-radius: 9px;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(112, 20, 36, 0.28);
+}
+
+.sarlaxmi-popup-shop-btn:hover {
+  background: linear-gradient(135deg, #8B1A2E 0%, #701424 100%);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* --- Responsive Adjustments --- */
+@media screen and (max-width: 768px) {
+  .sarlaxmi-popup-card {
+    flex-direction: column;
+    max-height: 88vh;
+    overflow-y: auto;
+    border-radius: 18px;
+    position: relative;
+  }
+
+  .sarlaxmi-popup-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 999;
+  }
+
+  .sarlaxmi-popup-media {
+    flex: 0 0 190px;
+    min-height: 190px;
+    max-height: 190px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .sarlaxmi-popup-content {
+    flex: 0 0 auto;
+    padding: 2rem 1.5rem;
+  }
+
+  .sarlaxmi-popup-heading {
+    font-size: 1.85rem;
+  }
+
+  .sarlaxmi-popup-subtext {
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
+  }
+}

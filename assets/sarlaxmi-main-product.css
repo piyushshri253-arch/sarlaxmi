@@ -1,0 +1,580 @@
+/* ==========================================================================
+   SARLAXMI LUXURY PRODUCT DETAIL PAGE (PDP) STYLESHEET
+   Design System: Deep Wine Maroon (#701424), Champagne Gold (#C69A57)
+   ========================================================================== */
+
+.sarlaxmi-pdp-section {
+  background: #FAF7F2;
+  color: #1A1A1A;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  padding: 30px 0 80px;
+}
+
+.sarlaxmi-pdp-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* --- Breadcrumbs --- */
+.sarlaxmi-pdp-breadcrumbs {
+  font-size: 13px;
+  color: #777777;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sarlaxmi-pdp-breadcrumbs a {
+  color: #666666;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.sarlaxmi-pdp-breadcrumbs a:hover {
+  color: #701424;
+}
+
+.sarlaxmi-pdp-breadcrumbs span.sep {
+  color: #CCCCCC;
+}
+
+.sarlaxmi-pdp-breadcrumbs span.current {
+  color: #701424;
+  font-weight: 600;
+}
+
+/* --- Main 2-Column Grid --- */
+.sarlaxmi-pdp-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+/* --- Left Column: Media Gallery --- */
+.sarlaxmi-pdp-gallery {
+  position: sticky;
+  top: 90px;
+}
+
+.sarlaxmi-pdp-main-image-wrap {
+  position: relative;
+  border-radius: 24px;
+  background: #FFFFFF;
+  border: 1px solid rgba(198, 154, 87, 0.25);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  padding-top: 100%;
+}
+
+.sarlaxmi-pdp-main-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.sarlaxmi-pdp-badge-overlay {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #701424;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  z-index: 2;
+  box-shadow: 0 4px 10px rgba(112, 20, 36, 0.3);
+}
+
+.sarlaxmi-pdp-wishlist-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: all 0.2s ease;
+  color: #555555;
+}
+
+.sarlaxmi-pdp-wishlist-btn:hover {
+  background: #FFFFFF;
+  color: #701424;
+  transform: scale(1.08);
+}
+
+.sarlaxmi-pdp-thumbnails {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.sarlaxmi-pdp-thumb {
+  width: 76px;
+  height: 76px;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  background: #FFFFFF;
+  overflow: hidden;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.sarlaxmi-pdp-thumb.active {
+  border-color: #701424;
+  box-shadow: 0 0 0 2px rgba(112, 20, 36, 0.25);
+}
+
+.sarlaxmi-pdp-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Trust Badges under gallery */
+.sarlaxmi-pdp-gallery-trust {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.sarlaxmi-pdp-trust-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #FFFFFF;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(198, 154, 87, 0.2);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #444444;
+}
+
+.sarlaxmi-pdp-trust-pill svg {
+  color: #C69A57;
+  flex-shrink: 0;
+}
+
+/* --- Right Column: Product Info --- */
+.sarlaxmi-pdp-info {
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 36px 40px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(198, 154, 87, 0.2);
+}
+
+.sarlaxmi-pdp-tagline {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #C69A57;
+  margin-bottom: 8px;
+}
+
+.sarlaxmi-pdp-title {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 32px;
+  line-height: 1.25;
+  color: #701424;
+  margin: 0 0 12px;
+}
+
+.sarlaxmi-pdp-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.sarlaxmi-pdp-stars {
+  color: #C69A57;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.sarlaxmi-pdp-reviews-count {
+  font-size: 13px;
+  color: #666666;
+}
+
+/* Pricing Block */
+.sarlaxmi-pdp-price-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.sarlaxmi-pdp-curr-price {
+  font-size: 30px;
+  font-weight: 700;
+  color: #701424;
+}
+
+.sarlaxmi-pdp-old-price {
+  font-size: 18px;
+  color: #888888;
+  text-decoration: line-through;
+}
+
+.sarlaxmi-pdp-discount-tag {
+  background: rgba(22, 101, 52, 0.1);
+  color: #166534;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(22, 101, 52, 0.2);
+}
+
+.sarlaxmi-pdp-tax-note {
+  font-size: 13px;
+  color: #777777;
+  margin: 0 0 20px;
+}
+
+/* Scarcity Banner */
+.sarlaxmi-pdp-urgency {
+  background: #FFF8EB;
+  border: 1px solid rgba(198, 154, 87, 0.35);
+  border-radius: 12px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #8C5302;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.sarlaxmi-pdp-urgency svg {
+  color: #D97706;
+  flex-shrink: 0;
+}
+
+/* Options / Variant Selector */
+.sarlaxmi-pdp-option-group {
+  margin-bottom: 20px;
+}
+
+.sarlaxmi-pdp-option-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.sarlaxmi-pdp-option-pills {
+  display: flex;
+  gap: 10px;
+}
+
+.sarlaxmi-pdp-pill {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 1.5px solid #DDDDDD;
+  background: #FFFFFF;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #444444;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sarlaxmi-pdp-pill:hover {
+  border-color: #C69A57;
+}
+
+.sarlaxmi-pdp-pill.active {
+  border-color: #701424;
+  background: #701424;
+  color: #FFFFFF;
+}
+
+/* Quantity + Buttons */
+.sarlaxmi-pdp-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.sarlaxmi-pdp-qty-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sarlaxmi-pdp-qty-picker {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid #DDDDDD;
+  border-radius: 30px;
+  padding: 4px 8px;
+  background: #FFFFFF;
+}
+
+.sarlaxmi-pdp-qty-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #555555;
+  transition: color 0.2s;
+}
+
+.sarlaxmi-pdp-qty-btn:hover {
+  color: #701424;
+}
+
+.sarlaxmi-pdp-qty-input {
+  width: 40px;
+  text-align: center;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  color: #222222;
+  background: transparent;
+}
+
+.sarlaxmi-pdp-btn-add {
+  flex: 1;
+  background: #701424;
+  color: #FFFFFF;
+  border: 2px solid #701424;
+  padding: 16px 28px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(112, 20, 36, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.sarlaxmi-pdp-btn-add:hover {
+  background: #8D1B2E;
+  border-color: #8D1B2E;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(112, 20, 36, 0.35);
+}
+
+.sarlaxmi-pdp-btn-buy {
+  width: 100%;
+  background: linear-gradient(135deg, #C69A57 0%, #DFBA7E 100%);
+  color: #221204;
+  border: none;
+  padding: 16px 28px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 14px rgba(198, 154, 87, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.sarlaxmi-pdp-btn-buy:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(198, 154, 87, 0.5);
+}
+
+.sarlaxmi-pdp-btn-wa {
+  width: 100%;
+  background: transparent;
+  color: #128C7E;
+  border: 1.5px solid #128C7E;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+
+.sarlaxmi-pdp-btn-wa:hover {
+  background: #E8F8F5;
+}
+
+/* Delivery Pincode Checker */
+.sarlaxmi-pdp-pincode-box {
+  background: #FAF7F2;
+  border: 1px solid #ECE7DE;
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin: 20px 0;
+}
+
+.sarlaxmi-pdp-pincode-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444444;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sarlaxmi-pdp-pincode-input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.sarlaxmi-pdp-pincode-input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #D0C9BE;
+  font-size: 14px;
+  outline: none;
+  background: #FFFFFF;
+}
+
+.sarlaxmi-pdp-pincode-btn {
+  background: #701424;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.sarlaxmi-pdp-pincode-btn:hover {
+  background: #8D1B2E;
+}
+
+.sarlaxmi-pdp-pincode-result {
+  font-size: 13px;
+  color: #166534;
+  font-weight: 500;
+  margin-top: 10px;
+  display: none;
+}
+
+/* Accordions */
+.sarlaxmi-pdp-accordions {
+  border-top: 1px solid #ECE7DE;
+  margin-top: 24px;
+  padding-top: 8px;
+}
+
+.sarlaxmi-pdp-acc-item {
+  border-bottom: 1px solid #ECE7DE;
+}
+
+.sarlaxmi-pdp-acc-header {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 18px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: #222222;
+  cursor: pointer;
+  text-align: left;
+}
+
+.sarlaxmi-pdp-acc-header svg {
+  color: #701424;
+  transition: transform 0.3s ease;
+}
+
+.sarlaxmi-pdp-acc-item.open .sarlaxmi-pdp-acc-header svg {
+  transform: rotate(180deg);
+}
+
+.sarlaxmi-pdp-acc-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  font-size: 14px;
+  line-height: 1.7;
+  color: #555555;
+}
+
+.sarlaxmi-pdp-acc-body p {
+  margin: 0 0 14px;
+}
+
+.sarlaxmi-pdp-acc-body ul {
+  padding-left: 20px;
+  margin: 0 0 14px;
+}
+
+.sarlaxmi-pdp-acc-body li {
+  margin-bottom: 6px;
+}
+
+.sarlaxmi-pdp-acc-item.open .sarlaxmi-pdp-acc-body {
+  max-height: 500px;
+  padding-bottom: 18px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .sarlaxmi-pdp-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .sarlaxmi-pdp-gallery {
+    position: static;
+  }
+  .sarlaxmi-pdp-info {
+    padding: 24px 20px;
+  }
+  .sarlaxmi-pdp-title {
+    font-size: 26px;
+  }
+  .sarlaxmi-pdp-curr-price {
+    font-size: 26px;
+  }
+}

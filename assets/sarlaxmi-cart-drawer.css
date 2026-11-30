@@ -1,0 +1,482 @@
+/* ==========================================================================
+   SARLAXMI LUXURY CART DRAWER & MINI-CART SYSTEM
+   High-End Slide-Over Shopping Bag with Real-time Cart Management
+   ========================================================================== */
+
+/* Cart Drawer Backdrop */
+.sarlaxmi-cart-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 6, 9, 0.65);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 999998;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.sarlaxmi-cart-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Slide-Over Drawer Container */
+.sarlaxmi-cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 440px;
+  max-width: 92vw;
+  height: 100vh;
+  height: 100dvh;
+  background: #FFFFFF;
+  z-index: 999999;
+  box-shadow: -12px 0 36px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(105%);
+  transition: transform 0.35s cubic-bezier(0.165, 0.84, 0.44, 1);
+  font-family: 'Assistant', -apple-system, sans-serif;
+  color: #212121;
+}
+
+.sarlaxmi-cart-drawer.is-open {
+  transform: translateX(0);
+}
+
+/* Drawer Header */
+.sarlaxmi-cd-header {
+  padding: 18px 24px;
+  background: #4D0B16;
+  color: #F7D493;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1.5px solid rgba(247, 212, 147, 0.3);
+  flex-shrink: 0;
+}
+
+.sarlaxmi-cd-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sarlaxmi-cd-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.sarlaxmi-cd-count-badge {
+  background: #701424;
+  color: #F7D493;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 12px;
+  border: 1px solid rgba(247, 212, 147, 0.3);
+}
+
+.sarlaxmi-cd-close-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(247, 212, 147, 0.25);
+  color: #F7D493;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sarlaxmi-cd-close-btn:hover {
+  background: #701424;
+  color: #FFFFFF;
+  transform: rotate(90deg);
+}
+
+/* Free Shipping Banner */
+.sarlaxmi-cd-shipping-bar {
+  background: #FAF7F2;
+  padding: 12px 20px;
+  border-bottom: 1px solid #ECE7DE;
+  font-size: 12px;
+  font-weight: 600;
+  color: #4D0B16;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.sarlaxmi-cd-shipping-msg {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sarlaxmi-cd-progress-bg {
+  width: 100%;
+  height: 5px;
+  background: #EFEAE3;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.sarlaxmi-cd-progress-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #D4AF37 0%, #701424 100%);
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+/* Cart Items Container */
+.sarlaxmi-cd-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+  background: #FFFFFF;
+}
+
+.sarlaxmi-cd-body::-webkit-scrollbar {
+  width: 5px;
+}
+.sarlaxmi-cd-body::-webkit-scrollbar-thumb {
+  background: #D0C9BE;
+  border-radius: 5px;
+}
+
+/* Empty Cart State */
+.sarlaxmi-cd-empty {
+  text-align: center;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.sarlaxmi-cd-empty-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #FAF7F2;
+  border: 1.5px solid #EFEAE3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #701424;
+  margin-bottom: 18px;
+}
+
+.sarlaxmi-cd-empty-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #212121;
+  margin: 0 0 8px;
+}
+
+.sarlaxmi-cd-empty-desc {
+  font-size: 13.5px;
+  color: #666666;
+  margin: 0 0 24px;
+  max-width: 280px;
+  line-height: 1.5;
+}
+
+.sarlaxmi-cd-empty-btn {
+  background: #701424;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 12px 28px;
+  border-radius: 25px;
+  box-shadow: 0 4px 14px rgba(112, 20, 36, 0.25);
+  transition: all 0.25s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.sarlaxmi-cd-empty-btn:hover {
+  background: #4D0B16;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(112, 20, 36, 0.35);
+}
+
+/* Cart Item Card */
+.sarlaxmi-cd-item {
+  display: flex;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #F0ECE4;
+  position: relative;
+  animation: cdItemFade 0.3s ease forwards;
+}
+
+@keyframes cdItemFade {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sarlaxmi-cd-item-img-wrap {
+  width: 76px;
+  height: 76px;
+  border-radius: 10px;
+  border: 1px solid #ECE7DE;
+  background: #FAF8F5;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.sarlaxmi-cd-item-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sarlaxmi-cd-item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sarlaxmi-cd-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.sarlaxmi-cd-item-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #212121;
+  text-decoration: none;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.sarlaxmi-cd-item-title:hover {
+  color: #701424;
+}
+
+.sarlaxmi-cd-remove-btn {
+  background: none;
+  border: none;
+  color: #9E9E9E;
+  cursor: pointer;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease;
+}
+
+.sarlaxmi-cd-remove-btn:hover {
+  color: #D32F2F;
+}
+
+.sarlaxmi-cd-item-meta {
+  font-size: 11px;
+  color: #701424;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+}
+
+.sarlaxmi-cd-item-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.sarlaxmi-cd-item-price {
+  font-size: 15px;
+  font-weight: 800;
+  color: #701424;
+}
+
+.sarlaxmi-cd-item-compare {
+  font-size: 12px;
+  color: #888888;
+  text-decoration: line-through;
+  margin-left: 5px;
+}
+
+/* Stepper [-] [qty] [+] */
+.sarlaxmi-cd-stepper {
+  display: flex;
+  align-items: center;
+  border: 1px solid #D0C9BE;
+  border-radius: 6px;
+  background: #FAF7F2;
+  overflow: hidden;
+}
+
+.sarlaxmi-cd-step-btn {
+  background: transparent;
+  border: none;
+  width: 28px;
+  height: 28px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #4D0B16;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.sarlaxmi-cd-step-btn:hover {
+  background: #ECE7DE;
+}
+
+.sarlaxmi-cd-step-qty {
+  width: 28px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: #212121;
+}
+
+/* Drawer Footer */
+.sarlaxmi-cd-footer {
+  padding: 18px 24px 24px;
+  background: #FAF7F2;
+  border-top: 1.5px solid #ECE7DE;
+  box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.04);
+  flex-shrink: 0;
+}
+
+.sarlaxmi-cd-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13.5px;
+  color: #555555;
+  margin-bottom: 8px;
+}
+
+.sarlaxmi-cd-summary-total {
+  font-size: 17px;
+  font-weight: 800;
+  color: #212121;
+  padding-top: 10px;
+  margin-top: 8px;
+  border-top: 1px dashed #D0C9BE;
+  margin-bottom: 14px;
+}
+
+.sarlaxmi-cd-summary-total .sarlaxmi-cd-total-amt {
+  color: #701424;
+  font-size: 20px;
+}
+
+.sarlaxmi-cd-free-shipping-tag {
+  color: #2E7D32;
+  font-weight: 700;
+}
+
+/* Big Checkout Button */
+.sarlaxmi-cd-checkout-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #701424 0%, #4D0B16 100%);
+  color: #F7D493;
+  border: 1px solid rgba(247, 212, 147, 0.4);
+  border-radius: 10px;
+  padding: 14px 20px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(112, 20, 36, 0.35);
+  transition: all 0.25s ease;
+  margin-bottom: 10px;
+}
+
+.sarlaxmi-cd-checkout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(112, 20, 36, 0.45);
+  color: #FFFFFF;
+}
+
+.sarlaxmi-cd-continue-btn {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #D0C9BE;
+  border-radius: 8px;
+  padding: 9px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #666666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: block;
+  text-align: center;
+}
+
+.sarlaxmi-cd-continue-btn:hover {
+  border-color: #701424;
+  color: #701424;
+}
+
+.sarlaxmi-cd-trust-badges {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 12px;
+  font-size: 11px;
+  color: #757575;
+}
+
+/* ==========================================================================
+   HOVER MINI-CART DROPDOWN FOR DESKTOP HEADER
+   ========================================================================== */
+.sarlaxmi-mini-cart-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 320px;
+  background: #FFFFFF;
+  border: 1px solid #EFEAE3;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  padding: 16px;
+  z-index: 99999;
+  display: none;
+  animation: miniCartDrop 0.25s ease forwards;
+}
+
+@keyframes miniCartDrop {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sarlaxmi-cart-wrap:hover .sarlaxmi-mini-cart-dropdown {
+  display: block;
+}

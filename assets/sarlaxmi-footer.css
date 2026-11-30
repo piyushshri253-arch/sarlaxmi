@@ -1,0 +1,356 @@
+/* ==========================================================================
+   SARLAXMI LUXURY MAISON FOOTER STYLES
+   ========================================================================== */
+
+.sarlaxmi-footer {
+  background: #180408;
+  color: #DDD3D5;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(198, 154, 87, 0.25);
+  margin-top: 3rem;
+}
+
+/* Page width wrapper helper if not already defined */
+.sarlaxmi-footer .page-width {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   1. Top Trust Strip
+   -------------------------------------------------------------------------- */
+.sarlaxmi-footer-trust {
+  background: #23080E;
+  border-bottom: 1px solid rgba(198, 154, 87, 0.18);
+  padding: 1.75rem 0;
+}
+
+.sarlaxmi-footer-trust__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.sarlaxmi-footer-trust__item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem 0.75rem;
+  transition: transform 0.25s ease;
+}
+
+.sarlaxmi-footer-trust__item:hover {
+  transform: translateY(-2px);
+}
+
+.sarlaxmi-footer-trust__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(198, 154, 87, 0.12);
+  border: 1px solid rgba(198, 154, 87, 0.35);
+  color: #E2BC82;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.sarlaxmi-footer-trust__item:hover .sarlaxmi-footer-trust__icon {
+  background: #701424;
+  border-color: #E2BC82;
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(112, 20, 36, 0.4);
+}
+
+.sarlaxmi-footer-trust__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+
+.sarlaxmi-footer-trust__text strong {
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.sarlaxmi-footer-trust__text span {
+  color: #A9999C;
+  font-size: 0.8rem;
+  margin-top: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   2. Main Footer Body
+   -------------------------------------------------------------------------- */
+.sarlaxmi-footer-main {
+  padding: 4rem 0 3.5rem;
+}
+
+.sarlaxmi-footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 3rem;
+}
+
+.sarlaxmi-footer-col {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Column 1: Brand & Bio */
+.sarlaxmi-footer-col--brand {
+  padding-right: 1.5rem;
+}
+
+.sarlaxmi-footer-logo-link {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  transition: opacity 0.25s ease;
+}
+
+.sarlaxmi-footer-logo-link:hover {
+  opacity: 0.88;
+}
+
+.sarlaxmi-footer-logo {
+  max-width: 165px;
+  height: auto;
+  display: block;
+}
+
+.sarlaxmi-footer-desc {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #B5A4A7;
+  margin: 0 0 1.5rem 0;
+}
+
+.sarlaxmi-footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.75rem;
+}
+
+.sarlaxmi-footer-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #DDD3D5;
+  font-size: 0.88rem;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.sarlaxmi-footer-contact-link svg {
+  color: #E2BC82;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.sarlaxmi-footer-contact-link:hover {
+  color: #E2BC82;
+}
+
+.sarlaxmi-footer-contact-link:hover svg {
+  transform: scale(1.15);
+}
+
+/* Social Icons */
+.sarlaxmi-footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.sarlaxmi-footer-social {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(198, 154, 87, 0.25);
+  color: #E2BC82;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.sarlaxmi-footer-social:hover {
+  background: #701424;
+  border-color: #E2BC82;
+  color: #FFFFFF;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(112, 20, 36, 0.35);
+}
+
+/* Columns 2-4: Menus */
+.sarlaxmi-footer-heading {
+  color: #F0D4A8;
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 1.35rem 0;
+  position: relative;
+  padding-bottom: 0.65rem;
+}
+
+.sarlaxmi-footer-heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 28px;
+  height: 2px;
+  background: linear-gradient(90deg, #E2BC82, transparent);
+  border-radius: 2px;
+}
+
+.sarlaxmi-footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sarlaxmi-footer-list li a {
+  color: #B5A4A7;
+  font-size: 0.88rem;
+  text-decoration: none;
+  line-height: 1.4;
+  display: inline-block;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.sarlaxmi-footer-list li a:hover {
+  color: #FFFFFF;
+  transform: translateX(4px);
+  text-shadow: 0 0 8px rgba(226, 188, 130, 0.3);
+}
+
+/* --------------------------------------------------------------------------
+   3. Bottom Copyright & Payment Bar
+   -------------------------------------------------------------------------- */
+.sarlaxmi-footer-bottom {
+  background: #110205;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.5rem 0;
+}
+
+.sarlaxmi-footer-bottom__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.sarlaxmi-footer-bottom__copy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+  color: #8E7C80;
+}
+
+.sarlaxmi-footer-bottom__divider {
+  color: rgba(198, 154, 87, 0.4);
+}
+
+.sarlaxmi-footer-bottom__payments {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sarlaxmi-pay-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #DDD3D5;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(198, 154, 87, 0.22);
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.sarlaxmi-pay-badge:hover {
+  background: rgba(198, 154, 87, 0.15);
+  border-color: #E2BC82;
+  color: #FFFFFF;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (max-width: 989px) {
+  .sarlaxmi-footer-trust__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+  
+  .sarlaxmi-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+  
+  .sarlaxmi-footer-col--brand {
+    grid-column: span 2;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .sarlaxmi-footer {
+    margin-top: 2rem;
+  }
+  
+  .sarlaxmi-footer-trust {
+    padding: 1.25rem 0;
+  }
+
+  .sarlaxmi-footer-trust__grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .sarlaxmi-footer-main {
+    padding: 2.5rem 0 2rem;
+  }
+
+  .sarlaxmi-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .sarlaxmi-footer-col--brand {
+    grid-column: span 1;
+  }
+
+  .sarlaxmi-footer-heading {
+    margin-bottom: 0.85rem;
+  }
+
+  .sarlaxmi-footer-bottom__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}

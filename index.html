@@ -1,0 +1,4475 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Sarlaxmi Jewellery – Handcrafted 18K Real Gold & Demi-Fine Jewellery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* -------------------------------------------------------------------------
+       CARATLANE EXACT SPECIFICATION WITH USER LOGO MAROON THEME (#7E1517)
+       ------------------------------------------------------------------------- */
+    :root {
+      --sarlaxmi-maroon: #7E1517;
+      --sarlaxmi-maroon-dark: #5C0F11;
+      --sarlaxmi-maroon-light: #9E1B1E;
+      --sarlaxmi-maroon-subtle: #FDF4F4;
+      --sarlaxmi-gold: #C69A57;
+      --sarlaxmi-gold-bright: #D4AF37;
+      --sarlaxmi-gold-bg: #FFF9EE;
+      --sarlaxmi-gold-border: #E5C378;
+      --sarlaxmi-border: #E5E0DA;
+      --sarlaxmi-text-dark: #282524;
+      --sarlaxmi-text-muted: #8C827A;
+      --font-body: 'Figtree', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+    }
+
+    /* Prevent any left-right shaking or horizontal scroll */
+    html, body {
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: hidden !important;
+      margin: 0;
+      padding: 0;
+      background-color: #FAF8F5;
+      color: var(--sarlaxmi-text-dark);
+      font-family: var(--font-body) !important;
+      -webkit-font-smoothing: antialiased;
+      box-sizing: border-box;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    /* ---------------- HEADER MAIN WRAPPER ---------------- */
+    .sarlaxmi-header-wrapper {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: #FFFFFF;
+      box-shadow: 0 2px 12px rgba(126, 21, 23, 0.08);
+      width: 100%;
+    }
+
+    /* ROW 1: BRAND LOGO + SEARCH + UTILITIES */
+    .sarlaxmi-header-top {
+      background: #FFFFFF;
+      border-bottom: 1px solid #ECE8E4;
+      width: 100%;
+    }
+
+    .sarlaxmi-header-top-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 8px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 68px;
+    }
+
+    /* Logo link */
+    .sarlaxmi-brand-logo {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .sarlaxmi-brand-logo img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Search Bar */
+    .sarlaxmi-search-wrapper {
+      flex: 1;
+      max-width: 580px;
+      margin: 0 40px;
+    }
+    .sarlaxmi-search-form {
+      display: flex;
+      align-items: center;
+      border: 1.5px solid var(--sarlaxmi-maroon);
+      border-radius: 22px;
+      background: #FFFFFF;
+      height: 40px;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+    .sarlaxmi-search-form:focus-within {
+      box-shadow: 0 0 0 3px rgba(126, 21, 23, 0.15);
+      border-color: var(--sarlaxmi-maroon-dark);
+    }
+    .sarlaxmi-search-input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 0 16px;
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      color: var(--sarlaxmi-text-dark);
+      outline: none;
+    }
+    .sarlaxmi-search-input::placeholder {
+      color: var(--sarlaxmi-text-muted);
+      font-weight: 400;
+    }
+    .sarlaxmi-search-btn {
+      width: 46px;
+      height: 100%;
+      border: none;
+      background: linear-gradient(135deg, #9E1B1E 0%, #7E1517 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .sarlaxmi-search-btn:hover {
+      background: var(--sarlaxmi-maroon-dark);
+    }
+
+    /* Utilities on Right */
+    .sarlaxmi-utilities {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-shrink: 0;
+    }
+
+    .sarlaxmi-util-pill {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border: 1px solid var(--sarlaxmi-border);
+      border-radius: 12px;
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--sarlaxmi-text-dark);
+      text-decoration: none;
+      background: #FFFFFF;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .sarlaxmi-util-pill:hover {
+      border-color: var(--sarlaxmi-maroon);
+      background: var(--sarlaxmi-maroon-subtle);
+    }
+
+    .sarlaxmi-util-pill--treasure {
+      background: #FFF8F8;
+      border-color: #F7D5D6;
+    }
+    .sarlaxmi-badge-new {
+      position: absolute;
+      top: -8px;
+      right: 14px;
+      background: #E11D48;
+      color: #FFFFFF;
+      font-size: 8.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 1px 6px;
+      border-radius: 6px;
+      line-height: 1.2;
+    }
+
+    .sarlaxmi-util-pill--egold {
+      background: var(--sarlaxmi-gold-bg);
+      border: 1.5px solid var(--sarlaxmi-gold-border);
+      color: #8F6915;
+    }
+    .sarlaxmi-egold-tag {
+      background: linear-gradient(135deg, #F59E0B, #D97706);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 800;
+      border-radius: 8px;
+      padding: 1px 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .sarlaxmi-pincode-wrap {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      line-height: 1.2;
+      cursor: pointer;
+      padding: 0 4px;
+      white-space: nowrap;
+    }
+    .sarlaxmi-pincode-sub {
+      font-size: 9.5px;
+      color: var(--sarlaxmi-text-muted);
+      font-weight: 500;
+    }
+    .sarlaxmi-pincode-main {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sarlaxmi-maroon);
+    }
+
+    .sarlaxmi-lang-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--sarlaxmi-text-dark);
+      cursor: pointer;
+      background: #F5F2EE;
+      padding: 6px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+
+    .sarlaxmi-profile-avatar {
+      width: 32px;
+      height: 32px;
+      border: 1.5px solid var(--sarlaxmi-text-dark);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sarlaxmi-text-dark);
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .sarlaxmi-profile-avatar:hover {
+      border-color: var(--sarlaxmi-maroon);
+      color: var(--sarlaxmi-maroon);
+    }
+
+    .sarlaxmi-icon-btn {
+      color: var(--sarlaxmi-text-dark);
+      text-decoration: none;
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px;
+      transition: color 0.2s;
+    }
+    .sarlaxmi-icon-btn:hover {
+      color: var(--sarlaxmi-maroon);
+    }
+    .sarlaxmi-cart-count {
+      position: absolute;
+      top: -3px;
+      right: -5px;
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      font-size: 10px;
+      font-weight: 700;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ---------------- ROW 2: CATEGORY NAVIGATION BAR ---------------- */
+    .sarlaxmi-category-strip {
+      background: var(--sarlaxmi-maroon);
+      width: 100%;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+    }
+    .sarlaxmi-category-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 44px;
+      position: relative;
+    }
+    .sarlaxmi-nav-list {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      height: 100%;
+    }
+    .sarlaxmi-nav-item {
+      position: relative;
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+    .sarlaxmi-nav-link {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      padding: 0 8px;
+      height: 100%;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.15s ease;
+      white-space: nowrap;
+      position: relative;
+    }
+    .sarlaxmi-nav-link:hover {
+      color: #FFE6E6;
+    }
+
+    .sarlaxmi-nav-item--silver .sarlaxmi-nav-link {
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .sarlaxmi-nav-item--silver .sarlaxmi-nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 8px;
+      right: 8px;
+      height: 3.5px;
+      background: var(--sarlaxmi-gold-bright);
+      border-radius: 2px 2px 0 0;
+    }
+
+    /* ---------------- MEGA MENUS ---------------- */
+    .sarlaxmi-mega-menu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: max-content;
+      max-width: 580px;
+      margin: 0;
+      background: #FFFFFF;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.16);
+      border: 1px solid #EAD8C7;
+      border-radius: 0 0 16px 16px;
+      padding: 28px 36px;
+      display: none;
+      z-index: 9999;
+      box-sizing: border-box;
+    }
+
+    .sarlaxmi-nav-item:hover .sarlaxmi-mega-menu {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr) 240px;
+      gap: 28px;
+      animation: sarlaxmiFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes sarlaxmiFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .sarlaxmi-mega-col h4 {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sarlaxmi-maroon);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 0 0 14px 0;
+      border-bottom: 1.5px solid #F7E8E8;
+      padding-bottom: 6px;
+    }
+    .sarlaxmi-mega-col ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .sarlaxmi-mega-col a {
+      color: #4A4A4A;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.15s ease;
+    }
+    .sarlaxmi-mega-col a:hover {
+      color: var(--sarlaxmi-maroon);
+      transform: translateX(3px);
+      display: inline-block;
+      font-weight: 600;
+    }
+
+    .sarlaxmi-mega-promo {
+      background: #FFF9F8;
+      border: 1px solid #F5D5D5;
+      border-radius: 10px;
+      padding: 14px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .sarlaxmi-mega-promo img {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 8px;
+    }
+    .sarlaxmi-mega-promo p {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--sarlaxmi-maroon);
+      margin: 0 0 4px 0;
+    }
+    .sarlaxmi-mega-promo a {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--sarlaxmi-gold-bright);
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    /* -------------------------------------------------------------------------
+       HERO CAROUSEL SECTION (CARATLANE 2.78:1 RATIO SPECIFICATION)
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-hero-wrapper {
+      max-width: 1440px;
+      margin: 14px auto 20px auto;
+      padding: 0 32px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .sarlaxmi-hero-slider {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2.78 / 1;
+      max-height: 420px;
+      min-height: 260px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #0B1C1A;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    .sarlaxmi-hero-track {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .sarlaxmi-hero-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.6s cubic-bezier(0.25, 1, 0.5, 1), visibility 0.6s;
+      display: flex;
+      align-items: center;
+      background-size: cover;
+      background-position: center right;
+    }
+
+    .sarlaxmi-hero-slide.is-active {
+      opacity: 1;
+      visibility: visible;
+      z-index: 2;
+    }
+
+    .sarlaxmi-hero-slide--tennis {
+      background-image: url('/assets/sarlaxmi-tennis-bracelets-hero.jpg');
+    }
+
+    .sarlaxmi-hero-slide--polki {
+      background-image: url('/assets/sarlaxmi-hero-campaign-model.jpg');
+      background-position: center top;
+    }
+
+    .sarlaxmi-hero-slide--goldensale {
+      background-image: url('/assets/caratlane-golden-sale-banner.jpg');
+      background-position: center;
+    }
+
+    .sarlaxmi-hero-slide__overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, rgba(8, 22, 20, 0.92) 0%, rgba(8, 22, 20, 0.72) 36%, rgba(8, 22, 20, 0.2) 60%, transparent 85%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .sarlaxmi-hero-slide--maroon .sarlaxmi-hero-slide__overlay {
+      background: linear-gradient(to right, rgba(60, 10, 12, 0.94) 0%, rgba(80, 14, 16, 0.75) 38%, rgba(80, 14, 16, 0.2) 65%, transparent 85%);
+    }
+
+    .sarlaxmi-hero-slide__content {
+      position: relative;
+      z-index: 3;
+      max-width: 500px;
+      padding-left: clamp(75px, 10vw, 130px);
+      padding-right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .sarlaxmi-hero-slide__title {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(24px, 2.8vw, 38px);
+      font-weight: 400;
+      line-height: 1.22;
+      color: #FFFFFF;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+
+    .sarlaxmi-hero-slide__title em {
+      font-style: italic;
+      font-family: var(--font-serif);
+      color: #FFF2D6;
+    }
+
+    .sarlaxmi-hero-slide__cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #FAF6F2;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-bottom: 2px solid #FAF6F2;
+      padding-bottom: 4px;
+      width: fit-content;
+      transition: all 0.25s ease;
+      margin-top: 8px;
+    }
+
+    .sarlaxmi-hero-slide__cta:hover {
+      color: var(--sarlaxmi-gold-bright);
+      border-color: var(--sarlaxmi-gold-bright);
+      transform: translateX(4px);
+    }
+
+    .sarlaxmi-hero-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #FAF6F2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      transition: all 0.2s ease;
+    }
+
+    .sarlaxmi-hero-arrow:hover {
+      background: rgba(255, 255, 255, 0.45);
+      color: #FFFFFF;
+      transform: translateY(-50%) scale(1.06);
+    }
+
+    .sarlaxmi-hero-arrow--prev {
+      left: 18px;
+    }
+
+    .sarlaxmi-hero-arrow--next {
+      right: 18px;
+    }
+
+    /* -------------------------------------------------------------------------
+       CATEGORY CIRCULAR BUBBLES STRIP (BELOW HERO BANNER)
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-bubbles-strip {
+      background-color: #FAF5F2;
+      border-top: 1px solid #ECE3DC;
+      border-bottom: 1px solid #ECE3DC;
+      width: 100%;
+      padding: 16px 0 18px 0;
+      margin-top: 10px;
+    }
+
+    .sarlaxmi-bubbles-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(14px, 3.2vw, 36px);
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .sarlaxmi-bubbles-inner::-webkit-scrollbar {
+      display: none;
+    }
+
+    .sarlaxmi-bubble-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      gap: 10px;
+      flex-shrink: 0;
+      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .sarlaxmi-bubble-item:hover {
+      transform: translateY(-3px);
+    }
+
+    .sarlaxmi-bubble-img-wrap {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      padding: 2px;
+      border: 1.5px solid #F2D2D5;
+      background: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.22s ease;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+    .sarlaxmi-bubble-item:hover .sarlaxmi-bubble-img-wrap {
+      border-color: var(--sarlaxmi-maroon);
+      box-shadow: 0 6px 16px rgba(126, 21, 23, 0.16);
+      transform: scale(1.05);
+    }
+
+    .sarlaxmi-bubble-item--active .sarlaxmi-bubble-img-wrap {
+      border: 2px solid var(--sarlaxmi-maroon);
+      box-shadow: 0 0 0 2px rgba(126, 21, 23, 0.15);
+    }
+
+    .sarlaxmi-bubble-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+    }
+
+    .sarlaxmi-bubble-label {
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 600;
+      color: #332B3A;
+      text-align: center;
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+    .sarlaxmi-bubble-item:hover .sarlaxmi-bubble-label {
+      color: var(--sarlaxmi-maroon);
+    }
+    .sarlaxmi-bubble-item--active .sarlaxmi-bubble-label {
+      color: var(--sarlaxmi-maroon);
+      font-weight: 700;
+    }
+
+    /* Floating WhatsApp/Call Support Widget on Bottom Right */
+    .sarlaxmi-floating-actions {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 99999;
+      align-items: center;
+    }
+    .sarlaxmi-floating-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      position: relative;
+    }
+    .sarlaxmi-floating-btn:hover {
+      transform: scale(1.1);
+    }
+    .sarlaxmi-floating-whatsapp {
+      background: #25D366;
+      color: #FFFFFF;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+    }
+    .sarlaxmi-floating-whatsapp:hover {
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.65);
+    }
+    .sarlaxmi-floating-call {
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      box-shadow: 0 6px 20px rgba(126, 21, 23, 0.4);
+    }
+    .sarlaxmi-floating-call:hover {
+      box-shadow: 0 8px 24px rgba(126, 21, 23, 0.55);
+    }
+  
+    /* -------------------------------------------------------------------------
+       TANISHQ-STYLE COLLECTIONS GRID SECTION
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-collections-section {
+      width: 100%;
+      background: #FFFFFF;
+      padding: 52px 0 64px;
+      position: relative;
+    }
+
+    .sarlaxmi-collections-container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .sarlaxmi-collections-header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .sarlaxmi-collections-title {
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 2.8vw, 36px);
+      font-weight: 500;
+      color: #1A1A1A;
+      margin: 0 0 8px 0;
+      letter-spacing: -0.01em;
+    }
+
+    .sarlaxmi-collections-subtitle {
+      font-family: var(--font-serif), Georgia, serif;
+      font-size: clamp(14px, 1.4vw, 16px);
+      font-style: italic;
+      color: #666666;
+      margin: 0;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+    }
+
+    .sarlaxmi-collections-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .sarlaxmi-col-card {
+      position: relative;
+      display: block;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #F4EFEB;
+      text-decoration: none;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+
+    .sarlaxmi-col-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(126, 21, 23, 0.14);
+    }
+
+    .sarlaxmi-col-card--tall {
+      height: 100%;
+      min-height: 520px;
+    }
+
+    .sarlaxmi-col-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-col-card:hover img {
+      transform: scale(1.035);
+    }
+
+    .sarlaxmi-col-right-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      height: 100%;
+    }
+
+    .sarlaxmi-col-card--wide {
+      flex: 1;
+      min-height: 251px;
+    }
+
+    @media (max-width: 820px) {
+      .sarlaxmi-collections-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .sarlaxmi-col-card--tall {
+        min-height: 380px;
+      }
+      .sarlaxmi-col-card--wide {
+        min-height: 220px;
+      }
+    }
+
+  
+    /* -------------------------------------------------------------------------
+       COLLECTION CARD OVERLAYS & CRISP VECTOR TYPOGRAPHY
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-col-card {
+      position: relative !important;
+      display: block;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #F4EFEB;
+      text-decoration: none;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+
+    .sarlaxmi-col-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(126, 21, 23, 0.14);
+    }
+
+    .sarlaxmi-col-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 5;
+      box-sizing: border-box;
+    }
+
+    .sarlaxmi-col-overlay--bottom {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding-bottom: clamp(26px, 3.8vw, 44px);
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, rgba(4, 25, 15, 0.55) 100%);
+    }
+
+    .sarlaxmi-col-title-under50 {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(26px, 2.8vw, 38px);
+      font-weight: 400;
+      color: #FFFFFF;
+      letter-spacing: -0.01em;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.7);
+    }
+
+    .sarlaxmi-col-overlay--right-ear {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: clamp(24px, 4vw, 56px);
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0) 40%, rgba(255, 248, 240, 0.3) 100%);
+    }
+
+    .sarlaxmi-ear-title {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      line-height: 1.05;
+      text-align: right;
+    }
+
+    .sarlaxmi-ear-stunning {
+      font-family: var(--font-body);
+      font-size: clamp(20px, 2vw, 26px);
+      font-weight: 600;
+      color: #631418;
+      letter-spacing: -0.01em;
+    }
+
+    .sarlaxmi-ear-every {
+      font-family: var(--font-serif);
+      font-size: clamp(22px, 2.2vw, 30px);
+      font-weight: 500;
+      color: #631418;
+    }
+
+    .sarlaxmi-ear-script {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(30px, 3.2vw, 44px);
+      font-weight: 600;
+      color: #631418;
+      margin-left: 2px;
+    }
+
+    .sarlaxmi-star-sparkle {
+      font-size: 13px;
+      color: #9E1B1E;
+      vertical-align: super;
+      margin-left: 4px;
+    }
+
+    .sarlaxmi-star-sparkle-sm {
+      font-size: 11px;
+      color: #9E1B1E;
+      vertical-align: top;
+      margin-left: 2px;
+    }
+
+    .sarlaxmi-col-overlay--right-coins {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: clamp(28px, 5vw, 68px);
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 0.45) 100%);
+    }
+
+    .sarlaxmi-coins-title {
+      font-family: var(--font-serif) !important;
+      font-style: italic;
+      font-size: clamp(28px, 3vw, 40px);
+      font-weight: 400;
+      color: #FFFFFF;
+      letter-spacing: 0.01em;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
+    }
+
+  
+    /* -------------------------------------------------------------------------
+       WRAPPED WITH LOVE / QUICK DISCOVERY STRIP
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-wrapped-section {
+      width: 100%;
+      background: #FFFFFF;
+      padding: 0 0 60px;
+    }
+
+    .sarlaxmi-wrapped-container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .sarlaxmi-wrapped-box {
+      background: #F8F6FA;
+      border: 1.5px solid #EBE4EE;
+      border-radius: 20px;
+      padding: 24px 28px 22px;
+      display: grid;
+      grid-template-columns: 160px repeat(6, 1fr);
+      align-items: center;
+      gap: 16px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+    }
+
+    /* Left Gift Box Lead Item */
+    .sarlaxmi-wrapped-lead {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      padding-right: 12px;
+      border-right: 1px solid #E6DEEA;
+      text-align: center;
+      transition: transform 0.25s ease;
+    }
+
+    .sarlaxmi-wrapped-lead:hover {
+      transform: scale(1.03);
+    }
+
+    .sarlaxmi-wrapped-lead-icon {
+      width: 82px;
+      height: 82px;
+      object-fit: contain;
+      display: block;
+      margin-bottom: 8px;
+      filter: drop-shadow(0 6px 12px rgba(126, 21, 23, 0.12));
+    }
+
+    .sarlaxmi-wrapped-lead-title {
+      font-family: var(--font-serif) !important;
+      font-size: 17.5px;
+      font-weight: 600;
+      color: #332439;
+      margin: 0;
+      line-height: 1.22;
+      letter-spacing: -0.01em;
+    }
+
+    /* 6 Squircle Category Cards */
+    .sarlaxmi-wrapped-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-decoration: none;
+      gap: 10px;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-wrapped-item:hover {
+      transform: translateY(-4px);
+    }
+
+    .sarlaxmi-wrapped-thumb {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      max-width: 126px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .sarlaxmi-wrapped-item:hover .sarlaxmi-wrapped-thumb {
+      border-color: var(--sarlaxmi-maroon);
+      box-shadow: 0 8px 20px rgba(126, 21, 23, 0.16);
+    }
+
+    .sarlaxmi-wrapped-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .sarlaxmi-wrapped-item:hover .sarlaxmi-wrapped-thumb img {
+      transform: scale(1.06);
+    }
+
+    .sarlaxmi-wrapped-label {
+      font-family: var(--font-body);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #403448;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      text-align: center;
+      white-space: nowrap;
+      transition: color 0.15s ease;
+    }
+
+    .sarlaxmi-wrapped-item:hover .sarlaxmi-wrapped-label {
+      color: var(--sarlaxmi-maroon);
+    }
+
+    @media (max-width: 1024px) {
+      .sarlaxmi-wrapped-box {
+        display: flex;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        gap: 16px;
+        padding: 20px;
+      }
+      .sarlaxmi-wrapped-box::-webkit-scrollbar {
+        height: 4px;
+      }
+      .sarlaxmi-wrapped-box::-webkit-scrollbar-thumb {
+        background: #D2C4D8;
+        border-radius: 4px;
+      }
+      .sarlaxmi-wrapped-lead {
+        min-width: 140px;
+        flex-shrink: 0;
+      }
+      .sarlaxmi-wrapped-item {
+        min-width: 110px;
+        flex-shrink: 0;
+      }
+    }
+
+  
+    /* -------------------------------------------------------------------------
+       6. CARATLANE SIGNATURE COLLECTIONS 4-CARD RAIL (IRIS, DIYA, AJRAKH, FALAK)
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-signature-section {
+      width: 100%;
+      background: #FFFFFF;
+      padding: 20px 0 70px;
+    }
+
+    .sarlaxmi-signature-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      text-align: center;
+    }
+
+    .sarlaxmi-signature-title {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(26px, 2.8vw, 36px);
+      font-weight: 500;
+      color: #1A1A1A;
+      margin: 0 0 32px;
+      letter-spacing: -0.01em;
+    }
+
+    .sarlaxmi-signature-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .sarlaxmi-signature-card {
+      position: relative;
+      display: block;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #111111;
+      aspect-ratio: 486 / 612;
+      text-decoration: none;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+
+    .sarlaxmi-signature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 36px rgba(126, 21, 23, 0.2);
+    }
+
+    .sarlaxmi-signature-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-signature-card:hover img {
+      transform: scale(1.04);
+    }
+
+    /* VIEW ALL COLLECTIONS BUTTON */
+    .sarlaxmi-view-all-wrap {
+      margin-top: 36px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .sarlaxmi-btn-view-all {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 13px 36px;
+      border-radius: 8px;
+      text-decoration: none;
+      box-shadow: 0 4px 16px rgba(126, 21, 23, 0.28);
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-btn-view-all:hover {
+      background: var(--sarlaxmi-maroon-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(126, 21, 23, 0.4);
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 992px) {
+      .sarlaxmi-signature-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .sarlaxmi-signature-grid {
+        display: flex;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scroll-snap-type: x mandatory;
+        gap: 12px;
+        padding-bottom: 14px;
+      }
+      .sarlaxmi-signature-card {
+        min-width: 250px;
+        flex-shrink: 0;
+        scroll-snap-align: start;
+      }
+    }
+
+
+    /* -------------------------------------------------------------------------
+       7. CARATLANE SPLIT GIFTING SECTION WITH SARLAXMI GIFT PACKAGES
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-split-gift-section {
+      width: 100%;
+      background: #FFFFFF;
+      padding: 10px 0 70px;
+    }
+
+    .sarlaxmi-split-gift-wrapper {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .sarlaxmi-split-gift-container {
+      display: flex;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #FFFFFF;
+      box-shadow: 0 10px 32px rgba(126, 21, 23, 0.07);
+      min-height: 480px;
+      position: relative;
+    }
+
+    /* LEFT CAMPAIGN BANNER (~42%) */
+    .sarlaxmi-split-gift-banner {
+      flex: 0 0 42%;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 44px 38px;
+      text-decoration: none;
+      color: #FFFFFF;
+      background: #2D1418;
+    }
+
+    .sarlaxmi-split-banner-media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .sarlaxmi-split-banner-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-split-gift-banner:hover .sarlaxmi-split-banner-img {
+      transform: scale(1.06);
+    }
+
+    .sarlaxmi-split-banner-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(30, 10, 18, 0.08) 0%, rgba(30, 10, 18, 0.35) 50%, rgba(30, 10, 18, 0.88) 100%);
+      z-index: 2;
+      transition: opacity 0.35s ease;
+    }
+
+    .sarlaxmi-split-gift-banner:hover .sarlaxmi-split-banner-overlay {
+      opacity: 0.95;
+    }
+
+    .sarlaxmi-split-banner-content {
+      position: relative;
+      z-index: 3;
+    }
+
+    .sarlaxmi-split-banner-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #F8D898;
+      margin-bottom: 8px;
+    }
+
+    .sarlaxmi-split-banner-title {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(26px, 2.4vw, 36px);
+      font-weight: 500;
+      line-height: 1.18;
+      color: #FFFFFF;
+      margin: 0 0 10px;
+      letter-spacing: -0.01em;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+    }
+
+    .sarlaxmi-split-banner-sub {
+      font-size: 14px;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.9);
+      margin: 0 0 20px;
+      font-weight: 400;
+    }
+
+    .sarlaxmi-split-banner-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      border-bottom: 2px solid #FFFFFF;
+      padding-bottom: 4px;
+      transition: gap 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .sarlaxmi-split-banner-cta svg {
+      transition: transform 0.25s ease;
+    }
+
+    .sarlaxmi-split-gift-banner:hover .sarlaxmi-split-banner-cta {
+      color: #F8D898;
+      border-color: #F8D898;
+      gap: 12px;
+    }
+
+    .sarlaxmi-split-gift-banner:hover .sarlaxmi-split-banner-cta svg {
+      transform: translateX(4px);
+    }
+
+    /* RIGHT CAROUSEL PANEL (~58%) */
+    .sarlaxmi-split-carousel-panel {
+      flex: 0 0 58%;
+      background: linear-gradient(135deg, #F5EFF9 0%, #EFE8F5 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 34px 28px 28px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sarlaxmi-split-carousel-track-wrap {
+      width: 100%;
+      position: relative;
+    }
+
+    .sarlaxmi-split-carousel-track {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding: 8px 4px 16px;
+    }
+
+    .sarlaxmi-split-carousel-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* PRODUCT CARD */
+    .sarlaxmi-split-card {
+      flex: 0 0 205px;
+      width: 205px;
+      background: #FFFFFF;
+      border-radius: 18px;
+      padding: 12px;
+      box-shadow: 0 4px 14px rgba(126, 21, 23, 0.05);
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+    }
+
+    .sarlaxmi-split-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 16px 32px rgba(126, 21, 23, 0.14);
+    }
+
+    .sarlaxmi-split-card-media {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #FBF9F7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .sarlaxmi-split-card-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .sarlaxmi-split-card:hover .sarlaxmi-split-card-img {
+      transform: scale(1.08);
+    }
+
+    .sarlaxmi-split-card-badge {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(126, 21, 23, 0.09);
+      color: var(--sarlaxmi-maroon);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 3px 8px;
+      border-radius: 8px;
+      text-transform: uppercase;
+      z-index: 2;
+    }
+
+    .sarlaxmi-split-card-meta {
+      padding: 10px 4px 2px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .sarlaxmi-split-card-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .sarlaxmi-split-card-price {
+      font-size: 15.5px;
+      font-weight: 700;
+      color: #1A1A1A;
+    }
+
+    .sarlaxmi-split-card-mrp {
+      font-size: 12.5px;
+      color: #8C827A;
+      text-decoration: line-through;
+    }
+
+    .sarlaxmi-split-card-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #2A2A2A;
+      margin: 4px 0 0;
+      line-height: 1.35;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sarlaxmi-split-card-tagline {
+      font-size: 11px;
+      color: #7E1517;
+      font-weight: 500;
+      margin-top: 3px;
+    }
+
+    /* ANIMATED HOVER SHOP NOW BUTTON */
+    .sarlaxmi-split-card-btn {
+      margin-top: 10px;
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 7px 0;
+      border-radius: 20px;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-split-card:hover .sarlaxmi-split-card-btn {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* CAROUSEL BOTTOM CONTROLS (ARROWS) */
+    .sarlaxmi-split-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 14px;
+      padding-left: 6px;
+    }
+
+    .sarlaxmi-split-arrow-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      border: none;
+      outline: none;
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-split-arrow-prev {
+      background: #FFFFFF;
+      color: #3C224B;
+      border: 1px solid #D5CCE0;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+
+    .sarlaxmi-split-arrow-prev:hover {
+      background: #F7F3FB;
+      transform: scale(1.08);
+      border-color: #BBA9D0;
+    }
+
+    .sarlaxmi-split-arrow-next {
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(126, 21, 23, 0.25);
+    }
+
+    .sarlaxmi-split-arrow-next:hover {
+      background: var(--sarlaxmi-maroon-dark);
+      transform: scale(1.08);
+      box-shadow: 0 6px 16px rgba(126, 21, 23, 0.35);
+    }
+
+    /* RESPONSIVE STYLING */
+    @media (max-width: 960px) {
+      .sarlaxmi-split-gift-container {
+        flex-direction: column;
+        min-height: auto;
+      }
+      .sarlaxmi-split-gift-banner {
+        flex: none;
+        min-height: 340px;
+        padding: 30px 24px;
+      }
+      .sarlaxmi-split-carousel-panel {
+        flex: none;
+        padding: 24px 18px;
+      }
+    }
+
+  
+    /* -------------------------------------------------------------------------
+       8. NEW ARRIVALS - CURATED FOR THE MODERN WOMAN (SHOPIFY DYNAMIC GRID)
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-arrivals-section {
+      width: 100%;
+      background: #FAF8F5;
+      padding: 30px 0 80px;
+      position: relative;
+    }
+
+    .sarlaxmi-arrivals-wrapper {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* HEADER */
+    .sarlaxmi-arrivals-header {
+      position: relative;
+      margin-bottom: 34px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .sarlaxmi-arrivals-header-center {
+      text-align: center;
+    }
+
+    .sarlaxmi-arrivals-title {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(30px, 3.2vw, 42px);
+      font-weight: 500;
+      color: #1A1A1A;
+      margin: 0 0 6px;
+      letter-spacing: -0.01em;
+    }
+
+    .sarlaxmi-arrivals-title-italic {
+      font-style: italic;
+      color: var(--sarlaxmi-maroon);
+      font-weight: 400;
+    }
+
+    .sarlaxmi-arrivals-subtitle {
+      font-family: var(--font-body);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #7A726C;
+      margin: 0;
+    }
+
+    .sarlaxmi-arrivals-view-all {
+      position: absolute;
+      right: 0;
+      bottom: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--sarlaxmi-maroon);
+      text-decoration: none;
+      transition: gap 0.25s ease, color 0.25s ease;
+    }
+
+    .sarlaxmi-arrivals-view-all svg {
+      transition: transform 0.25s ease;
+    }
+
+    .sarlaxmi-arrivals-view-all:hover {
+      color: var(--sarlaxmi-maroon-dark);
+      gap: 10px;
+    }
+
+    .sarlaxmi-arrivals-view-all:hover svg {
+      transform: translateX(4px);
+    }
+
+    /* 4-CARD GRID */
+    .sarlaxmi-arrivals-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    /* PRODUCT CARD */
+    .sarlaxmi-arrival-card {
+      background: #FFFFFF;
+      border-radius: 20px;
+      border: 1px solid #ECE7E1;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(126, 21, 23, 0.04);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.38s ease, border-color 0.38s ease;
+    }
+
+    .sarlaxmi-arrival-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 18px 36px rgba(126, 21, 23, 0.12);
+      border-color: rgba(126, 21, 23, 0.22);
+    }
+
+    /* CARD MEDIA */
+    .sarlaxmi-arrival-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1.08;
+      overflow: hidden;
+      background: #F8F5F1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sarlaxmi-arrival-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-arrival-card:hover .sarlaxmi-arrival-img {
+      transform: scale(1.07);
+    }
+
+    /* BADGE (TOP LEFT) */
+    .sarlaxmi-arrival-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      border-radius: 12px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      padding: 4px 10px;
+      text-transform: uppercase;
+      z-index: 3;
+      backdrop-filter: blur(4px);
+    }
+
+    .sarlaxmi-badge-maroon {
+      background: #FDF2F2;
+      color: var(--sarlaxmi-maroon);
+      border: 1px solid rgba(126, 21, 23, 0.18);
+    }
+
+    .sarlaxmi-badge-gold {
+      background: #FFF9EE;
+      color: #9C6F1C;
+      border: 1px solid rgba(198, 154, 87, 0.35);
+    }
+
+    /* WISHLIST BUTTON (TOP RIGHT) */
+    .sarlaxmi-arrival-wishlist-btn {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(4px);
+      border: none;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 4;
+      transition: transform 0.25s ease, background 0.25s ease;
+      color: #6A6059;
+    }
+
+    .sarlaxmi-arrival-wishlist-btn:hover {
+      transform: scale(1.15);
+      background: #FFFFFF;
+      color: var(--sarlaxmi-maroon);
+    }
+
+    .sarlaxmi-arrival-wishlist-btn.is-active {
+      color: var(--sarlaxmi-maroon);
+      background: #FFFFFF;
+      animation: heartPop 0.35s ease;
+    }
+
+    .sarlaxmi-arrival-wishlist-btn.is-active svg {
+      fill: var(--sarlaxmi-maroon);
+    }
+
+    @keyframes heartPop {
+      0% { transform: scale(0.8); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+
+    /* + QUICK ADD BUTTON (BOTTOM OF MEDIA) */
+    .sarlaxmi-arrival-quick-add {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      right: 12px;
+      background: rgba(254, 250, 246, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(229, 195, 120, 0.5);
+      color: #2D2520;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 10px 0;
+      border-radius: 12px;
+      text-align: center;
+      cursor: pointer;
+      z-index: 4;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-arrival-quick-add:hover {
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      border-color: var(--sarlaxmi-maroon);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(126, 21, 23, 0.32);
+    }
+
+    .sarlaxmi-arrival-quick-add.is-added {
+      background: #2E7D32 !important;
+      color: #FFFFFF !important;
+      border-color: #2E7D32 !important;
+    }
+
+    /* CARD INFO / META */
+    .sarlaxmi-arrival-info {
+      padding: 16px 14px 18px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .sarlaxmi-arrival-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #8C827A;
+      margin-bottom: 5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sarlaxmi-arrival-title {
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #1A1A1A;
+      line-height: 1.35;
+      margin: 0 0 6px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: color 0.2s ease;
+    }
+
+    .sarlaxmi-arrival-card:hover .sarlaxmi-arrival-title {
+      color: var(--sarlaxmi-maroon);
+    }
+
+    /* STAR RATINGS */
+    .sarlaxmi-arrival-rating {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 8px;
+    }
+
+    .sarlaxmi-arrival-stars {
+      color: #D4AF37;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .sarlaxmi-arrival-reviews {
+      font-size: 12px;
+      color: #8C827A;
+      font-weight: 500;
+    }
+
+    /* PRICE ROW */
+    .sarlaxmi-arrival-pricing {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .sarlaxmi-arrival-price {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1A1A1A;
+    }
+
+    .sarlaxmi-arrival-mrp {
+      font-size: 12.5px;
+      color: #8C827A;
+      text-decoration: line-through;
+    }
+
+    .sarlaxmi-arrival-discount {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--sarlaxmi-maroon);
+    }
+
+    /* TOAST NOTIFICATION */
+    .sarlaxmi-toast {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #1F191A;
+      color: #FFFFFF;
+      padding: 14px 22px;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      border-left: 4px solid var(--sarlaxmi-maroon);
+      font-size: 13.5px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 10000;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      pointer-events: none;
+    }
+
+    .sarlaxmi-toast.is-show {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .sarlaxmi-toast-icon {
+      color: #F8D898;
+      font-size: 18px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .sarlaxmi-arrivals-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sarlaxmi-arrivals-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+      .sarlaxmi-arrivals-view-all {
+        position: static;
+      }
+      .sarlaxmi-arrivals-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .sarlaxmi-arrival-card {
+        border-radius: 16px;
+      }
+      .sarlaxmi-arrival-info {
+        padding: 12px 10px 14px;
+      }
+      .sarlaxmi-arrival-price {
+        font-size: 14.5px;
+      }
+      .sarlaxmi-arrival-mrp, .sarlaxmi-arrival-discount {
+        font-size: 11.5px;
+      }
+    }
+
+  
+    /* -------------------------------------------------------------------------
+       9. WEAR YOUR MOOD - CURATED COLLECTIONS (ARCHED CARDS)
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-mood-section {
+      width: 100%;
+      background: #FAF8F5;
+      padding: 50px 0 80px;
+    }
+
+    .sarlaxmi-mood-wrapper {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      text-align: center;
+    }
+
+    .sarlaxmi-mood-eyebrow {
+      font-family: var(--font-body);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #8C827A;
+      margin-bottom: 6px;
+    }
+
+    .sarlaxmi-mood-title {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(30px, 3.4vw, 44px);
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #1A1A1A;
+      margin: 0 0 8px;
+    }
+
+    .sarlaxmi-mood-subtitle {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 15.5px;
+      color: #7A726C;
+      margin: 0 0 46px;
+    }
+
+    .sarlaxmi-mood-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    /* ARCH CARD */
+    .sarlaxmi-mood-card {
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: inherit;
+      position: relative;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-mood-card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* OUTER ARCH FRAME */
+    .sarlaxmi-mood-arch-frame {
+      border: 1px solid #D8CEC4;
+      border-radius: 140px 140px 0 0;
+      padding: 7px;
+      background: #FAF7F2;
+      position: relative;
+      transition: border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .sarlaxmi-mood-card:hover .sarlaxmi-mood-arch-frame {
+      border-color: rgba(126, 21, 23, 0.45);
+      box-shadow: 0 14px 32px rgba(126, 21, 23, 0.1);
+    }
+
+    /* INNER PHOTO WINDOW */
+    .sarlaxmi-mood-photo-wrap {
+      border-radius: 132px 132px 0 0;
+      overflow: hidden;
+      width: 100%;
+      aspect-ratio: 1 / 1.48;
+      background: #EFE8E0;
+      position: relative;
+    }
+
+    .sarlaxmi-mood-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-mood-card:hover .sarlaxmi-mood-img {
+      transform: scale(1.07);
+    }
+
+    /* META BELOW ARCH */
+    .sarlaxmi-mood-meta {
+      padding-top: 18px;
+      text-align: center;
+    }
+
+    .sarlaxmi-mood-name {
+      font-family: var(--font-body);
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #1C1917;
+      margin: 0 0 6px;
+      transition: color 0.25s ease;
+    }
+
+    .sarlaxmi-mood-card:hover .sarlaxmi-mood-name {
+      color: var(--sarlaxmi-maroon);
+    }
+
+    .sarlaxmi-mood-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sarlaxmi-maroon);
+      transition: gap 0.25s ease, color 0.25s ease;
+    }
+
+    .sarlaxmi-mood-card:hover .sarlaxmi-mood-cta {
+      color: var(--sarlaxmi-maroon-dark);
+      gap: 10px;
+    }
+
+    /* -------------------------------------------------------------------------
+       10. JOIN SARLAXMI INSIDER - VIP BANNER STRIP (MAROON & GOLD THEME)
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-insider-section {
+      width: 100%;
+      background: #FAF8F5;
+      padding: 10px 0 60px;
+    }
+
+    .sarlaxmi-insider-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .sarlaxmi-insider-banner {
+      background: linear-gradient(105deg, #2D0507 0%, #4D090B 35%, #7E1517 70%, #300608 100%);
+      border-radius: 24px;
+      padding: 42px 48px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      box-shadow: 0 16px 42px rgba(126, 21, 23, 0.22);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sarlaxmi-insider-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.12), transparent 60%);
+      pointer-events: none;
+    }
+
+    /* LEFT INFO WITH 3D ICON */
+    .sarlaxmi-insider-left {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .sarlaxmi-insider-icon-wrap {
+      width: 64px;
+      height: 64px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.3));
+      animation: floatGift 3.6s ease-in-out infinite;
+    }
+
+    @keyframes floatGift {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .sarlaxmi-insider-icon-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .sarlaxmi-insider-title {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(22px, 2.3vw, 29px);
+      font-weight: 600;
+      color: #FFFFFF;
+      margin: 0 0 6px;
+      letter-spacing: -0.01em;
+    }
+
+    .sarlaxmi-insider-desc {
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.85);
+      margin: 0;
+    }
+
+    /* RIGHT FORM */
+    .sarlaxmi-insider-right {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 380px;
+    }
+
+    .sarlaxmi-insider-form-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sarlaxmi-insider-input {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: #FFFFFF;
+      color: #1A1A1A;
+      font-size: 14px;
+      outline: none;
+      transition: box-shadow 0.25s ease;
+    }
+
+    .sarlaxmi-insider-input:focus {
+      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.45);
+    }
+
+    .sarlaxmi-insider-submit-btn {
+      width: 100%;
+      padding: 13px 24px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #E5A855 0%, #C69A57 100%);
+      color: #1C1004;
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-insider-submit-btn:hover {
+      background: linear-gradient(135deg, #F8CE7A 0%, #D8AA64 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(212, 175, 55, 0.35);
+    }
+
+    .sarlaxmi-insider-gender-row {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding-left: 2px;
+    }
+
+    .sarlaxmi-gender-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: #FFFFFF;
+      font-size: 13px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .sarlaxmi-gender-label input[type="radio"] {
+      appearance: none;
+      width: 16px;
+      height: 16px;
+      border: 2px solid rgba(255, 255, 255, 0.7);
+      border-radius: 50%;
+      outline: none;
+      cursor: pointer;
+      position: relative;
+      transition: border-color 0.2s ease;
+    }
+
+    .sarlaxmi-gender-label input[type="radio"]:checked {
+      border-color: #F8CE7A;
+    }
+
+    .sarlaxmi-gender-label input[type="radio"]:checked::after {
+      content: '';
+      position: absolute;
+      inset: 2.5px;
+      border-radius: 50%;
+      background: #F8CE7A;
+    }
+
+    /* -------------------------------------------------------------------------
+       11. REVAMPED LUXURY FOOTER (SARLAXMI OFFICIAL COLOR & INFO)
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-revamped-footer {
+      width: 100%;
+      background: #3B080A;
+      color: #F5EFEB;
+      position: relative;
+    }
+
+    /* TOP TRUST PILLARS BAR */
+    .sarlaxmi-footer-trust-bar {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 24px 0;
+      background: rgba(0, 0, 0, 0.15);
+    }
+
+    .sarlaxmi-footer-trust-grid {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .sarlaxmi-footer-trust-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .sarlaxmi-footer-trust-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      color: #F8D898;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .sarlaxmi-footer-trust-text h5 {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin: 0 0 2px;
+      letter-spacing: 0.02em;
+    }
+
+    .sarlaxmi-footer-trust-text p {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.7);
+      margin: 0;
+    }
+
+    /* MAIN FOOTER 4-COLUMNS */
+    .sarlaxmi-footer-main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 60px 24px 44px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.3fr;
+      gap: 40px;
+    }
+
+    .sarlaxmi-footer-col-title {
+      font-family: var(--font-serif) !important;
+      font-size: 16px;
+      font-weight: 600;
+      color: #FFFFFF;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 20px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .sarlaxmi-footer-col-title::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 28px;
+      height: 2px;
+      background: #D4AF37;
+    }
+
+    /* COL 1: CONTACTS & BRAND */
+    .sarlaxmi-footer-brand-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .sarlaxmi-footer-logo-link {
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+
+    .sarlaxmi-footer-logo-img {
+      height: 48px;
+      width: auto;
+      filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));
+    }
+
+    .sarlaxmi-footer-about-text {
+      font-size: 13px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.78);
+      margin: 0 0 8px;
+    }
+
+    .sarlaxmi-footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+      line-height: 1.5;
+    }
+
+    .sarlaxmi-footer-contact-item svg {
+      color: #F8D898;
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .sarlaxmi-footer-contact-item a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    .sarlaxmi-footer-contact-item a:hover {
+      color: #F8D898;
+    }
+
+    /* COL 2 & 3: LINKS LIST */
+    .sarlaxmi-footer-links-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .sarlaxmi-footer-links-list a {
+      color: rgba(255, 255, 255, 0.78);
+      text-decoration: none;
+      font-size: 13.5px;
+      transition: color 0.2s ease, transform 0.2s ease;
+      display: inline-block;
+    }
+
+    .sarlaxmi-footer-links-list a:hover {
+      color: #FFFFFF;
+      transform: translateX(4px);
+    }
+
+    /* COL 4: NEWSLETTER */
+    .sarlaxmi-footer-news-desc {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.82);
+      line-height: 1.5;
+      margin: 0 0 16px;
+    }
+
+    .sarlaxmi-footer-subscribe-box {
+      display: flex;
+      background: #FFFFFF;
+      border-radius: 28px;
+      padding: 4px 4px 4px 18px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+      margin-bottom: 10px;
+    }
+
+    .sarlaxmi-footer-subscribe-input {
+      border: none;
+      outline: none;
+      background: transparent;
+      font-size: 13px;
+      color: #1A1A1A;
+      flex-grow: 1;
+      min-width: 0;
+    }
+
+    .sarlaxmi-footer-subscribe-btn {
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 24px;
+      padding: 10px 22px;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-footer-subscribe-btn:hover {
+      background: var(--sarlaxmi-maroon-dark);
+      transform: scale(1.04);
+    }
+
+    .sarlaxmi-footer-spam-note {
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.55);
+      font-style: italic;
+      margin: 0 0 20px;
+    }
+
+    /* SOCIAL ICONS */
+    .sarlaxmi-footer-socials {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sarlaxmi-footer-social-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-footer-social-btn:hover {
+      background: #D4AF37;
+      color: #1E0E02;
+      border-color: #D4AF37;
+      transform: translateY(-3px);
+    }
+
+    /* BOTTOM COPYRIGHT & PAYMENT BAR */
+    .sarlaxmi-footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 22px 0;
+      background: rgba(0, 0, 0, 0.25);
+    }
+
+    .sarlaxmi-footer-bottom-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .sarlaxmi-footer-payments {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sarlaxmi-payment-pill {
+      background: rgba(255, 255, 255, 0.95);
+      color: #1A1A1A;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      letter-spacing: 0.04em;
+    }
+
+    /* BACK TO TOP BUTTON */
+    .sarlaxmi-back-to-top {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      color: var(--sarlaxmi-maroon);
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-back-to-top:hover {
+      transform: translateY(-4px);
+      background: #F8D898;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 1024px) {
+      .sarlaxmi-mood-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+      .sarlaxmi-footer-trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+      .sarlaxmi-footer-main {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 36px;
+      }
+      .sarlaxmi-insider-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 32px 28px;
+      }
+      .sarlaxmi-insider-right {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .sarlaxmi-mood-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+      .sarlaxmi-footer-trust-grid {
+        grid-template-columns: 1fr;
+      }
+      .sarlaxmi-footer-main {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+      }
+      .sarlaxmi-footer-bottom-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 14px;
+      }
+    }
+
+  
+    /* -------------------------------------------------------------------------
+       GOKWIK PAYMENT GATEWAY & 1-CLICK CHECKOUT STYLING
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-payment-pill.gokwik-pill {
+      background: linear-gradient(135deg, #7E1517 0%, #4D090B 100%) !important;
+      color: #F8D898 !important;
+      border: 1px solid rgba(212, 175, 55, 0.5) !important;
+      font-weight: 800 !important;
+      letter-spacing: 0.06em !important;
+      box-shadow: 0 2px 8px rgba(126, 21, 23, 0.25);
+    }
+
+    /* FLOATING 5% OFFER BADGE (BOTTOM LEFT) */
+    .sarlaxmi-offer-trigger-btn {
+      position: fixed;
+      bottom: 28px;
+      left: 28px;
+      z-index: 998;
+      background: linear-gradient(135deg, #7E1517 0%, #4D090B 100%);
+      color: #FFFFFF;
+      border: 1.5px solid #C69A57;
+      border-radius: 30px;
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 8px 24px rgba(126, 21, 23, 0.35);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-offer-trigger-btn:hover {
+      transform: translateY(-3px) scale(1.04);
+      background: linear-gradient(135deg, #9E1B1E 0%, #680E10 100%);
+      border-color: #F8D898;
+      box-shadow: 0 12px 28px rgba(126, 21, 23, 0.45);
+    }
+
+    .sarlaxmi-offer-sparkle {
+      animation: spinSparkle 3s linear infinite;
+    }
+
+    @keyframes spinSparkle {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* GOKWIK FAST CHECKOUT MODAL */
+    .gokwik-modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999999;
+      background: rgba(15, 5, 8, 0.72);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    .gokwik-modal-overlay.is-active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .gokwik-modal-card {
+      background: #FFFFFF;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 480px;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+      border: 1px solid #EAE3DC;
+      position: relative;
+      transform: scale(0.94) translateY(12px);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .gokwik-modal-overlay.is-active .gokwik-modal-card {
+      transform: scale(1) translateY(0);
+    }
+
+    .gokwik-modal-header {
+      background: linear-gradient(135deg, #2D0507 0%, #7E1517 100%);
+      color: #FFFFFF;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .gokwik-header-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .gokwik-brand-badge {
+      background: #F8D898;
+      color: #2D0507;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 4px 8px;
+      border-radius: 6px;
+      letter-spacing: 0.05em;
+    }
+
+    .gokwik-header-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .gokwik-close-btn {
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: #FFFFFF;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      transition: background 0.2s ease;
+    }
+
+    .gokwik-close-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .gokwik-modal-body {
+      padding: 24px;
+    }
+
+    .gokwik-order-summary {
+      background: #FAF7F2;
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 20px;
+      border: 1px solid #ECE4DA;
+    }
+
+    .gokwik-summary-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: #4A423E;
+      margin-bottom: 6px;
+    }
+
+    .gokwik-summary-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 16px;
+      font-weight: 700;
+      color: #1A1A1A;
+      border-top: 1px dashed #D6CBC1;
+      padding-top: 8px;
+      margin-top: 8px;
+    }
+
+    .gokwik-discount-badge {
+      color: #2E7D32;
+      font-weight: 700;
+    }
+
+    .gokwik-form-group {
+      margin-bottom: 16px;
+    }
+
+    .gokwik-form-label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #333333;
+      margin-bottom: 6px;
+      letter-spacing: 0.02em;
+    }
+
+    .gokwik-phone-input-wrap {
+      display: flex;
+      border: 1.5px solid #D6CBC1;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    .gokwik-phone-input-wrap:focus-within {
+      border-color: #7E1517;
+      box-shadow: 0 0 0 3px rgba(126, 21, 23, 0.1);
+    }
+
+    .gokwik-country-code {
+      background: #FAF7F2;
+      padding: 12px 14px;
+      font-size: 14px;
+      font-weight: 700;
+      color: #333333;
+      border-right: 1px solid #D6CBC1;
+    }
+
+    .gokwik-phone-input {
+      border: none;
+      outline: none;
+      padding: 12px 14px;
+      font-size: 14px;
+      width: 100%;
+      color: #1A1A1A;
+    }
+
+    .gokwik-pay-options-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #666666;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+    }
+
+    .gokwik-pay-methods-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .gokwik-method-card {
+      border: 1.5px solid #E2D9CF;
+      border-radius: 10px;
+      padding: 10px 8px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      background: #FFFFFF;
+      font-size: 12px;
+      font-weight: 600;
+      color: #333333;
+    }
+
+    .gokwik-method-card:hover, .gokwik-method-card.is-selected {
+      border-color: #7E1517;
+      background: #FDF4F4;
+      color: #7E1517;
+      transform: translateY(-2px);
+    }
+
+    .gokwik-btn-checkout-now {
+      width: 100%;
+      background: linear-gradient(135deg, #7E1517 0%, #4D090B 100%);
+      color: #FFFFFF;
+      border: 1px solid #C69A57;
+      border-radius: 12px;
+      padding: 14px 20px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 6px 20px rgba(126, 21, 23, 0.3);
+      transition: all 0.25s ease;
+    }
+
+    .gokwik-btn-checkout-now:hover {
+      background: linear-gradient(135deg, #9E1B1E 0%, #680E10 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(126, 21, 23, 0.4);
+    }
+
+    .gokwik-security-footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 11.5px;
+      color: #777777;
+      margin-top: 14px;
+      text-align: center;
+    }
+
+    /* -------------------------------------------------------------------------
+       5% EMAIL WELCOME OFFER POPUP
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-popup-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 999999;
+      background: rgba(20, 6, 10, 0.72);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.4s ease;
+    }
+
+    .sarlaxmi-popup-overlay.is-active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .sarlaxmi-popup-card {
+      position: relative;
+      display: flex;
+      max-width: 820px;
+      width: 100%;
+      background: #FFFDFB;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4), 0 0 40px rgba(126, 21, 23, 0.2);
+      border: 1.5px solid rgba(198, 154, 87, 0.4);
+      transform: scale(0.92) translateY(18px);
+      transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-popup-overlay.is-active .sarlaxmi-popup-card {
+      transform: scale(1) translateY(0);
+    }
+
+    .sarlaxmi-popup-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 999;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(126, 21, 23, 0.25);
+      background: rgba(255, 255, 255, 0.96);
+      color: #7E1517;
+      font-size: 22px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .sarlaxmi-popup-close:hover {
+      background: #7E1517;
+      color: #FFFFFF;
+      transform: rotate(90deg);
+    }
+
+    /* Media Side (Left) */
+    .sarlaxmi-popup-media {
+      flex: 0 0 44%;
+      position: relative;
+      overflow: hidden;
+      min-height: 460px;
+      background: #1C080E;
+    }
+
+    .sarlaxmi-popup-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .sarlaxmi-popup-media-badge {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      background: linear-gradient(135deg, #7E1517 0%, #4D090B 100%);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 5px 12px;
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(126, 21, 23, 0.4);
+      text-transform: uppercase;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+    }
+
+    /* Content Side (Right) */
+    .sarlaxmi-popup-content {
+      flex: 0 0 56%;
+      background: linear-gradient(165deg, #FFFFFF 0%, #FFF9F7 35%, #FAF4F0 100%);
+      padding: 44px 38px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: left;
+    }
+
+    .sarlaxmi-popup-eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      color: #7E1517;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .sarlaxmi-popup-heading {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(26px, 2.6vw, 34px);
+      font-weight: 600;
+      color: #1A1A1A;
+      line-height: 1.2;
+      margin: 0 0 10px;
+    }
+
+    .sarlaxmi-popup-heading span {
+      color: #7E1517;
+      font-style: italic;
+    }
+
+    .sarlaxmi-popup-subtext {
+      font-size: 13.5px;
+      color: #6A6059;
+      line-height: 1.5;
+      margin: 0 0 22px;
+    }
+
+    .sarlaxmi-popup-form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .sarlaxmi-popup-input {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: 10px;
+      border: 1.5px solid rgba(198, 154, 87, 0.45);
+      background: #FFFFFF;
+      font-size: 14px;
+      color: #1A1A1A;
+      outline: none;
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-popup-input:focus {
+      border-color: #7E1517;
+      box-shadow: 0 0 0 3px rgba(126, 21, 23, 0.12);
+    }
+
+    .sarlaxmi-popup-btn {
+      width: 100%;
+      background: linear-gradient(135deg, #7E1517 0%, #4D090B 100%);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      padding: 13px 20px;
+      border-radius: 10px;
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      cursor: pointer;
+      text-transform: uppercase;
+      box-shadow: 0 6px 18px rgba(126, 21, 23, 0.28);
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-popup-btn:hover {
+      background: linear-gradient(135deg, #9E1B1E 0%, #680E10 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(126, 21, 23, 0.38);
+    }
+
+    .sarlaxmi-popup-footer-note {
+      font-size: 11.5px;
+      color: #8C827A;
+      margin-top: 14px;
+      line-height: 1.4;
+    }
+
+    /* Coupon Success Box */
+    .sarlaxmi-popup-success {
+      display: none;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    .sarlaxmi-popup-success-title {
+      font-family: var(--font-serif) !important;
+      font-size: 22px;
+      font-weight: 600;
+      color: #1A1A1A;
+      margin-bottom: 6px;
+    }
+
+    .sarlaxmi-popup-coupon-box {
+      background: #FDF4F4;
+      border: 2px dashed #7E1517;
+      border-radius: 12px;
+      padding: 18px;
+      margin: 16px 0;
+    }
+
+    .sarlaxmi-popup-coupon-code {
+      font-family: monospace, sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      color: #7E1517;
+      letter-spacing: 0.15em;
+      margin-bottom: 8px;
+    }
+
+    .sarlaxmi-popup-copy-btn {
+      background: #FFF9EE;
+      border: 1px solid rgba(198, 154, 87, 0.6);
+      color: #9C6F1C;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      padding: 6px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .sarlaxmi-popup-copy-btn:hover {
+      background: #7E1517;
+      color: #FFFFFF;
+      border-color: #7E1517;
+    }
+
+    .sarlaxmi-popup-shop-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: linear-gradient(135deg, #7E1517 0%, #4D090B 100%);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 10px;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 14px rgba(126, 21, 23, 0.25);
+    }
+
+    .sarlaxmi-popup-shop-btn:hover {
+      background: linear-gradient(135deg, #9E1B1E 0%, #680E10 100%);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 768px) {
+      .sarlaxmi-popup-card {
+        flex-direction: column;
+        max-height: 90vh;
+        overflow-y: auto;
+      }
+      .sarlaxmi-popup-media {
+        flex: 0 0 160px;
+        min-height: 160px;
+      }
+      .sarlaxmi-popup-content {
+        padding: 24px 20px;
+      }
+      .sarlaxmi-offer-trigger-btn {
+        bottom: 20px;
+        left: 20px;
+        padding: 8px 14px;
+        font-size: 12px;
+      }
+    }
+
+  
+    /* -------------------------------------------------------------------------
+       INSTAGRAM REELS & POSTS SHOWCASE SECTION
+       ------------------------------------------------------------------------- */
+    .sarlaxmi-instagram-section {
+      width: 100%;
+      background: #FAF8F5;
+      padding: 40px 0 75px;
+      position: relative;
+    }
+
+    .sarlaxmi-instagram-wrapper {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .sarlaxmi-instagram-header {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .sarlaxmi-instagram-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #8C827A;
+      margin-bottom: 6px;
+    }
+
+    .sarlaxmi-instagram-title {
+      font-family: var(--font-serif) !important;
+      font-size: clamp(28px, 3.2vw, 40px);
+      font-weight: 500;
+      color: #1A1A1A;
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .sarlaxmi-instagram-title-italic {
+      font-style: italic;
+      color: var(--sarlaxmi-maroon);
+    }
+
+    .sarlaxmi-instagram-sub {
+      font-size: 14.5px;
+      color: #7A726C;
+      margin: 0 0 20px;
+    }
+
+    /* INSTAGRAM FOLLOW PILL BUTTON */
+    .sarlaxmi-insta-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #FFFFFF;
+      color: #262626;
+      border: 1.5px solid #E5DFD7;
+      padding: 9px 20px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-insta-pill-btn svg {
+      color: #E1306C;
+      transition: transform 0.3s ease;
+    }
+
+    .sarlaxmi-insta-pill-count {
+      background: #FDF4F4;
+      color: var(--sarlaxmi-maroon);
+      padding: 3px 8px;
+      border-radius: 20px;
+      font-size: 11px;
+    }
+
+    .sarlaxmi-insta-pill-btn:hover {
+      border-color: #E1306C;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(225, 48, 108, 0.18);
+    }
+
+    .sarlaxmi-insta-pill-btn:hover svg {
+      transform: scale(1.15) rotate(5deg);
+    }
+
+    /* 4-COLUMN REELS / POSTS GRID */
+    .sarlaxmi-instagram-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .sarlaxmi-insta-card {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #1A080C;
+      aspect-ratio: 9 / 14;
+      box-shadow: 0 8px 24px rgba(126, 21, 23, 0.08);
+      border: 1px solid #ECE4DA;
+      text-decoration: none;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+      cursor: pointer;
+    }
+
+    .sarlaxmi-insta-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 42px rgba(126, 21, 23, 0.2);
+      border-color: rgba(212, 175, 55, 0.5);
+    }
+
+    /* MEDIA (VIDEO OR IMG) */
+    .sarlaxmi-insta-media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .sarlaxmi-insta-media video,
+    .sarlaxmi-insta-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .sarlaxmi-insta-card:hover .sarlaxmi-insta-media video,
+    .sarlaxmi-insta-card:hover .sarlaxmi-insta-media img {
+      transform: scale(1.06);
+    }
+
+    /* GRADIENT OVERLAY */
+    .sarlaxmi-insta-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(180deg, rgba(20, 5, 8, 0.35) 0%, transparent 40%, rgba(20, 5, 8, 0.88) 100%);
+      transition: background 0.3s ease;
+    }
+
+    .sarlaxmi-insta-card:hover .sarlaxmi-insta-overlay {
+      background: linear-gradient(180deg, rgba(20, 5, 8, 0.45) 0%, rgba(20, 5, 8, 0.2) 40%, rgba(20, 5, 8, 0.94) 100%);
+    }
+
+    /* CARD HEADER (BADGES) */
+    .sarlaxmi-insta-card-top {
+      position: relative;
+      z-index: 3;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .sarlaxmi-insta-badge {
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(6px);
+      color: #FFFFFF;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+      letter-spacing: 0.06em;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .sarlaxmi-insta-logo-icon {
+      color: #FFFFFF;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.4));
+    }
+
+    /* CARD BOTTOM INFO */
+    .sarlaxmi-insta-card-bottom {
+      position: relative;
+      z-index: 3;
+      padding: 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .sarlaxmi-insta-caption {
+      font-size: 12.5px;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.95);
+      margin: 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+    }
+
+    .sarlaxmi-insta-stats {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: rgba(255, 255, 255, 0.85);
+      padding-top: 4px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .sarlaxmi-insta-stat-item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .sarlaxmi-insta-action-btn {
+      font-size: 11px;
+      font-weight: 700;
+      color: #F8D898;
+      letter-spacing: 0.05em;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: all 0.25s ease;
+    }
+
+    .sarlaxmi-insta-card:hover .sarlaxmi-insta-action-btn {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1024px) {
+      .sarlaxmi-instagram-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .sarlaxmi-instagram-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+      .sarlaxmi-insta-card {
+        aspect-ratio: 9 / 15;
+      }
+    }
+
+  </style>
+  <link rel="stylesheet" href="/assets/sarlaxmi-cart-drawer.css">
+  <link rel="stylesheet" href="/assets/sarlaxmi-header-footer.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. HEADER (CARATLANE 2-ROW SPECIFICATION)
+       ========================================================================= -->
+  <header class="sarlaxmi-header-wrapper">
+    <!-- ROW 1: BRAND LOGO + SEARCH BAR + UTILITY PILLS -->
+    <div class="sarlaxmi-header-top">
+      <div class="sarlaxmi-header-top-inner">
+        <!-- Official Sarlaxmi User Logo -->
+        <a href="/" class="sarlaxmi-brand-logo">
+          <img src="/assets/sarlaxmi-official-user-logo.png" alt="Sarlaxmi Jewellery">
+        </a>
+
+        <!-- Search Bar with Maroon Border & Maroon Search Button -->
+        <div class="sarlaxmi-search-wrapper">
+          <form action="/search" method="get" class="sarlaxmi-search-form" role="search">
+            <input type="text" name="q" placeholder="Search" class="sarlaxmi-search-input" autocomplete="off">
+            <button type="submit" class="sarlaxmi-search-btn" aria-label="Search">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.5" y2="16.5"></line></svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right Actions: Clean Luxury Wishlist & Cart -->
+        <div class="sarlaxmi-utilities">
+          <a href="/pages/wishlist" class="sarlaxmi-icon-btn" aria-label="Wishlist" title="View Wishlist">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#282524" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </a>
+
+          <a href="/cart" class="sarlaxmi-icon-btn" aria-label="Cart" title="View Shopping Bag">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#282524" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="sarlaxmi-cart-count">1</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 2: DEEP MAROON (#7E1517) CATEGORY BAR WITH MEGA MENUS -->
+    <div class="sarlaxmi-category-strip">
+      <div class="sarlaxmi-category-inner">
+        <ul class="sarlaxmi-nav-list">
+          
+          <!-- 1. Home -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/" class="sarlaxmi-nav-link active">Home</a>
+          </li>
+
+          <!-- 2. Shop (Dropdown from Image 3) -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/all" class="sarlaxmi-nav-link">Shop ▾</a>
+            <div class="sarlaxmi-mega-menu" style="width: auto; min-width: 540px; padding: 24px 28px;">
+              <div class="sarlaxmi-mega-col" style="min-width: 220px;">
+                <h4 style="color: var(--sarlaxmi-maroon); font-size: 11.5px; letter-spacing: 0.12em;">CATEGORIES</h4>
+                <ul style="gap: 10px;">
+                  <li><a href="/collections/anklets">Anklets</a></li>
+                  <li><a href="/collections/arm-cuffs">Arm Cuffs</a></li>
+                  <li><a href="/collections/earrings">Earrings</a></li>
+                  <li><a href="/collections/bracelets">Bracelets</a></li>
+                  <li><a href="/collections/necklaces">Necklaces</a></li>
+                </ul>
+              </div>
+              <div class="sarlaxmi-mega-col" style="min-width: 220px;">
+                <h4 style="color: var(--sarlaxmi-maroon); font-size: 11.5px; letter-spacing: 0.12em;">MORE SPECIALS</h4>
+                <ul style="gap: 10px;">
+                  <li><a href="/collections/nose-pins-waist-chains">Nose Pins and Waist Chains</a></li>
+                  <li><a href="/collections/pony-bands">Pony Bands</a></li>
+                  <li><a href="/collections/rings">Rings</a></li>
+                  <li><a href="/collections/the-luxe-edit">The Luxe Edit</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <!-- 3. Lucky and Spritual -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/lucky-and-spritual" class="sarlaxmi-nav-link">Lucky and Spritual</a>
+          </li>
+
+          <!-- 4. Self Love -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/self-love" class="sarlaxmi-nav-link">Self Love</a>
+          </li>
+
+          <!-- 5. The Baddie -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/the-baddie" class="sarlaxmi-nav-link">The Baddie</a>
+          </li>
+
+          <!-- 6. The Heirloom -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/the-heirloom" class="sarlaxmi-nav-link">The Heirloom</a>
+          </li>
+
+          <!-- 7. Trendy Workwear -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/trendy-workwear" class="sarlaxmi-nav-link">Trendy Workwear</a>
+          </li>
+
+          <!-- 8. Gifting Packages (Dropdown) -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/gifting" class="sarlaxmi-nav-link">Gifting Packages ▾</a>
+            <div class="sarlaxmi-mega-menu" style="width: auto; min-width: 280px; padding: 20px 24px;">
+              <div class="sarlaxmi-mega-col" style="min-width: 220px;">
+                <h4 style="color: var(--sarlaxmi-maroon); font-size: 11.5px; letter-spacing: 0.12em;">CURATED GIFT BOXES</h4>
+                <ul style="gap: 10px;">
+                  <li><a href="/products/get-well-soon-package">Get Well Soon Package</a></li>
+                  <li><a href="/products/heartbreak-package">Heartbreak Package</a></li>
+                  <li><a href="/products/congratulations-package">Congratulations Package</a></li>
+                  <li><a href="/products/all-the-best-package">All the Best Package</a></li>
+                  <li><a href="/products/love-you-package">Love You Package</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <!-- 9. About Us -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/pages/about-us" class="sarlaxmi-nav-link">About Us</a>
+          </li>
+
+          <!-- 10. Contact -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/pages/contact" class="sarlaxmi-nav-link">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       2. HERO CAROUSEL SECTION (CARATLANE 2.78:1 RATIO SPECIFICATION)
+       ========================================================================= -->
+  <section class="sarlaxmi-hero-wrapper" aria-label="Hero Carousel">
+    <div class="sarlaxmi-hero-slider" id="sarlaxmiHeroSlider">
+      <div class="sarlaxmi-hero-track">
+        
+        <!-- SLIDE 1 (MATCHING USER'S TENNIS BRACELETS CAMPAIGN IMAGE) -->
+        <div class="sarlaxmi-hero-slide sarlaxmi-hero-slide--tennis is-active" data-index="0">
+          <div class="sarlaxmi-hero-slide__overlay"></div>
+          <div class="sarlaxmi-hero-slide__content">
+            <h1 class="sarlaxmi-hero-slide__title">Timeless brilliance<br>your wrist deserves.</h1>
+            <a href="/collections/all" class="sarlaxmi-hero-slide__cta">
+              <span>SHOP TENNIS BRACELETS</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- SLIDE 2 (ROYAL POLKI & HERITAGE EDIT) -->
+        <div class="sarlaxmi-hero-slide sarlaxmi-hero-slide--polki sarlaxmi-hero-slide--maroon" data-index="1">
+          <div class="sarlaxmi-hero-slide__overlay"></div>
+          <div class="sarlaxmi-hero-slide__content">
+            <h2 class="sarlaxmi-hero-slide__title">Crafted in tradition,<br>designed for <em>your today</em>.</h2>
+            <a href="/collections/all" class="sarlaxmi-hero-slide__cta">
+              <span>EXPLORE ROYAL POLKI</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- SLIDE 3 (GOLDEN SALE FRIDAY / FESTIVE 50% OFF) -->
+        <div class="sarlaxmi-hero-slide sarlaxmi-hero-slide--goldensale" data-index="2">
+          <div class="sarlaxmi-hero-slide__overlay"></div>
+          <div class="sarlaxmi-hero-slide__content">
+            <h2 class="sarlaxmi-hero-slide__title">Flat 50% Off<br>On Making Charges.</h2>
+            <a href="/collections/all" class="sarlaxmi-hero-slide__cta">
+              <span>CLAIM FESTIVE OFFER</span>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Navigation Arrows -->
+      <button type="button" class="sarlaxmi-hero-arrow sarlaxmi-hero-arrow--prev" id="heroPrevBtn" aria-label="Previous Slide">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+      <button type="button" class="sarlaxmi-hero-arrow sarlaxmi-hero-arrow--next" id="heroNextBtn" aria-label="Next Slide">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. CIRCULAR CATEGORY BUBBLES STRIP (BELOW HERO SECTION)
+       ========================================================================= -->
+  <section class="sarlaxmi-bubbles-strip" aria-label="Quick Category Highlights">
+    <div class="sarlaxmi-bubbles-inner">
+      <!-- 1. Shop All -->
+      <a href="/collections/all" class="sarlaxmi-bubble-item sarlaxmi-bubble-item--active">
+        <div class="sarlaxmi-bubble-img-wrap">
+          <img src="/assets/cat-bubble-shop-all.png" alt="Shop All" class="sarlaxmi-bubble-img">
+        </div>
+        <span class="sarlaxmi-bubble-label">Shop All</span>
+      </a>
+
+      <!-- 2. Earrings -->
+      <a href="/collections/all" class="sarlaxmi-bubble-item">
+        <div class="sarlaxmi-bubble-img-wrap">
+          <img src="/assets/cat-bubble-earrings.png" alt="Earrings" class="sarlaxmi-bubble-img">
+        </div>
+        <span class="sarlaxmi-bubble-label">Earrings</span>
+      </a>
+
+      <!-- 3. Rings -->
+      <a href="/collections/all" class="sarlaxmi-bubble-item">
+        <div class="sarlaxmi-bubble-img-wrap">
+          <img src="/assets/cat-bubble-rings.png" alt="Rings" class="sarlaxmi-bubble-img">
+        </div>
+        <span class="sarlaxmi-bubble-label">Rings</span>
+      </a>
+
+      <!-- 4. Necklaces -->
+      <a href="/collections/all" class="sarlaxmi-bubble-item">
+        <div class="sarlaxmi-bubble-img-wrap">
+          <img src="/assets/cat-bubble-necklaces.png" alt="Necklaces" class="sarlaxmi-bubble-img">
+        </div>
+        <span class="sarlaxmi-bubble-label">Necklaces</span>
+      </a>
+
+      <!-- 5. Bracelets -->
+      <a href="/collections/all" class="sarlaxmi-bubble-item">
+        <div class="sarlaxmi-bubble-img-wrap">
+          <img src="/assets/cat-bubble-bracelets.png" alt="Bracelets" class="sarlaxmi-bubble-img">
+        </div>
+        <span class="sarlaxmi-bubble-label">Bracelets</span>
+      </a>
+
+      <!-- 6. Anklets -->
+      <a href="/collections/all" class="sarlaxmi-bubble-item">
+        <div class="sarlaxmi-bubble-img-wrap">
+          <img src="/assets/cat-bubble-anklets.png" alt="Anklets" class="sarlaxmi-bubble-img">
+        </div>
+        <span class="sarlaxmi-bubble-label">Anklets</span>
+      </a>
+
+      <!-- 7. Hair Pins -->
+      <a href="/collections/all" class="sarlaxmi-bubble-item">
+        <div class="sarlaxmi-bubble-img-wrap">
+          <img src="/assets/cat-bubble-hair-pins.png" alt="Hair Pins" class="sarlaxmi-bubble-img">
+        </div>
+        <span class="sarlaxmi-bubble-label">Hair Pins</span>
+      </a>
+
+      <!-- 8. Bestsellers -->
+      <a href="/collections/all" class="sarlaxmi-bubble-item">
+        <div class="sarlaxmi-bubble-img-wrap">
+          <img src="/assets/cat-bubble-bestsellers.png" alt="Bestsellers" class="sarlaxmi-bubble-img">
+        </div>
+        <span class="sarlaxmi-bubble-label">Bestsellers</span>
+      </a>
+    </div>
+  </section>
+
+<!-- TANISHQ-STYLE SARLAXMI COLLECTIONS GRID SECTION -->
+  <section class="sarlaxmi-collections-section">
+    <div class="sarlaxmi-collections-container">
+      <div class="sarlaxmi-collections-header">
+        <h2 class="sarlaxmi-collections-title">Sarlaxmi Collections</h2>
+        <p class="sarlaxmi-collections-subtitle">Explore our newly launched collection</p>
+      </div>
+
+      <div class="sarlaxmi-collections-grid">
+        <!-- Left: Tall Card (Under 50k) -->
+        <a href="/collections/under-50k" class="sarlaxmi-col-card sarlaxmi-col-card--tall" aria-label="Under 50k Collection">
+          <img src="/assets/sarlaxmi-col-under-50k.jpg" alt="Under 50k Luxury Handcrafted Jewellery">
+          <div class="sarlaxmi-col-overlay sarlaxmi-col-overlay--bottom">
+            <span class="sarlaxmi-col-title-under50">Under 50k</span>
+          </div>
+        </a>
+
+        <!-- Right: 2 Stacked Wide Cards -->
+        <div class="sarlaxmi-col-right-stack">
+          <!-- Top Right: Stunning every Ear -->
+          <a href="/collections/earrings" class="sarlaxmi-col-card sarlaxmi-col-card--wide" aria-label="Stunning every Ear Collection">
+            <img src="/assets/sarlaxmi-col-earrings.jpg" alt="Stunning every Ear - Gold and Diamond Earrings">
+            <div class="sarlaxmi-col-overlay sarlaxmi-col-overlay--right-ear">
+              <div class="sarlaxmi-ear-title">
+                <span class="sarlaxmi-ear-stunning">Stunning<span class="sarlaxmi-star-sparkle">✦</span></span>
+                <span class="sarlaxmi-ear-every">every <em class="sarlaxmi-ear-script">Ear<span class="sarlaxmi-star-sparkle-sm">✦</span></em></span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Bottom Right: Gold Coins -->
+          <a href="/collections/gold-coins" class="sarlaxmi-col-card sarlaxmi-col-card--wide" aria-label="Gold Coins Collection">
+            <img src="/assets/sarlaxmi-col-gold-coins.jpg" alt="Pure Gold Coins Collection">
+            <div class="sarlaxmi-col-overlay sarlaxmi-col-overlay--right-coins">
+              <span class="sarlaxmi-coins-title">Gold Coins</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- =========================================================================
+       5. WRAPPED WITH LOVE / QUICK DISCOVERY STRIP
+       ========================================================================= -->
+  <section class="sarlaxmi-wrapped-section" aria-label="Wrapped With Love Gift & Style Collections">
+    <div class="sarlaxmi-wrapped-container">
+      <div class="sarlaxmi-wrapped-box">
+        <!-- Lead Feature: Sarlaxmi 3D Gift Box -->
+        <a href="/collections/gifting" class="sarlaxmi-wrapped-lead" aria-label="Wrapped with love collection">
+          <img src="/assets/wrapped-gift-box.png" alt="Wrapped with love Sarlaxmi Gift Box" class="sarlaxmi-wrapped-lead-icon">
+          <h3 class="sarlaxmi-wrapped-lead-title">Wrapped<br>with love</h3>
+        </a>
+
+        <!-- 1. New Rings -->
+        <a href="/collections/rings" class="sarlaxmi-wrapped-item">
+          <div class="sarlaxmi-wrapped-thumb">
+            <img src="/assets/wrapped-card-rings.png" alt="New Rings">
+          </div>
+          <span class="sarlaxmi-wrapped-label">NEW RINGS</span>
+        </a>
+
+        <!-- 2. Festive Styles -->
+        <a href="/collections/festive" class="sarlaxmi-wrapped-item">
+          <div class="sarlaxmi-wrapped-thumb">
+            <img src="/assets/wrapped-card-festive.png" alt="Festive Styles">
+          </div>
+          <span class="sarlaxmi-wrapped-label">FESTIVE STYLES</span>
+        </a>
+
+        <!-- 3. New Drop Earrings -->
+        <a href="/collections/earrings" class="sarlaxmi-wrapped-item">
+          <div class="sarlaxmi-wrapped-thumb">
+            <img src="/assets/wrapped-card-drop-earrings.png" alt="New Drop Earrings">
+          </div>
+          <span class="sarlaxmi-wrapped-label">NEW DROP EARRINGS</span>
+        </a>
+
+        <!-- 4. Designs for Kids -->
+        <a href="/collections/kids" class="sarlaxmi-wrapped-item">
+          <div class="sarlaxmi-wrapped-thumb">
+            <img src="/assets/wrapped-card-kids.png" alt="Designs for Kids">
+          </div>
+          <span class="sarlaxmi-wrapped-label">DESIGNS FOR KIDS</span>
+        </a>
+
+        <!-- 5. Tennis Necklaces -->
+        <a href="/collections/necklaces" class="sarlaxmi-wrapped-item">
+          <div class="sarlaxmi-wrapped-thumb">
+            <img src="/assets/wrapped-card-tennis-necklaces.png" alt="Tennis Necklaces">
+          </div>
+          <span class="sarlaxmi-wrapped-label">TENNIS NECKLACES</span>
+        </a>
+
+        <!-- 6. Gold Coins -->
+        <a href="/collections/gold-coins" class="sarlaxmi-wrapped-item">
+          <div class="sarlaxmi-wrapped-thumb">
+            <img src="/assets/wrapped-card-gold-coins.png" alt="Gold Coins">
+          </div>
+          <span class="sarlaxmi-wrapped-label">GOLD COINS</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+<!-- =========================================================================
+       6. CARATLANE SIGNATURE COLLECTIONS (IRIS, DIYA, AJRAKH, FALAK)
+       ========================================================================= -->
+  <section class="sarlaxmi-signature-section" aria-label="CaratLane Signature Collections">
+    <div class="sarlaxmi-signature-container">
+      <h2 class="sarlaxmi-signature-title">CaratLane Collections</h2>
+
+      <div class="sarlaxmi-signature-grid">
+        <!-- Card 1: IRIS -->
+        <a href="/collections/iris" class="sarlaxmi-signature-card" aria-label="IRIS Collection - True Blue Tanzanites">
+          <img src="/assets/collection-card-iris.png" alt="IRIS - True Blue Tanzanites Collection">
+        </a>
+
+        <!-- Card 2: Diya -->
+        <a href="/collections/diya" class="sarlaxmi-signature-card" aria-label="Diya Collection">
+          <img src="/assets/collection-card-diya.png" alt="Diya Festive Royal Collection">
+        </a>
+
+        <!-- Card 3: Ajrakh -->
+        <a href="/collections/ajrakh" class="sarlaxmi-signature-card" aria-label="Ajrakh Collection">
+          <img src="/assets/collection-card-ajrakh.png" alt="Ajrakh Heritage Jewellery Collection">
+        </a>
+
+        <!-- Card 4: Falak -->
+        <a href="/collections/falak" class="sarlaxmi-signature-card" aria-label="Falak Collection">
+          <img src="/assets/collection-card-falak.png" alt="Falak Nature and Bird Jewellery Collection">
+        </a>
+      </div>
+
+      <!-- VIEW ALL COLLECTIONS BUTTON -->
+      <div class="sarlaxmi-view-all-wrap">
+        <a href="/collections/all" class="sarlaxmi-btn-view-all">VIEW ALL COLLECTIONS</a>
+      </div>
+    </div>
+  </section>
+
+<!-- =========================================================================
+       7. CARATLANE SPLIT GIFTING SECTION WITH SARLAXMI GIFT PACKAGES
+       ========================================================================= -->
+  <section class="sarlaxmi-split-gift-section" aria-label="Gift Your Loved Ones">
+    <div class="sarlaxmi-split-gift-wrapper">
+      <div class="sarlaxmi-split-gift-container">
+        
+        <!-- LEFT CAMPAIGN BANNER (~42%) -->
+        <a href="/collections/gifting" class="sarlaxmi-split-gift-banner" aria-label="Gift Your Loved Ones Campaign">
+          <div class="sarlaxmi-split-banner-media">
+            <img src="/assets/gifting-split-banner.jpg" alt="Gift Your Loved Ones - Sarlaxmi 18KT Rose Gold Jewellery" class="sarlaxmi-split-banner-img">
+          </div>
+          <div class="sarlaxmi-split-banner-overlay"></div>
+          <div class="sarlaxmi-split-banner-content">
+            <span class="sarlaxmi-split-banner-tag">Exquisite Gifting</span>
+            <h3 class="sarlaxmi-split-banner-title">Gift Your<br>Loved Ones</h3>
+            <p class="sarlaxmi-split-banner-sub">Curated 18KT Real Gold & Demi-Fine Gift Packages</p>
+            <span class="sarlaxmi-split-banner-cta">
+              <span>SHOP NOW</span>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3l14 9-14 9V3z"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <!-- RIGHT CAROUSEL PANEL (~58%) -->
+        <div class="sarlaxmi-split-carousel-panel">
+          <div class="sarlaxmi-split-carousel-track-wrap">
+            <div class="sarlaxmi-split-carousel-track" id="sarlaxmiGiftCarouselTrack">
+              
+              <!-- Card 1: Get Well Soon Package -->
+              <a href="/products/get-well-soon-package" class="sarlaxmi-split-card" aria-label="Get Well Soon Package">
+                <div class="sarlaxmi-split-card-media">
+                  <span class="sarlaxmi-split-card-badge">Care Box</span>
+                  <img src="/assets/package-get-well-soon.png" alt="Get Well Soon Package" class="sarlaxmi-split-card-img" loading="lazy">
+                </div>
+                <div class="sarlaxmi-split-card-meta">
+                  <div class="sarlaxmi-split-card-price-row">
+                    <span class="sarlaxmi-split-card-price">₹1,499</span>
+                    <span class="sarlaxmi-split-card-mrp">₹2,199</span>
+                  </div>
+                  <h4 class="sarlaxmi-split-card-title">Get Well Soon Package</h4>
+                  <span class="sarlaxmi-split-card-tagline">Heartfelt Jewellery Hamper</span>
+                  <div class="sarlaxmi-split-card-btn">Shop Now</div>
+                </div>
+              </a>
+
+              <!-- Card 2: Heartbreak Package -->
+              <a href="/products/heartbreak-package" class="sarlaxmi-split-card" aria-label="Heartbreak Package">
+                <div class="sarlaxmi-split-card-media">
+                  <span class="sarlaxmi-split-card-badge">Cheer Up</span>
+                  <img src="/assets/package-heartbreak.png" alt="Heartbreak Package" class="sarlaxmi-split-card-img" loading="lazy">
+                </div>
+                <div class="sarlaxmi-split-card-meta">
+                  <div class="sarlaxmi-split-card-price-row">
+                    <span class="sarlaxmi-split-card-price">₹1,799</span>
+                    <span class="sarlaxmi-split-card-mrp">₹2,499</span>
+                  </div>
+                  <h4 class="sarlaxmi-split-card-title">Heartbreak Package</h4>
+                  <span class="sarlaxmi-split-card-tagline">Comfort & Warm Sparkle</span>
+                  <div class="sarlaxmi-split-card-btn">Shop Now</div>
+                </div>
+              </a>
+
+              <!-- Card 3: Love You Package -->
+              <a href="/products/love-you-package" class="sarlaxmi-split-card" aria-label="Love You Package">
+                <div class="sarlaxmi-split-card-media">
+                  <span class="sarlaxmi-split-card-badge">Bestseller</span>
+                  <img src="/assets/package-love-you.png" alt="Love You Package" class="sarlaxmi-split-card-img" loading="lazy">
+                </div>
+                <div class="sarlaxmi-split-card-meta">
+                  <div class="sarlaxmi-split-card-price-row">
+                    <span class="sarlaxmi-split-card-price">₹1,999</span>
+                    <span class="sarlaxmi-split-card-mrp">₹2,799</span>
+                  </div>
+                  <h4 class="sarlaxmi-split-card-title">Love You Package</h4>
+                  <span class="sarlaxmi-split-card-tagline">Romantic Signature Jewels</span>
+                  <div class="sarlaxmi-split-card-btn">Shop Now</div>
+                </div>
+              </a>
+
+              <!-- Card 4: Congratulations Package -->
+              <a href="/products/congratulations-package" class="sarlaxmi-split-card" aria-label="Congratulations Package">
+                <div class="sarlaxmi-split-card-media">
+                  <span class="sarlaxmi-split-card-badge">Celebration</span>
+                  <img src="/assets/package-congratulation.png" alt="Congratulations Package" class="sarlaxmi-split-card-img" loading="lazy">
+                </div>
+                <div class="sarlaxmi-split-card-meta">
+                  <div class="sarlaxmi-split-card-price-row">
+                    <span class="sarlaxmi-split-card-price">₹1,599</span>
+                    <span class="sarlaxmi-split-card-mrp">₹2,299</span>
+                  </div>
+                  <h4 class="sarlaxmi-split-card-title">Congratulations Package</h4>
+                  <span class="sarlaxmi-split-card-tagline">Milestone Sparkle Box</span>
+                  <div class="sarlaxmi-split-card-btn">Shop Now</div>
+                </div>
+              </a>
+
+              <!-- Card 5: All the Best Package -->
+              <a href="/products/all-the-best-package" class="sarlaxmi-split-card" aria-label="All the Best Package">
+                <div class="sarlaxmi-split-card-media">
+                  <span class="sarlaxmi-split-card-badge">Good Luck</span>
+                  <img src="/assets/package-all-the-best.png" alt="All the Best Package" class="sarlaxmi-split-card-img" loading="lazy">
+                </div>
+                <div class="sarlaxmi-split-card-meta">
+                  <div class="sarlaxmi-split-card-price-row">
+                    <span class="sarlaxmi-split-card-price">₹1,499</span>
+                    <span class="sarlaxmi-split-card-mrp">₹2,199</span>
+                  </div>
+                  <h4 class="sarlaxmi-split-card-title">All the Best Package</h4>
+                  <span class="sarlaxmi-split-card-tagline">Auspicious Blessings Gift</span>
+                  <div class="sarlaxmi-split-card-btn">Shop Now</div>
+                </div>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- BOTTOM CONTROLS (ARROWS) -->
+          <div class="sarlaxmi-split-controls">
+            <button type="button" class="sarlaxmi-split-arrow-btn sarlaxmi-split-arrow-prev" id="sarlaxmiGiftPrevBtn" aria-label="Previous Gift Packages">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="sarlaxmi-split-arrow-btn sarlaxmi-split-arrow-next" id="sarlaxmiGiftNextBtn" aria-label="Next Gift Packages">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- =========================================================================
+       8. NEW ARRIVALS - CURATED FOR THE MODERN WOMAN
+       ========================================================================= -->
+  <section class="sarlaxmi-arrivals-section" id="sarlaxmiNewArrivalsSection" aria-label="New Arrivals">
+    <div class="sarlaxmi-arrivals-wrapper">
+      
+      <!-- SECTION HEADER WITH VIEW ALL -->
+      <div class="sarlaxmi-arrivals-header">
+        <div class="sarlaxmi-arrivals-header-center">
+          <h2 class="sarlaxmi-arrivals-title">New <span class="sarlaxmi-arrivals-title-italic">Arrivals</span></h2>
+          <p class="sarlaxmi-arrivals-subtitle">CURATED FOR THE MODERN WOMAN</p>
+        </div>
+        <a href="/collections/the-heirloom" class="sarlaxmi-arrivals-view-all" aria-label="View all new arrivals">
+          <span>VIEW ALL</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- PRODUCT GRID -->
+      <div class="sarlaxmi-arrivals-grid" id="sarlaxmiArrivalsGrid">
+        
+        <!-- CARD 1: The Aurora Pearl Drop Earrings -->
+        <div class="sarlaxmi-arrival-card" data-id="aurora-pearl-drop-earrings" data-href="/products/aurora-pearl-drop-earrings" style="cursor: pointer;">
+          <div class="sarlaxmi-arrival-media">
+            <span class="sarlaxmi-arrival-badge sarlaxmi-badge-maroon">14% OFF</span>
+            <button type="button" class="sarlaxmi-arrival-wishlist-btn" aria-label="Add to Wishlist" title="Save to Wishlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <a href="/products/aurora-pearl-drop-earrings" style="display:block;width:100%;height:100%;">
+              <img src="/assets/sarlaxmi-prod-golden-whim-earrings.jpg" alt="The Aurora Pearl Drop Earrings" class="sarlaxmi-arrival-img" loading="lazy">
+            </a>
+            <button type="button" class="sarlaxmi-arrival-quick-add" onclick="event.stopPropagation(); quickAddArrival('aurora-pearl-drop-earrings')">+ QUICK ADD</button>
+          </div>
+          <div class="sarlaxmi-arrival-info">
+            <div class="sarlaxmi-arrival-tag">18K GOLD PLATED • FRESHWATER PEARL</div>
+            <h3 class="sarlaxmi-arrival-title"><a href="/products/aurora-pearl-drop-earrings" style="color:inherit;text-decoration:none;">The Aurora Pearl Drop Earrings</a></h3>
+            <div class="sarlaxmi-arrival-rating">
+              <span class="sarlaxmi-arrival-stars">★★★★★</span>
+              <span class="sarlaxmi-arrival-reviews">(12)</span>
+            </div>
+            <div class="sarlaxmi-arrival-pricing">
+              <span class="sarlaxmi-arrival-price">₹1,199</span>
+              <span class="sarlaxmi-arrival-mrp">₹1,399</span>
+              <span class="sarlaxmi-arrival-discount">(14% OFF)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2: Blue Luxury Stone Ring -->
+        <div class="sarlaxmi-arrival-card" data-id="blue-luxury-stone-ring" data-href="/products/blue-luxury-stone-ring" style="cursor: pointer;">
+          <div class="sarlaxmi-arrival-media">
+            <span class="sarlaxmi-arrival-badge sarlaxmi-badge-gold">NEW IN</span>
+            <button type="button" class="sarlaxmi-arrival-wishlist-btn" aria-label="Add to Wishlist" title="Save to Wishlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <a href="/products/blue-luxury-stone-ring" style="display:block;width:100%;height:100%;">
+              <img src="/assets/sarlaxmi-prod-blue-stone-ring.jpg" alt="Blue Luxury Stone Ring" class="sarlaxmi-arrival-img" loading="lazy">
+            </a>
+            <button type="button" class="sarlaxmi-arrival-quick-add" onclick="event.stopPropagation(); quickAddArrival('blue-luxury-stone-ring')">+ QUICK ADD</button>
+          </div>
+          <div class="sarlaxmi-arrival-info">
+            <div class="sarlaxmi-arrival-tag">18K REAL GOLD VERMEIL</div>
+            <h3 class="sarlaxmi-arrival-title"><a href="/products/blue-luxury-stone-ring" style="color:inherit;text-decoration:none;">Blue Luxury Stone Ring</a></h3>
+            <div class="sarlaxmi-arrival-rating">
+              <span class="sarlaxmi-arrival-stars">★★★★★</span>
+              <span class="sarlaxmi-arrival-reviews">(18)</span>
+            </div>
+            <div class="sarlaxmi-arrival-pricing">
+              <span class="sarlaxmi-arrival-price">₹949</span>
+              <span class="sarlaxmi-arrival-mrp">₹1,199</span>
+              <span class="sarlaxmi-arrival-discount">(21% OFF)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3: Victorian Style Adjustable Ring -->
+        <div class="sarlaxmi-arrival-card" data-id="victorian-style-adjustable-ring" data-href="/products/victorian-style-adjustable-ring" style="cursor: pointer;">
+          <div class="sarlaxmi-arrival-media">
+            <span class="sarlaxmi-arrival-badge sarlaxmi-badge-maroon">BESTSELLER</span>
+            <button type="button" class="sarlaxmi-arrival-wishlist-btn" aria-label="Add to Wishlist" title="Save to Wishlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <a href="/products/victorian-style-adjustable-ring" style="display:block;width:100%;height:100%;">
+              <img src="https://cdn.shopify.com/s/files/1/0639/6041/6390/files/Victorianstyleadjustablering.jpg?v=1774924419" alt="Victorian Style Adjustable Ring" class="sarlaxmi-arrival-img" loading="lazy">
+            </a>
+            <button type="button" class="sarlaxmi-arrival-quick-add" onclick="event.stopPropagation(); quickAddArrival('victorian-style-adjustable-ring')">+ QUICK ADD</button>
+          </div>
+          <div class="sarlaxmi-arrival-info">
+            <div class="sarlaxmi-arrival-tag">18K REAL GOLD • VINTAGE CARVING</div>
+            <h3 class="sarlaxmi-arrival-title"><a href="/products/victorian-style-adjustable-ring" style="color:inherit;text-decoration:none;">Victorian Style Adjustable Ring</a></h3>
+            <div class="sarlaxmi-arrival-rating">
+              <span class="sarlaxmi-arrival-stars">★★★★★</span>
+              <span class="sarlaxmi-arrival-reviews">(24)</span>
+            </div>
+            <div class="sarlaxmi-arrival-pricing">
+              <span class="sarlaxmi-arrival-price">₹1,099</span>
+              <span class="sarlaxmi-arrival-mrp">₹1,499</span>
+              <span class="sarlaxmi-arrival-discount">(27% OFF)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 4: Alphabet Charm Gold Necklace -->
+        <div class="sarlaxmi-arrival-card" data-id="alphabet-charm-gold-necklace" data-href="/products/alphabet-charm-gold-necklace" style="cursor: pointer;">
+          <div class="sarlaxmi-arrival-media">
+            <span class="sarlaxmi-arrival-badge sarlaxmi-badge-gold">TRENDING</span>
+            <button type="button" class="sarlaxmi-arrival-wishlist-btn" aria-label="Add to Wishlist" title="Save to Wishlist">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+            <a href="/products/alphabet-charm-gold-necklace" style="display:block;width:100%;height:100%;">
+              <img src="https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_4f7ffcc2-9be1-49df-98af-7072a9e3b03e.jpg?v=1774924559" alt="Alphabet Charm Gold Necklace" class="sarlaxmi-arrival-img" loading="lazy">
+            </a>
+            <button type="button" class="sarlaxmi-arrival-quick-add" onclick="event.stopPropagation(); quickAddArrival('alphabet-charm-gold-necklace')">+ QUICK ADD</button>
+          </div>
+          <div class="sarlaxmi-arrival-info">
+            <div class="sarlaxmi-arrival-tag">PERSONALIZED DEMI-FINE GOLD</div>
+            <h3 class="sarlaxmi-arrival-title"><a href="/products/alphabet-charm-gold-necklace" style="color:inherit;text-decoration:none;">Alphabet Charm Gold Necklace</a></h3>
+            <div class="sarlaxmi-arrival-rating">
+              <span class="sarlaxmi-arrival-stars">★★★★★</span>
+              <span class="sarlaxmi-arrival-reviews">(31)</span>
+            </div>
+            <div class="sarlaxmi-arrival-pricing">
+              <span class="sarlaxmi-arrival-price">₹1,249</span>
+              <span class="sarlaxmi-arrival-mrp">₹1,599</span>
+              <span class="sarlaxmi-arrival-discount">(22% OFF)</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER & INSIDER INTERACTION SCRIPTS -->
+  <script>
+    (function() {
+      // Insider Banner Submit Handler
+      window.handleInsiderSubmit = function(form) {
+        const input = form.querySelector('input[type="email"]');
+        if (input && input.value) {
+          const email = input.value;
+          input.value = '';
+          const toast = document.getElementById('sarlaxmiToast');
+          const toastText = document.getElementById('sarlaxmiToastText');
+          if (toast && toastText) {
+            toastText.textContent = '✨ Welcome to Sarlaxmi Insider! 10% coupon sent to ' + email;
+            toast.classList.add('is-show');
+            setTimeout(() => toast.classList.remove('is-show'), 3500);
+          }
+        }
+      };
+
+      // Footer Newsletter Subscribe Handler
+      window.handleFooterSubscribe = function(form) {
+        const input = form.querySelector('input[type="email"]');
+        if (input && input.value) {
+          const email = input.value;
+          input.value = '';
+          const toast = document.getElementById('sarlaxmiToast');
+          const toastText = document.getElementById('sarlaxmiToastText');
+          if (toast && toastText) {
+            toastText.textContent = '✓ Subscribed successfully! Thank you for joining Sarlaxmi.';
+            toast.classList.add('is-show');
+            setTimeout(() => toast.classList.remove('is-show'), 3500);
+          }
+        }
+      };
+
+      // Back to Top Smooth Scroll
+      const bttBtn = document.getElementById('sarlaxmiBackToTop');
+      if (bttBtn) {
+        bttBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    })();
+  </script>
+
+
+
+
+  <!-- 5% WELCOME OFFER EMAIL POPUP MODAL -->
+  <div class="sarlaxmi-popup-overlay" id="sarlaxmiOfferPopup" role="dialog" aria-modal="true" aria-labelledby="popupHeading">
+    <div class="sarlaxmi-popup-card">
+      <button type="button" class="sarlaxmi-popup-close" id="sarlaxmiPopupClose" aria-label="Close offer popup">&times;</button>
+      
+      <!-- Left Image -->
+      <div class="sarlaxmi-popup-media">
+        <span class="sarlaxmi-popup-media-badge">5% Welcome Offer</span>
+        <img src="/assets/gifting-split-banner.jpg" alt="Sarlaxmi Jewellery Welcome Offer" class="sarlaxmi-popup-img">
+      </div>
+
+      <!-- Right Content -->
+      <div class="sarlaxmi-popup-content">
+        <div class="sarlaxmi-popup-eyebrow">SARLAXMI VIP CIRCLE</div>
+        <h2 class="sarlaxmi-popup-heading" id="popupHeading">Unlock <span>5% OFF</span></h2>
+        <p class="sarlaxmi-popup-subtext">Subscribe to our newsletter to receive an instant 5% coupon code on your first luxury order, secret sales & private launches.</p>
+
+        <!-- Initial Form -->
+        <form class="sarlaxmi-popup-form" id="sarlaxmiPopupForm" onsubmit="event.preventDefault(); window.handlePopupClaim(this);">
+          <input type="email" required placeholder="Enter your email address" class="sarlaxmi-popup-input" id="sarlaxmiPopupEmail" aria-label="Email address for 5% discount">
+          <button type="submit" class="sarlaxmi-popup-btn">CLAIM 5% OFF NOW</button>
+        </form>
+
+        <!-- Success Coupon Reveal -->
+        <div class="sarlaxmi-popup-success" id="sarlaxmiPopupSuccess">
+          <h3 class="sarlaxmi-popup-success-title">Your 5% Coupon is Ready! 🎉</h3>
+          <p style="font-size:13px; color:#555; margin:0 0 10px;">Use this code at checkout for 5% instant discount:</p>
+          <div class="sarlaxmi-popup-coupon-box">
+            <div class="sarlaxmi-popup-coupon-code" id="sarlaxmiCouponCode">SARLAXMI5</div>
+            <button type="button" class="sarlaxmi-popup-copy-btn" id="sarlaxmiCopyCodeBtn" onclick="window.handleCopyCoupon();">TAP TO COPY CODE</button>
+          </div>
+          <a href="/collections/all" class="sarlaxmi-popup-shop-btn" onclick="window.closeOfferPopup();">START SHOPPING WITH 5% OFF →</a>
+        </div>
+
+        <p class="sarlaxmi-popup-footer-note">*Valid on all 18KT Real Gold & Demi-Fine collections. No minimum purchase required.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- GOKWIK 1-CLICK CHECKOUT MODAL -->
+  <div class="gokwik-modal-overlay" id="gokwikCheckoutModal" role="dialog" aria-modal="true" aria-labelledby="gokwikModalTitle">
+    <div class="gokwik-modal-card">
+      <div class="gokwik-modal-header">
+        <div class="gokwik-header-left">
+          <span class="gokwik-brand-badge">⚡ GoKwik</span>
+          <h3 class="gokwik-header-title" id="gokwikModalTitle">1-Click Fast Checkout</h3>
+        </div>
+        <button type="button" class="gokwik-close-btn" id="gokwikCloseBtn" aria-label="Close GoKwik Checkout">&times;</button>
+      </div>
+
+      <div class="gokwik-modal-body">
+        <!-- Order Summary -->
+        <div class="gokwik-order-summary">
+          <div class="gokwik-summary-row">
+            <span>The Aurora Pearl Drop Earrings (x1)</span>
+            <span>₹1,199</span>
+          </div>
+          <div class="gokwik-summary-row">
+            <span class="gokwik-discount-badge">GoKwik VIP Discount (5% OFF)</span>
+            <span class="gokwik-discount-badge">-₹60</span>
+          </div>
+          <div class="gokwik-summary-row">
+            <span>Insured Express Shipping</span>
+            <span style="color:#2E7D32; font-weight:700;">FREE</span>
+          </div>
+          <div class="gokwik-summary-total">
+            <span>Total Payable Amount</span>
+            <span style="color:#7E1517;">₹1,139</span>
+          </div>
+        </div>
+
+        <!-- Phone Input for 1-Click Verification -->
+        <div class="gokwik-form-group">
+          <label class="gokwik-form-label" for="gokwikPhone">MOBILE NUMBER (FOR 1-CLICK OTP / ADDRESS)</label>
+          <div class="gokwik-phone-input-wrap">
+            <span class="gokwik-country-code">+91</span>
+            <input type="tel" id="gokwikPhone" maxlength="10" placeholder="Enter 10-digit mobile number" class="gokwik-phone-input" value="9876543210">
+          </div>
+        </div>
+
+        <!-- Payment Method Selection -->
+        <div class="gokwik-pay-options-title">SELECT PAYMENT METHOD</div>
+        <div class="gokwik-pay-methods-grid">
+          <div class="gokwik-method-card is-selected" onclick="window.selectGokwikMethod(this, 'UPI / GPay')">
+            <div>⚡ UPI / GPay</div>
+            <div style="font-size:10px; color:#2E7D32; margin-top:2px;">Extra 5% OFF</div>
+          </div>
+          <div class="gokwik-method-card" onclick="window.selectGokwikMethod(this, 'Cards / NetBanking')">
+            <div>💳 Cards</div>
+            <div style="font-size:10px; color:#666; margin-top:2px;">Debit / Credit</div>
+          </div>
+          <div class="gokwik-method-card" onclick="window.selectGokwikMethod(this, 'Cash on Delivery')">
+            <div>💵 COD</div>
+            <div style="font-size:10px; color:#666; margin-top:2px;">Doorstep Pay</div>
+          </div>
+        </div>
+
+        <!-- GoKwik Pay Button -->
+        <button type="button" class="gokwik-btn-checkout-now" id="gokwikPayNowBtn" onclick="window.handleGokwikPay();">
+          <span>⚡ PAY ₹1,139 VIA GOKWIK</span>
+        </button>
+
+        <div class="gokwik-security-footer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          <span>100% RBI Compliant Bank Grade 256-Bit Security • GoKwik Guaranteed</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- EMAIL POPUP & GOKWIK INTEGRATION LOGIC -->
+  <script>
+    (function() {
+      // 1. EMAIL POPUP CONTROLLER (Auto triggers after 1.8 seconds)
+      const popup = document.getElementById('sarlaxmiOfferPopup');
+      const popupClose = document.getElementById('sarlaxmiPopupClose');
+      const offerTrigger = document.getElementById('sarlaxmiOfferTrigger');
+
+      function openOfferPopup() {
+        if (!popup) return;
+        popup.classList.add('is-active');
+      }
+
+      function closeOfferPopup() {
+        if (!popup) return;
+        popup.classList.remove('is-active');
+        sessionStorage.setItem('sarlaxmi_offer_seen', 'true');
+      }
+
+      window.openOfferPopup = openOfferPopup;
+      window.closeOfferPopup = closeOfferPopup;
+
+      // Auto open disabled
+
+      if (popupClose) popupClose.addEventListener('click', closeOfferPopup);
+      if (offerTrigger) offerTrigger.addEventListener('click', openOfferPopup);
+
+      if (popup) {
+        popup.addEventListener('click', (e) => {
+          if (e.target === popup) closeOfferPopup();
+        });
+      }
+
+      // Claim Popup Submit
+      window.handlePopupClaim = function(form) {
+        const emailInput = document.getElementById('sarlaxmiPopupEmail');
+        const formEl = document.getElementById('sarlaxmiPopupForm');
+        const successEl = document.getElementById('sarlaxmiPopupSuccess');
+        if (emailInput && emailInput.value) {
+          formEl.style.display = 'none';
+          successEl.style.display = 'block';
+          
+          // Show toast confirmation
+          const toast = document.getElementById('sarlaxmiToast');
+          const toastText = document.getElementById('sarlaxmiToastText');
+          if (toast && toastText) {
+            toastText.textContent = '🎉 5% Welcome Coupon SARLAXMI5 Activated!';
+            toast.classList.add('is-show');
+            setTimeout(() => toast.classList.remove('is-show'), 3500);
+          }
+        }
+      };
+
+      // Copy Coupon Code
+      window.handleCopyCoupon = function() {
+        const code = document.getElementById('sarlaxmiCouponCode');
+        const btn = document.getElementById('sarlaxmiCopyCodeBtn');
+        if (!code) return;
+        navigator.clipboard.writeText(code.textContent.trim()).then(() => {
+          if (btn) {
+            btn.textContent = '✓ CODE COPIED!';
+            btn.style.background = '#2E7D32';
+            btn.style.color = '#FFF';
+            setTimeout(() => {
+              btn.textContent = 'TAP TO COPY CODE';
+              btn.style.background = '';
+              btn.style.color = '';
+            }, 2500);
+          }
+        }).catch(() => {
+          if (btn) btn.textContent = 'CODE: SARLAXMI5';
+        });
+      };
+
+      // 2. GOKWIK PAYMENT GATEWAY CONTROLLER
+      const gokwikModal = document.getElementById('gokwikCheckoutModal');
+      const gokwikClose = document.getElementById('gokwikCloseBtn');
+      const gokwikFooterBtn = document.getElementById('openGokwikFromFooter');
+
+      function openGokwikModal() {
+        if (!gokwikModal) return;
+        gokwikModal.classList.add('is-active');
+      }
+
+      function closeGokwikModal() {
+        if (!gokwikModal) return;
+        gokwikModal.classList.remove('is-active');
+      }
+
+      window.openGokwikModal = openGokwikModal;
+      window.closeGokwikModal = closeGokwikModal;
+
+      if (gokwikClose) gokwikClose.addEventListener('click', closeGokwikModal);
+      if (gokwikFooterBtn) gokwikFooterBtn.addEventListener('click', openGokwikModal);
+
+      if (gokwikModal) {
+        gokwikModal.addEventListener('click', (e) => {
+          if (e.target === gokwikModal) closeGokwikModal();
+        });
+      }
+
+      window.selectGokwikMethod = function(card, method) {
+        document.querySelectorAll('.gokwik-method-card').forEach(c => c.classList.remove('is-selected'));
+        card.classList.add('is-selected');
+        const payBtn = document.getElementById('gokwikPayNowBtn');
+        if (payBtn) {
+          payBtn.querySelector('span').textContent = '⚡ PAY VIA ' + method.toUpperCase();
+        }
+      };
+
+      window.handleGokwikPay = function() {
+        const payBtn = document.getElementById('gokwikPayNowBtn');
+        if (payBtn) {
+          payBtn.disabled = true;
+          payBtn.querySelector('span').textContent = '⏳ Processing via GoKwik...';
+          setTimeout(() => {
+            payBtn.querySelector('span').textContent = '✓ PAYMENT SUCCESSFUL!';
+            payBtn.style.background = '#2E7D32';
+            setTimeout(() => {
+              closeGokwikModal();
+              payBtn.disabled = false;
+              payBtn.querySelector('span').textContent = '⚡ PAY ₹1,139 VIA GOKWIK';
+              payBtn.style.background = '';
+              const toast = document.getElementById('sarlaxmiToast');
+              const toastText = document.getElementById('sarlaxmiToastText');
+              if (toast && toastText) {
+                toastText.textContent = '✨ Order Confirmed via GoKwik! Invoice sent to your mobile.';
+                toast.classList.add('is-show');
+                setTimeout(() => toast.classList.remove('is-show'), 4000);
+              }
+            }, 1200);
+          }, 1500);
+        }
+      };
+    })();
+  </script>
+
+
+  <!-- INSTAGRAM REELS HOVER VIDEO AUTOPLAY LOGIC -->
+  <script>
+    (function() {
+      const cards = document.querySelectorAll('.sarlaxmi-insta-card');
+      cards.forEach(card => {
+        const video = card.querySelector('video');
+        if (!video) return;
+
+        card.addEventListener('mouseenter', () => {
+          const playPromise = video.play();
+          if (playPromise !== undefined) {
+            playPromise.catch(() => {});
+          }
+        });
+
+        card.addEventListener('mouseleave', () => {
+          video.pause();
+          video.currentTime = 0;
+        });
+      });
+    })();
+  </script>
+
+  <script src="/assets/sarlaxmi-cart-drawer.js"></script>
+
+<script>
+  document.addEventListener('click', function(e) {
+    const card = e.target.closest('.sarlaxmi-arrival-card');
+    if (card && !e.target.closest('button')) {
+      const href = card.getAttribute('data-href');
+      if (href) {
+        window.location.href = href;
+      }
+    }
+  });
+</script>
+
+</body>
+</html>

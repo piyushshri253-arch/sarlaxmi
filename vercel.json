@@ -1,0 +1,17 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/products/:handle", "destination": "/product.html" },
+    { "source": "/collections/the-heirloom", "destination": "/the-heirloom.html" },
+    { "source": "/collections/the-baddie", "destination": "/the-baddie.html" },
+    { "source": "/collections/trendy-workwear", "destination": "/trendy-workwear.html" },
+    { "source": "/collections/gifting", "destination": "/gifting.html" },
+    { "source": "/collections/lucky-and-spiritual", "destination": "/lucky-and-spiritual.html" },
+    { "source": "/collections/self-love", "destination": "/self-love.html" },
+    { "source": "/collections/packages", "destination": "/packages.html" },
+    { "source": "/collections/:handle", "destination": "/collection.html" },
+    { "source": "/cart", "destination": "/cart.html" },
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/contact", "destination": "/contact.html" }
+  ]
+}

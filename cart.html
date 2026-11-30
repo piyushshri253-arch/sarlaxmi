@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Shopping Bag &amp; Checkout | SarLaxmi 18K Real Gold Fine Jewellery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/sarlaxmi-header-footer.css">
+
+  <style>
+    :root {
+      --sarlaxmi-maroon: #7A1818;
+      --sarlaxmi-maroon-dark: #4D0E10;
+      --sarlaxmi-gold: #C5A059;
+      --sarlaxmi-gold-bright: #D4AF37;
+      --sarlaxmi-bg: #FCFAF6;
+      --sarlaxmi-card-bg: #FFFFFF;
+      --sarlaxmi-text: #222222;
+      --sarlaxmi-text-muted: #666666;
+      --sarlaxmi-border: #E8DFD5;
+      --font-heading: 'Cinzel', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--sarlaxmi-bg);
+      color: var(--sarlaxmi-text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .checkout-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px 20px 80px;
+    }
+
+    /* Breadcrumbs & Checkout Step Header */
+    .checkout-breadcrumbs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--sarlaxmi-text-muted);
+      margin-bottom: 16px;
+    }
+    .checkout-breadcrumbs a {
+      color: var(--sarlaxmi-text-muted);
+      text-decoration: none;
+    }
+    .checkout-breadcrumbs a:hover {
+      color: var(--sarlaxmi-maroon);
+    }
+
+    .checkout-steps-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding: 14px 20px;
+      background: #FFFFFF;
+      border: 1px solid var(--sarlaxmi-border);
+      border-radius: 12px;
+      margin-bottom: 32px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+    }
+    .checkout-step {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #888888;
+    }
+    .checkout-step.active {
+      color: var(--sarlaxmi-maroon);
+      font-weight: 700;
+    }
+    .checkout-step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #ECE5DC;
+      color: #555555;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+    }
+    .checkout-step.active .checkout-step-num {
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+    }
+    .checkout-step-sep {
+      color: #D8CEBE;
+      font-size: 14px;
+    }
+
+    /* Main Checkout Grid */
+    .checkout-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: flex-start;
+    }
+
+    @media (max-width: 960px) {
+      .checkout-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+    }
+
+    /* ========================================================
+       LEFT COLUMN: CUSTOMER DETAILS & DELIVERY FORM
+       ======================================================== */
+    .checkout-form-col {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .checkout-card {
+      background: #FFFFFF;
+      border: 1px solid var(--sarlaxmi-border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.03);
+    }
+
+    .checkout-card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #F0EAE2;
+    }
+    .checkout-card-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #F4ECE3;
+      color: var(--sarlaxmi-maroon);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+    .checkout-card-title {
+      font-family: var(--font-heading);
+      font-size: 18px;
+      font-weight: 700;
+      color: #1A1A1A;
+      letter-spacing: -0.01em;
+    }
+
+    /* Form Fields */
+    .form-row {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 580px) {
+      .form-row {
+        flex-direction: column;
+        gap: 14px;
+      }
+    }
+
+    .form-group {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #444444;
+    }
+    .form-label span.req {
+      color: #C62828;
+    }
+
+    .input-with-prefix {
+      display: flex;
+      align-items: center;
+      border: 1px solid #D8CEBE;
+      border-radius: 8px;
+      background: #FFFFFF;
+      transition: border-color 0.2s ease;
+      overflow: hidden;
+    }
+    .input-with-prefix:focus-within {
+      border-color: var(--sarlaxmi-maroon);
+      box-shadow: 0 0 0 3px rgba(122, 24, 24, 0.08);
+    }
+    .input-prefix {
+      padding: 0 12px;
+      background: #FAF7F2;
+      border-right: 1px solid #D8CEBE;
+      font-size: 13px;
+      font-weight: 600;
+      color: #555555;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      height: 44px;
+    }
+
+    .form-input, .form-select {
+      width: 100%;
+      height: 44px;
+      border: 1px solid #D8CEBE;
+      border-radius: 8px;
+      padding: 0 14px;
+      font-size: 13.5px;
+      font-family: var(--font-body);
+      color: #222222;
+      background: #FFFFFF;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+    .input-with-prefix .form-input {
+      border: none;
+      height: 44px;
+    }
+    .form-input:focus, .form-select:focus {
+      border-color: var(--sarlaxmi-maroon);
+      box-shadow: 0 0 0 3px rgba(122, 24, 24, 0.08);
+    }
+
+    .form-checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: #555555;
+      cursor: pointer;
+    }
+    .form-checkbox-row input {
+      accent-color: var(--sarlaxmi-maroon);
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+
+    /* Address Tag Chips */
+    .address-type-chips {
+      display: flex;
+      gap: 10px;
+      margin-top: 6px;
+    }
+    .type-chip {
+      padding: 8px 16px;
+      border: 1.5px solid #D8CEBE;
+      border-radius: 50px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #555555;
+      background: #FFFFFF;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .type-chip:hover {
+      border-color: var(--sarlaxmi-gold);
+    }
+    .type-chip.active {
+      border-color: var(--sarlaxmi-maroon);
+      background: #FAF3EE;
+      color: var(--sarlaxmi-maroon);
+    }
+
+    /* Delivery Option Card */
+    .shipping-method-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border: 2px solid var(--sarlaxmi-maroon);
+      border-radius: 10px;
+      background: #FDFAF5;
+      margin-bottom: 8px;
+    }
+    .sm-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .sm-radio {
+      accent-color: var(--sarlaxmi-maroon);
+      width: 18px;
+      height: 18px;
+    }
+    .sm-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #222222;
+    }
+    .sm-desc {
+      font-size: 12px;
+      color: #666666;
+    }
+    .sm-price {
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #2E7D32;
+    }
+
+    /* Payment Methods Tabs & Accordion */
+    .payment-options-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .payment-option-card {
+      border: 1.5px solid #E5DCD1;
+      border-radius: 10px;
+      padding: 14px 18px;
+      background: #FFFFFF;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .payment-option-card.active {
+      border-color: var(--sarlaxmi-maroon);
+      background: #FDF9F5;
+      box-shadow: 0 4px 14px rgba(122, 24, 24, 0.08);
+    }
+    .pay-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .pay-title-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .pay-radio {
+      accent-color: var(--sarlaxmi-maroon);
+      width: 18px;
+      height: 18px;
+    }
+    .pay-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1A1A1A;
+    }
+    .pay-badge {
+      background: #E8F5E9;
+      color: #2E7D32;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 4px;
+      border: 1px solid #C8E6C9;
+    }
+    .pay-details-drawer {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed #E8DFD5;
+      font-size: 12.5px;
+      color: #555555;
+      display: none;
+    }
+    .payment-option-card.active .pay-details-drawer {
+      display: block;
+    }
+
+    /* Place Order CTA Button */
+    .place-order-btn {
+      width: 100%;
+      height: 54px;
+      background: linear-gradient(135deg, var(--sarlaxmi-maroon), var(--sarlaxmi-maroon-dark));
+      color: #FFFFFF;
+      border: 1px solid var(--sarlaxmi-gold);
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 8px 22px rgba(122, 24, 24, 0.28);
+      margin-top: 10px;
+    }
+    .place-order-btn:hover {
+      background: linear-gradient(135deg, #8C1C1C, #5C1214);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(122, 24, 24, 0.38);
+    }
+    .place-order-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* Trust Seals */
+    .checkout-trust-seals {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      border-top: 1px solid #F0EAE2;
+      padding-top: 16px;
+      margin-top: 18px;
+      font-size: 11px;
+      color: #666666;
+      font-weight: 600;
+      text-align: center;
+    }
+    .seal-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ========================================================
+       RIGHT COLUMN: LIVE ORDER SUMMARY & CART ITEMS
+       ======================================================== */
+    .checkout-summary-col {
+      position: sticky;
+      top: 90px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .cart-items-card {
+      background: #FFFFFF;
+      border: 1px solid var(--sarlaxmi-border);
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.03);
+    }
+
+    .cart-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #F0EAE2;
+    }
+    .cart-card-title {
+      font-family: var(--font-heading);
+      font-size: 17px;
+      font-weight: 700;
+      color: #1A1A1A;
+    }
+    .cart-count-badge {
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 50px;
+    }
+
+    /* Cart Line Items */
+    .cart-items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-height: 380px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .cart-item-row {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #F5EFE6;
+    }
+    .cart-item-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .cart-item-img-wrap {
+      width: 64px;
+      height: 64px;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #FAF7F2;
+      border: 1px solid #EFEAE4;
+      flex-shrink: 0;
+    }
+    .cart-item-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .cart-item-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .cart-item-title {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #222222;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 2px;
+    }
+    .cart-item-badge {
+      font-size: 11px;
+      color: var(--sarlaxmi-gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .cart-item-price {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--sarlaxmi-maroon);
+      margin-top: 4px;
+    }
+
+    .cart-item-qty-ctrl {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid #D8CEBE;
+      border-radius: 50px;
+      padding: 2px 8px;
+      background: #FFFFFF;
+    }
+    .cart-qty-btn {
+      background: none;
+      border: none;
+      font-size: 14px;
+      font-weight: 700;
+      color: #555555;
+      cursor: pointer;
+      width: 20px;
+      height: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cart-qty-num {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #222222;
+    }
+
+    .cart-remove-btn {
+      background: none;
+      border: none;
+      color: #999999;
+      cursor: pointer;
+      padding: 4px;
+      transition: color 0.2s ease;
+    }
+    .cart-remove-btn:hover {
+      color: #C62828;
+    }
+
+    /* Coupon Box */
+    .coupon-box {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid #F0EAE2;
+    }
+    .coupon-input {
+      flex: 1;
+      height: 38px;
+      border: 1px dashed #C5A059;
+      border-radius: 6px;
+      padding: 0 12px;
+      font-size: 12.5px;
+      font-family: var(--font-body);
+      text-transform: uppercase;
+      outline: none;
+    }
+    .coupon-apply-btn {
+      height: 38px;
+      padding: 0 16px;
+      background: #222222;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    .coupon-apply-btn:hover {
+      background: var(--sarlaxmi-maroon);
+    }
+
+    /* Price Breakdown */
+    .bill-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid #F0EAE2;
+      font-size: 13px;
+    }
+    .bill-row {
+      display: flex;
+      justify-content: space-between;
+      color: #555555;
+    }
+    .bill-row.highlight {
+      color: #2E7D32;
+      font-weight: 600;
+    }
+    .bill-total-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-top: 14px;
+      margin-top: 6px;
+      border-top: 2px solid #EFEAE4;
+      font-size: 16px;
+      font-weight: 700;
+      color: #1A1A1A;
+    }
+    .bill-total-val {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--sarlaxmi-maroon);
+    }
+
+    /* Order Success Modal */
+    .success-modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 10000;
+      padding: 20px;
+    }
+    .success-modal-card {
+      background: #FFFFFF;
+      border-radius: 16px;
+      max-width: 540px;
+      width: 100%;
+      padding: 36px 30px;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      position: relative;
+      animation: modalFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes modalFadeIn {
+      from { transform: translateY(20px) scale(0.96); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+    .success-icon-wrap {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: #E8F5E9;
+      color: #2E7D32;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 18px;
+    }
+    .success-title {
+      font-family: var(--font-heading);
+      font-size: 26px;
+      font-weight: 700;
+      color: #1A1A1A;
+      margin-bottom: 8px;
+    }
+    .success-sub {
+      font-size: 14px;
+      color: #555555;
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+    .order-details-summary {
+      background: #FAF7F2;
+      border: 1px solid #EFEAE4;
+      border-radius: 10px;
+      padding: 16px;
+      text-align: left;
+      font-size: 13px;
+      margin-bottom: 24px;
+    }
+    .order-dtl-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+    .order-dtl-row:last-child {
+      margin-bottom: 0;
+    }
+    .success-home-btn {
+      display: inline-block;
+      width: 100%;
+      height: 48px;
+      background: var(--sarlaxmi-maroon);
+      color: #FFFFFF;
+      border: none;
+      border-radius: 50px;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      line-height: 48px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    .success-home-btn:hover {
+      background: var(--sarlaxmi-maroon-dark);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="sarlaxmi-header-wrapper">
+    <!-- ROW 1: BRAND LOGO + SEARCH BAR + UTILITY PILLS -->
+    <div class="sarlaxmi-header-top">
+      <div class="sarlaxmi-header-top-inner">
+        <!-- Official Sarlaxmi User Logo -->
+        <a href="/" class="sarlaxmi-brand-logo">
+          <img src="/assets/sarlaxmi-official-user-logo.png" alt="Sarlaxmi Jewellery">
+        </a>
+
+        <!-- Search Bar with Maroon Border & Maroon Search Button -->
+        <div class="sarlaxmi-search-wrapper">
+          <form action="/search" method="get" class="sarlaxmi-search-form" role="search">
+            <input type="text" name="q" placeholder="Search" class="sarlaxmi-search-input" autocomplete="off">
+            <button type="submit" class="sarlaxmi-search-btn" aria-label="Search">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.5" y2="16.5"></line></svg>
+            </button>
+          </form>
+        </div>
+
+        <!-- Right Actions: Clean Luxury Wishlist & Cart -->
+        <div class="sarlaxmi-utilities">
+          <a href="/pages/wishlist" class="sarlaxmi-icon-btn" aria-label="Wishlist" title="View Wishlist">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#282524" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </a>
+
+          <a href="/cart" class="sarlaxmi-icon-btn" aria-label="Cart" title="View Shopping Bag">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#282524" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span class="sarlaxmi-cart-count">1</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 2: DEEP MAROON (#7E1517) CATEGORY BAR WITH MEGA MENUS -->
+    <div class="sarlaxmi-category-strip">
+      <div class="sarlaxmi-category-inner">
+        <ul class="sarlaxmi-nav-list">
+          
+          <!-- 1. Home -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/" class="sarlaxmi-nav-link">Home</a>
+          </li>
+
+          <!-- 2. Shop (Dropdown from Image 3) -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/all" class="sarlaxmi-nav-link">Shop ▾</a>
+            <div class="sarlaxmi-mega-menu" style="width: auto; min-width: 540px; padding: 24px 28px;">
+              <div class="sarlaxmi-mega-col" style="min-width: 220px;">
+                <h4 style="color: var(--sarlaxmi-maroon); font-size: 11.5px; letter-spacing: 0.12em;">CATEGORIES</h4>
+                <ul style="gap: 10px;">
+                  <li><a href="/collections/anklets">Anklets</a></li>
+                  <li><a href="/collections/arm-cuffs">Arm Cuffs</a></li>
+                  <li><a href="/collections/earrings">Earrings</a></li>
+                  <li><a href="/collections/bracelets">Bracelets</a></li>
+                  <li><a href="/collections/necklaces">Necklaces</a></li>
+                </ul>
+              </div>
+              <div class="sarlaxmi-mega-col" style="min-width: 220px;">
+                <h4 style="color: var(--sarlaxmi-maroon); font-size: 11.5px; letter-spacing: 0.12em;">MORE SPECIALS</h4>
+                <ul style="gap: 10px;">
+                  <li><a href="/collections/nose-pins-waist-chains">Nose Pins and Waist Chains</a></li>
+                  <li><a href="/collections/pony-bands">Pony Bands</a></li>
+                  <li><a href="/collections/rings">Rings</a></li>
+                  <li><a href="/collections/the-luxe-edit">The Luxe Edit</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <!-- 3. Lucky and Spritual -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/lucky-and-spritual" class="sarlaxmi-nav-link">Lucky and Spritual</a>
+          </li>
+
+          <!-- 4. Self Love -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/self-love" class="sarlaxmi-nav-link">Self Love</a>
+          </li>
+
+          <!-- 5. The Baddie -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/the-baddie" class="sarlaxmi-nav-link">The Baddie</a>
+          </li>
+
+          <!-- 6. The Heirloom -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/the-heirloom" class="sarlaxmi-nav-link">The Heirloom</a>
+          </li>
+
+          <!-- 7. Trendy Workwear -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/trendy-workwear" class="sarlaxmi-nav-link">Trendy Workwear</a>
+          </li>
+
+          <!-- 8. Gifting Packages (Dropdown) -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/collections/gifting" class="sarlaxmi-nav-link">Gifting Packages ▾</a>
+            <div class="sarlaxmi-mega-menu" style="width: auto; min-width: 280px; padding: 20px 24px;">
+              <div class="sarlaxmi-mega-col" style="min-width: 220px;">
+                <h4 style="color: var(--sarlaxmi-maroon); font-size: 11.5px; letter-spacing: 0.12em;">CURATED GIFT BOXES</h4>
+                <ul style="gap: 10px;">
+                  <li><a href="/products/get-well-soon-package">Get Well Soon Package</a></li>
+                  <li><a href="/products/heartbreak-package">Heartbreak Package</a></li>
+                  <li><a href="/products/congratulations-package">Congratulations Package</a></li>
+                  <li><a href="/products/all-the-best-package">All the Best Package</a></li>
+                  <li><a href="/products/love-you-package">Love You Package</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <!-- 9. About Us -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/pages/about-us" class="sarlaxmi-nav-link">About Us</a>
+          </li>
+
+          <!-- 10. Contact -->
+          <li class="sarlaxmi-nav-item">
+            <a href="/pages/contact" class="sarlaxmi-nav-link">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="checkout-container">
+
+    <!-- Breadcrumbs -->
+    <div class="checkout-breadcrumbs">
+      <a href="/">Home</a>
+      <span>&rsaquo;</span>
+      <span>Shopping Bag &amp; Express Checkout</span>
+    </div>
+
+    <!-- 3-Step Progress Bar -->
+    <div class="checkout-steps-bar">
+      <div class="checkout-step">
+        <span class="checkout-step-num">1</span>
+        <span>Cart Items</span>
+      </div>
+      <span class="checkout-step-sep">&rsaquo;</span>
+      <div class="checkout-step active">
+        <span class="checkout-step-num">2</span>
+        <span>Customer &amp; Delivery Details</span>
+      </div>
+      <span class="checkout-step-sep">&rsaquo;</span>
+      <div class="checkout-step">
+        <span class="checkout-step-num">3</span>
+        <span>Secure Payment</span>
+      </div>
+    </div>
+
+    <!-- Main Checkout Grid -->
+    <div class="checkout-grid">
+
+      <!-- LEFT: CUSTOMER DETAILS & DELIVERY FORM -->
+      <div class="checkout-form-col">
+
+        <!-- 1. Contact Information -->
+        <div class="checkout-card">
+          <div class="checkout-card-header">
+            <div class="checkout-card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <h2 class="checkout-card-title">1. Contact Information</h2>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="custMobile">Mobile Phone Number <span class="req">*</span></label>
+              <div class="input-with-prefix">
+                <div class="input-prefix">&#127470;&#127475; +91</div>
+                <input type="tel" id="custMobile" class="form-input" placeholder="98765 43210" maxlength="10" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="custEmail">Email Address (For Tax Invoice &amp; Certificate) <span class="req">*</span></label>
+              <input type="email" id="custEmail" class="form-input" placeholder="yourname@gmail.com" required>
+            </div>
+          </div>
+
+          <label class="form-checkbox-row">
+            <input type="checkbox" id="whatsappUpdates" checked>
+            <span>Send order confirmation, digital certificate &amp; live courier tracking updates on WhatsApp</span>
+          </label>
+        </div>
+
+        <!-- 2. Shipping & Delivery Address -->
+        <div class="checkout-card">
+          <div class="checkout-card-header">
+            <div class="checkout-card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <h2 class="checkout-card-title">2. Delivery Address</h2>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="custName">Full Name (First &amp; Last Name) <span class="req">*</span></label>
+              <input type="text" id="custName" class="form-input" placeholder="e.g. Pooja Malhotra" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="custPincode">6-Digit Pincode <span class="req">*</span></label>
+              <input type="text" id="custPincode" class="form-input" placeholder="e.g. 110001" maxlength="6" oninput="handlePincodeAutoDetect(this.value)" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="custFlat">Flat, House No., Building Name, Apartment <span class="req">*</span></label>
+              <input type="text" id="custFlat" class="form-input" placeholder="e.g. Flat 402, Royal Palms Residency" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="custStreet">Street Address, Area, Sector, Colony <span class="req">*</span></label>
+              <input type="text" id="custStreet" class="form-input" placeholder="e.g. Linking Road, Bandra West" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="custLandmark">Landmark (Optional)</label>
+              <input type="text" id="custLandmark" class="form-input" placeholder="e.g. Near HDFC Bank / Opposite Metro">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="custCity">City / Town <span class="req">*</span></label>
+              <input type="text" id="custCity" class="form-input" placeholder="e.g. Mumbai" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="custState">State <span class="req">*</span></label>
+              <select id="custState" class="form-select" required>
+                <option value="">Select State</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Delhi">Delhi NCR</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="Rajasthan">Rajasthan</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="West Bengal">West Bengal</option>
+                <option value="Telangana">Telangana</option>
+                <option value="Haryana">Haryana</option>
+                <option value="Punjab">Punjab</option>
+                <option value="Kerala">Kerala</option>
+                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                <option value="Other">Other State / UT</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-top: 8px;">
+            <label class="form-label">Save Address As:</label>
+            <div class="address-type-chips">
+              <button type="button" class="type-chip active" onclick="selectAddressType(this)">&#127968; Home (All day delivery)</button>
+              <button type="button" class="type-chip" onclick="selectAddressType(this)">&#127970; Work / Office (10 AM - 6 PM)</button>
+              <button type="button" class="type-chip" onclick="selectAddressType(this)">&#127873; Gift to Loved One</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Shipping Method -->
+        <div class="checkout-card">
+          <div class="checkout-card-header">
+            <div class="checkout-card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+            </div>
+            <h2 class="checkout-card-title">3. Delivery &amp; Transit Method</h2>
+          </div>
+
+          <div class="shipping-method-box">
+            <div class="sm-left">
+              <input type="radio" name="shippingMethod" class="sm-radio" checked>
+              <div>
+                <div class="sm-title">Free Express Air Insured Delivery (2-4 Business Days)</div>
+                <div class="sm-desc">Hand-packed in signature SarLaxmi velvet box with wax-sealed certificate.</div>
+              </div>
+            </div>
+            <div class="sm-price">FREE</div>
+          </div>
+        </div>
+
+        <!-- 4. Payment Selection -->
+        <div class="checkout-card">
+          <div class="checkout-card-header">
+            <div class="checkout-card-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+            </div>
+            <h2 class="checkout-card-title">4. Payment Method</h2>
+          </div>
+
+          <div class="payment-options-grid">
+            
+            <!-- Option A: Cash on Delivery -->
+            <div class="payment-option-card active" onclick="selectPaymentMethod(this, 'cod')">
+              <div class="pay-top">
+                <div class="pay-title-group">
+                  <input type="radio" name="payMethod" class="pay-radio" value="cod" checked>
+                  <span class="pay-title">Cash on Delivery (COD)</span>
+                </div>
+                <span class="pay-badge" style="background:#FFF3E0;color:#E65100;border-color:#FFE0B2;">Zero Advance</span>
+              </div>
+              <div class="pay-details-drawer">
+                Pay in cash or via Google Pay / PhonePe QR code when the courier delivers to your doorstep.
+              </div>
+            </div>
+
+            <!-- Option B: UPI Instant Pay -->
+            <div class="payment-option-card" onclick="selectPaymentMethod(this, 'upi')">
+              <div class="pay-top">
+                <div class="pay-title-group">
+                  <input type="radio" name="payMethod" class="pay-radio" value="upi">
+                  <span class="pay-title">UPI Instant Pay (GPay, PhonePe, Paytm, QR)</span>
+                </div>
+                <span class="pay-badge">&#9889; EXTRA 5% OFF</span>
+              </div>
+              <div class="pay-details-drawer">
+                Pay seamlessly with any UPI App. Enjoy fastest priority dispatch and an extra 5% instant discount!
+              </div>
+            </div>
+
+            <!-- Option C: Debit / Credit Card -->
+            <div class="payment-option-card" onclick="selectPaymentMethod(this, 'card')">
+              <div class="pay-top">
+                <div class="pay-title-group">
+                  <input type="radio" name="payMethod" class="pay-radio" value="card">
+                  <span class="pay-title">Credit / Debit Card (Visa, MasterCard, RuPay)</span>
+                </div>
+                <span class="pay-badge" style="background:#E3F2FD;color:#1565C0;border-color:#BBDEFB;">Bank Grade</span>
+              </div>
+              <div class="pay-details-drawer">
+                Protected by 256-bit bank encryption. Supports all major domestic &amp; international cards.
+              </div>
+            </div>
+
+            <!-- Option D: Net Banking -->
+            <div class="payment-option-card" onclick="selectPaymentMethod(this, 'netbanking')">
+              <div class="pay-top">
+                <div class="pay-title-group">
+                  <input type="radio" name="payMethod" class="pay-radio" value="netbanking">
+                  <span class="pay-title">Net Banking (All Indian Banks)</span>
+                </div>
+              </div>
+              <div class="pay-details-drawer">
+                HDFC, ICICI, SBI, Axis, Kotak, Punjab National Bank, and 50+ banks supported.
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Complete Order CTA Button -->
+          <button type="button" class="place-order-btn" id="placeOrderBtn" onclick="handleCompleteOrder()">
+            <span>PLACE ORDER (CASH ON DELIVERY)</span>
+          </button>
+
+          <!-- Trust Seals -->
+          <div class="checkout-trust-seals">
+            <div class="seal-item">
+              <span>&#128274;</span> 256-Bit SSL Encrypted
+            </div>
+            <div class="seal-item">
+              <span>&#128142;</span> 100% Certified 18K Real Gold
+            </div>
+            <div class="seal-item">
+              <span>&#128260;</span> 2-Day Easy Return / Exchange
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: LIVE ORDER SUMMARY & CART ITEMS -->
+      <div class="checkout-summary-col">
+        <div class="cart-items-card">
+          <div class="cart-card-header">
+            <h3 class="cart-card-title">Order Summary</h3>
+            <span class="cart-count-badge" id="summaryItemCount">1 Item</span>
+          </div>
+
+          <!-- Cart Line Items List -->
+          <div class="cart-items-list" id="cartItemsContainer">
+            <!-- Dynamically populated from window.SarlaxmiCart -->
+          </div>
+
+          <!-- Coupon Code Input -->
+          <div class="coupon-box">
+            <input type="text" class="coupon-input" id="couponInput" placeholder="Promo Code (e.g. SARLAXMI10)">
+            <button type="button" class="coupon-apply-btn" onclick="applyPromoCode()">APPLY</button>
+          </div>
+          <div id="couponMsg" style="font-size:12px; margin-top:6px; display:none;"></div>
+
+          <!-- Bill Rows -->
+          <div class="bill-rows">
+            <div class="bill-row">
+              <span>Items Subtotal</span>
+              <span id="billSubtotal">&#8377; 1,989</span>
+            </div>
+            <div class="bill-row highlight">
+              <span>Pan-India Express Delivery</span>
+              <span>FREE</span>
+            </div>
+            <div class="bill-row highlight">
+              <span>Royal Velvet Box &amp; Certificate</span>
+              <span>FREE (Worth &#8377;250)</span>
+            </div>
+            <div class="bill-row highlight" id="discountRow" style="display:none;">
+              <span id="discountLabel">Promo Discount</span>
+              <span id="discountVal">-&#8377; 0</span>
+            </div>
+            <div class="bill-row">
+              <span>Estimated Taxes</span>
+              <span>Inclusive (GST 3%)</span>
+            </div>
+            <div class="bill-total-row">
+              <span>Total Payable</span>
+              <span class="bill-total-val" id="billTotal">&#8377; 1,989</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Need Help Card -->
+        <div style="background:#FFFFFF;border:1px solid var(--sarlaxmi-border);border-radius:12px;padding:16px;text-align:center;font-size:12.5px;color:#555;">
+          <div style="font-weight:700;color:#222;margin-bottom:4px;">Need help with your order?</div>
+          <div>Call / WhatsApp our concierge: <strong style="color:var(--sarlaxmi-maroon);">+91-7737710399</strong></div>
+          <div style="color:#888;font-size:11.5px;margin-top:2px;">Available Monday to Saturday (10 AM - 8 PM IST)</div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ORDER SUCCESS CELEBRATION MODAL -->
+  <div class="success-modal-overlay" id="orderSuccessModal">
+    <div class="success-modal-card">
+      <div class="success-icon-wrap">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </div>
+      <h2 class="success-title">Order Confirmed!</h2>
+      <p class="success-sub">Thank you, <strong id="successCustomerName">Pooja</strong>! Your order has been placed successfully and is being handcrafted in our signature velvet packaging.</p>
+
+      <div class="order-details-summary">
+        <div class="order-dtl-row">
+          <span style="color:#777;">Order Number:</span>
+          <strong id="successOrderId">SL-948210</strong>
+        </div>
+        <div class="order-dtl-row">
+          <span style="color:#777;">Payment Mode:</span>
+          <strong id="successPaymentMode">Cash on Delivery</strong>
+        </div>
+        <div class="order-dtl-row">
+          <span style="color:#777;">Estimated Delivery:</span>
+          <strong style="color:#2E7D32;">Wednesday, Express Air</strong>
+        </div>
+        <div class="order-dtl-row">
+          <span style="color:#777;">Total Amount:</span>
+          <strong id="successTotalAmount" style="color:var(--sarlaxmi-maroon);">&#8377; 1,989</strong>
+        </div>
+      </div>
+
+      <a href="/" class="success-home-btn" onclick="clearCartAndClose()">Continue Shopping</a>
+    </div>
+  </div>
+
+  <footer class="sarlaxmi-revamped-footer" role="contentinfo">
+    
+    <!-- TOP TRUST PILLARS STRIP -->
+    <div class="sarlaxmi-footer-trust-bar">
+      <div class="sarlaxmi-footer-trust-grid">
+        <div class="sarlaxmi-footer-trust-item">
+          <div class="sarlaxmi-footer-trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <div class="sarlaxmi-footer-trust-text">
+            <h5>100% Certified Jewels</h5>
+            <p>18KT Real Gold & Demi-Fine Quality</p>
+          </div>
+        </div>
+
+        <div class="sarlaxmi-footer-trust-item">
+          <div class="sarlaxmi-footer-trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          </div>
+          <div class="sarlaxmi-footer-trust-text">
+            <h5>Free Insured Shipping</h5>
+            <p>Pan-India Express Safe Transit</p>
+          </div>
+        </div>
+
+        <div class="sarlaxmi-footer-trust-item">
+          <div class="sarlaxmi-footer-trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+          </div>
+          <div class="sarlaxmi-footer-trust-text">
+            <h5>2-Day Easy Return & Exchange</h5>
+            <p>Hassle-Free Pickups within 48 Hours</p>
+          </div>
+        </div>
+
+        <div class="sarlaxmi-footer-trust-item">
+          <div class="sarlaxmi-footer-trust-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <div class="sarlaxmi-footer-trust-text">
+            <h5>Rajasthan Heritage</h5>
+            <p>Handcrafted Master Craftsmanship</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN 4-COLUMN FOOTER BODY -->
+    <div class="sarlaxmi-footer-main">
+      
+      <!-- COL 1: CONTACTS & BRAND STORY -->
+      <div class="sarlaxmi-footer-brand-wrap">
+        <a href="/" class="sarlaxmi-footer-logo-link" aria-label="Sarlaxmi Home">
+          <img src="/assets/sarlaxmi-official-user-logo-tight.png" alt="Sarlaxmi Jewellery Logo" class="sarlaxmi-footer-logo-img">
+        </a>
+        <p class="sarlaxmi-footer-about-text">
+          Sarlaxmi offers premium Demi-fine jewellery and handcrafted royal gold designs for every occasion, celebrating the empowered modern woman.
+        </p>
+        
+        <div class="sarlaxmi-footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          <span><strong>Phone:</strong> <a href="tel:+917737710399">+91-7737710399</a></span>
+        </div>
+
+        <div class="sarlaxmi-footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          <span><strong>Email:</strong> <a href="mailto:sarlaxmijewels@gmail.com">sarlaxmijewels@gmail.com</a></span>
+        </div>
+
+        <div class="sarlaxmi-footer-contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <span><strong>Address:</strong> C-192, Panchsheel nagar, near Bravia residency, Ajmer, Rajasthan. Pincode:- 305004</span>
+        </div>
+      </div>
+
+      <!-- COL 2: SHOP COLLECTIONS -->
+      <div>
+        <h4 class="sarlaxmi-footer-col-title">Collections</h4>
+        <ul class="sarlaxmi-footer-links-list">
+          <li><a href="/collections/rings">Rings & Bands</a></li>
+          <li><a href="/collections/earrings">Earrings & Drops</a></li>
+          <li><a href="/collections/necklaces">Necklaces & Chokers</a></li>
+          <li><a href="/collections/bracelets">Bracelets & Cuffs</a></li>
+          <li><a href="/collections/anklets">Anklets & Payals</a></li>
+          <li><a href="/collections/gold-coins">24K Gold Coins</a></li>
+          <li><a href="/collections/gifting">Gift Your Loved Ones</a></li>
+          <li><a href="/collections/new-arrivals">New Arrivals</a></li>
+        </ul>
+      </div>
+
+      <!-- COL 3: QUICK LINKS & POLICIES -->
+      <div>
+        <h4 class="sarlaxmi-footer-col-title">Quick Links</h4>
+        <ul class="sarlaxmi-footer-links-list">
+          <li><a href="/pages/about-us">About Us</a></li>
+          <li><a href="/pages/contact">Contact Us</a></li>
+          <li><a href="/pages/terms-and-condition">Terms & Conditions</a></li>
+          <li><a href="/pages/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/pages/shipping-policy">Shipping Policy</a></li>
+          <li><a href="/pages/return-and-refunds">2-Day Return & Exchange Policy</a></li>
+          <li><a href="/pages/faqs">Jewellery Care & FAQs</a></li>
+        </ul>
+      </div>
+
+      <!-- COL 4: NEWSLETTER & SOCIAL -->
+      <div>
+        <h4 class="sarlaxmi-footer-col-title">Our Newsletter</h4>
+        <p class="sarlaxmi-footer-news-desc">Join our list and get Latest Updates on Offers & New Launches.</p>
+        
+        <form class="sarlaxmi-footer-subscribe-box" onsubmit="event.preventDefault(); window.handleFooterSubscribe(this);">
+          <input type="email" required placeholder="Your email address" class="sarlaxmi-footer-subscribe-input" aria-label="Subscribe email">
+          <button type="submit" class="sarlaxmi-footer-subscribe-btn">Subscribe</button>
+        </form>
+        <p class="sarlaxmi-footer-spam-note">*Don't worry, we don't spam.</p>
+
+        <!-- SOCIAL ICONS -->
+        <div class="sarlaxmi-footer-socials">
+          <a href="https://facebook.com" class="sarlaxmi-footer-social-btn" target="_blank" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+          <a href="https://instagram.com" class="sarlaxmi-footer-social-btn" target="_blank" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a href="https://wa.me/917737710399" class="sarlaxmi-footer-social-btn" target="_blank" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM COPYRIGHT & PAYMENT BAR -->
+    <div class="sarlaxmi-footer-bottom">
+      <div class="sarlaxmi-footer-bottom-container">
+        <div>Copyright © 2026 SarLaxmi Jewellery. All rights reserved.</div>
+        
+        <div class="sarlaxmi-footer-payments">
+          
+          <span class="sarlaxmi-payment-pill">UPI</span>
+          <span class="sarlaxmi-payment-pill">VISA</span>
+          <span class="sarlaxmi-payment-pill">MASTERCARD</span>
+          <span class="sarlaxmi-payment-pill">RUPAY</span>
+          <span class="sarlaxmi-payment-pill">NETBANKING</span>
+          <span class="sarlaxmi-payment-pill">COD</span>
+        </div>
+
+        <button type="button" class="sarlaxmi-back-to-top" id="sarlaxmiBackToTop" aria-label="Back to top" title="Scroll to top">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+        </button>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Master Checkout Engine -->
+  <script>
+    let activePayment = 'cod';
+    let appliedDiscountPct = 0;
+
+    function getCart() {
+      try {
+        const stored = localStorage.getItem('sarlaxmi_cart');
+        if (stored) return JSON.parse(stored);
+      } catch (e) {}
+      
+      // Default sample item if empty
+      return [{
+        id: 'moon-sun-heavy-boho-necklace',
+        title: 'Moon Sun Heavy Boho Necklace',
+        price: 1989,
+        image: 'https://cdn.shopify.com/s/files/1/0639/6041/6390/files/FullSizeRender_0eba1596-bf2d-469e-bead-10c988ec3deb.jpg?v=1774924545',
+        qty: 1
+      }];
+    }
+
+    function saveCart(cart) {
+      try {
+        localStorage.setItem('sarlaxmi_cart', JSON.stringify(cart));
+      } catch (e) {}
+      if (window.SarlaxmiCart && typeof window.SarlaxmiCart.updateCountUI === 'function') {
+        window.SarlaxmiCart.updateCountUI();
+      }
+    }
+
+    function renderCheckoutSummary() {
+      const cart = getCart();
+      const container = document.getElementById('cartItemsContainer');
+      const countBadge = document.getElementById('summaryItemCount');
+
+      const totalItems = cart.reduce((sum, item) => sum + (item.qty || 1), 0);
+      countBadge.textContent = `${totalItems} ${totalItems === 1 ? 'Item' : 'Items'}`;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div style="text-align:center;padding:30px 10px;color:#777;">
+            <p style="margin-bottom:12px;font-size:14px;">Your bag is currently empty.</p>
+            <a href="/" style="display:inline-block;padding:8px 20px;background:var(--sarlaxmi-maroon);color:#fff;border-radius:50px;text-decoration:none;font-size:12px;font-weight:700;">EXPLORE JEWELLERY</a>
+          </div>
+        `;
+        document.getElementById('billSubtotal').textContent = '&#8377; 0';
+        document.getElementById('billTotal').textContent = '&#8377; 0';
+        return;
+      }
+
+      let subtotal = 0;
+      container.innerHTML = cart.map((item, idx) => {
+        const itemTotal = item.price * (item.qty || 1);
+        subtotal += itemTotal;
+        const img = item.image || item.img || '/assets/package-love-you.png';
+
+        return `
+          <div class="cart-item-row">
+            <div class="cart-item-img-wrap">
+              <img src="${img}" alt="${item.title}" class="cart-item-img">
+            </div>
+            <div class="cart-item-info">
+              <div class="cart-item-title">${item.title}</div>
+              <div class="cart-item-badge">18K REAL GOLD • WATERPROOF</div>
+              <div class="cart-item-price">&#8377; ${(item.price).toLocaleString('en-IN')}</div>
+            </div>
+            <div class="cart-item-qty-ctrl">
+              <button type="button" class="cart-qty-btn" onclick="updateItemQty(${idx}, -1)">&minus;</button>
+              <span class="cart-qty-num">${item.qty || 1}</span>
+              <button type="button" class="cart-qty-btn" onclick="updateItemQty(${idx}, 1)">&plus;</button>
+            </div>
+            <button type="button" class="cart-remove-btn" title="Remove Item" onclick="removeItem(${idx})">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      // Calculations
+      document.getElementById('billSubtotal').innerHTML = `&#8377; ${subtotal.toLocaleString('en-IN')}`;
+
+      let discountAmount = 0;
+      if (appliedDiscountPct > 0) {
+        discountAmount = Math.round(subtotal * (appliedDiscountPct / 100));
+        document.getElementById('discountRow').style.display = 'flex';
+        document.getElementById('discountVal').innerHTML = `-&#8377; ${discountAmount.toLocaleString('en-IN')}`;
+      } else {
+        document.getElementById('discountRow').style.display = 'none';
+      }
+
+      // Extra 5% off on UPI
+      if (activePayment === 'upi') {
+        const upiDiscount = Math.round(subtotal * 0.05);
+        discountAmount += upiDiscount;
+        document.getElementById('discountRow').style.display = 'flex';
+        document.getElementById('discountLabel').textContent = 'UPI 5% Prepaid Savings';
+        document.getElementById('discountVal').innerHTML = `-&#8377; ${discountAmount.toLocaleString('en-IN')}`;
+      }
+
+      const grandTotal = Math.max(0, subtotal - discountAmount);
+      document.getElementById('billTotal').innerHTML = `&#8377; ${grandTotal.toLocaleString('en-IN')}`;
+
+      // Update CTA button text
+      const btn = document.getElementById('placeOrderBtn');
+      if (activePayment === 'cod') {
+        btn.innerHTML = `<span>PLACE ORDER (CASH ON DELIVERY) • &#8377; ${grandTotal.toLocaleString('en-IN')}</span>`;
+      } else if (activePayment === 'upi') {
+        btn.innerHTML = `<span>PAY VIA UPI &amp; COMPLETE ORDER • &#8377; ${grandTotal.toLocaleString('en-IN')}</span>`;
+      } else {
+        btn.innerHTML = `<span>PAY &#8377; ${grandTotal.toLocaleString('en-IN')} &amp; COMPLETE ORDER</span>`;
+      }
+    }
+
+    function updateItemQty(idx, delta) {
+      const cart = getCart();
+      if (!cart[idx]) return;
+      cart[idx].qty = Math.max(1, (cart[idx].qty || 1) + delta);
+      saveCart(cart);
+      renderCheckoutSummary();
+    }
+
+    function removeItem(idx) {
+      const cart = getCart();
+      cart.splice(idx, 1);
+      saveCart(cart);
+      renderCheckoutSummary();
+    }
+
+    function selectAddressType(btn) {
+      document.querySelectorAll('.type-chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function selectPaymentMethod(cardEl, method) {
+      activePayment = method;
+      document.querySelectorAll('.payment-option-card').forEach(c => c.classList.remove('active'));
+      cardEl.classList.add('active');
+
+      const radio = cardEl.querySelector('.pay-radio');
+      if (radio) radio.checked = true;
+
+      renderCheckoutSummary();
+    }
+
+    function handlePincodeAutoDetect(val) {
+      if (val.length === 6 && /^\d+$/.test(val)) {
+        const cityInput = document.getElementById('custCity');
+        const stateSelect = document.getElementById('custState');
+        if (val.startsWith('11')) {
+          cityInput.value = 'New Delhi';
+          stateSelect.value = 'Delhi';
+        } else if (val.startsWith('40')) {
+          cityInput.value = 'Mumbai';
+          stateSelect.value = 'Maharashtra';
+        } else if (val.startsWith('56')) {
+          cityInput.value = 'Bengaluru';
+          stateSelect.value = 'Karnataka';
+        } else if (val.startsWith('30')) {
+          cityInput.value = 'Jaipur';
+          stateSelect.value = 'Rajasthan';
+        }
+      }
+    }
+
+    function applyPromoCode() {
+      const code = document.getElementById('couponInput').value.trim().toUpperCase();
+      const msg = document.getElementById('couponMsg');
+      if (code === 'SARLAXMI10') {
+        appliedDiscountPct = 10;
+        msg.style.display = 'block';
+        msg.style.color = '#2E7D32';
+        msg.textContent = '✓ 10% Royal Privilege Discount applied!';
+      } else if (code === 'FIRST15') {
+        appliedDiscountPct = 15;
+        msg.style.display = 'block';
+        msg.style.color = '#2E7D32';
+        msg.textContent = '✓ 15% First Order Special applied!';
+      } else {
+        msg.style.display = 'block';
+        msg.style.color = '#C62828';
+        msg.textContent = '⚠ Invalid coupon code. Try SARLAXMI10';
+      }
+      renderCheckoutSummary();
+    }
+
+    function handleCompleteOrder() {
+      const mobile = document.getElementById('custMobile').value.trim();
+      const name = document.getElementById('custName').value.trim();
+      const pincode = document.getElementById('custPincode').value.trim();
+      const flat = document.getElementById('custFlat').value.trim();
+
+      if (!mobile || mobile.length < 10) {
+        alert('Please enter a valid 10-digit mobile phone number for delivery updates.');
+        document.getElementById('custMobile').focus();
+        return;
+      }
+      if (!name) {
+        alert('Please enter your full name for recipient verification.');
+        document.getElementById('custName').focus();
+        return;
+      }
+      if (!pincode || pincode.length !== 6) {
+        alert('Please enter a valid 6-digit delivery pincode.');
+        document.getElementById('custPincode').focus();
+        return;
+      }
+      if (!flat) {
+        alert('Please enter your house/flat number and building address.');
+        document.getElementById('custFlat').focus();
+        return;
+      }
+
+      // Display Success Modal
+      const modal = document.getElementById('orderSuccessModal');
+      const orderId = 'SL-' + Math.floor(100000 + Math.random() * 900000);
+      document.getElementById('successOrderId').textContent = orderId;
+      document.getElementById('successCustomerName').textContent = name.split(' ')[0] || 'Valued Customer';
+      document.getElementById('successPaymentMode').textContent = activePayment === 'cod' ? 'Cash on Delivery (COD)' : activePayment.toUpperCase();
+      document.getElementById('successTotalAmount').innerHTML = document.getElementById('billTotal').innerHTML;
+
+      modal.style.display = 'flex';
+    }
+
+    function clearCartAndClose() {
+      localStorage.removeItem('sarlaxmi_cart');
+      window.location.href = '/';
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderCheckoutSummary();
+    });
+  </script>
+</body>
+</html>

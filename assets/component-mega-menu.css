@@ -1,0 +1,1392 @@
+/* ==========================================================================
+   SARLAXMI OFFICIAL LUXURY HEADER & ULTRA-SMOOTH MEGA MENU
+   100% RESPONSIVE: MOBILE • TABLET • LAPTOP • DESKTOP
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. TOP WINE BAR (#701424)
+   -------------------------------------------------------------------------- */
+.sarlaxmi-top-bar {
+  background-color: #701424; /* Official Sarlaxmi Wine Maroon */
+  color: #ffffff;
+  padding: 0.75rem 0;
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  z-index: 101;
+}
+
+.sarlaxmi-top-bar-inner {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  max-width: 1440px !important;
+  margin: 0 auto !important;
+  padding-left: 4rem !important;
+  padding-right: 4rem !important;
+  box-sizing: border-box !important;
+}
+
+.sarlaxmi-top-left {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.sarlaxmi-top-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.sarlaxmi-top-divider {
+  color: rgba(255, 255, 255, 0.35);
+  font-weight: 300;
+}
+
+.sarlaxmi-top-right {
+  display: flex;
+  align-items: center;
+  gap: 2.2rem;
+}
+
+.sarlaxmi-top-link {
+  color: #ffffff !important;
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.15rem;
+  white-space: nowrap;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.sarlaxmi-top-link:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+/* --------------------------------------------------------------------------
+   2. MAIN HEADER (LOGO LEFT | NAV CENTER | ICONS RIGHT)
+   -------------------------------------------------------------------------- */
+/* Ensure the Header section and Header Group always have the absolute highest stacking context */
+.shopify-section-group-header-group,
+#shopify-section-header,
+.section-header,
+sticky-header,
+.header-wrapper {
+  background: #ffffff !important;
+  border-bottom: 1px solid #ECE7E1 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02) !important;
+  position: relative !important;
+  z-index: 9999999 !important;
+}
+
+/* Background Dimming Scrim (Cinema Focus Theater Mode on Hover) */
+.header-wrapper::after {
+  content: '';
+  position: fixed;
+  top: 100%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100vh;
+  background: rgba(20, 5, 8, 0.32);
+  backdrop-filter: blur(5px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.35s ease;
+  z-index: 80;
+}
+
+.header-wrapper:has(header-menu:hover)::after,
+.header-wrapper:has(.mega-menu[open])::after {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Tanishq-Style 2-Row Header Layout on Desktop */
+@media screen and (min-width: 990px) {
+  .header--middle-left {
+    display: grid !important;
+    grid-template-columns: auto 1fr auto !important;
+    grid-template-rows: auto auto !important;
+    align-items: center !important;
+    row-gap: 1.4rem !important;
+    column-gap: 3rem !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: 1.6rem 4rem 1.2rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .header--middle-left .header__heading {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    justify-self: start !important;
+  }
+
+  .sarlaxmi-header-search-wrap {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    width: 100% !important;
+    max-width: 580px !important;
+    justify-self: center !important;
+  }
+
+  .header--middle-left .header__icons {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 1.6rem !important;
+  }
+
+  /* Row 2: CaratLane-Style Solid Deep Wine Category Navigation Strip */
+  .header--middle-left .header__inline-menu {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    width: 100vw !important;
+    margin-left: calc(-50vw + 50%) !important;
+    margin-right: calc(-50vw + 50%) !important;
+    background: #701424 !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 0 !important;
+    border-top: none !important;
+    box-shadow: 0 4px 15px rgba(112, 20, 36, 0.2) !important;
+  }
+}
+
+@media screen and (max-width: 989px) {
+  .header--middle-left {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 1rem 1.6rem !important;
+    width: 100% !important;
+  }
+  .header--middle-left .header__inline-menu {
+    display: none !important;
+  }
+  .sarlaxmi-header-search-wrap {
+    display: none !important;
+  }
+  .sarlaxmi-header-utility-link[title="Stores"] {
+    display: none !important;
+  }
+  .sarlaxmi-header-icon-label {
+    display: none !important;
+  }
+  .sarlaxmi-header-utility-link {
+    padding: 0.4rem !important;
+  }
+  .header__icons {
+    display: flex !important;
+    align-items: center !important;
+    gap: 0.6rem !important;
+  }
+}
+
+/* Tanishq Luxury Search Bar */
+.sarlaxmi-header-search-wrap {
+  width: 100%;
+}
+
+.sarlaxmi-header-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.sarlaxmi-header-search__input {
+  width: 100%;
+  height: 44px;
+  background: #FAF6F2;
+  border: 1px solid rgba(198, 154, 87, 0.45);
+  border-radius: 30px;
+  padding: 0 4.8rem 0 2.2rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.3rem;
+  color: #120306;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.sarlaxmi-header-search__input:focus {
+  background: #FFFFFF;
+  border-color: #701424;
+  box-shadow: 0 0 16px rgba(112, 20, 36, 0.12);
+}
+
+.sarlaxmi-header-search__input::placeholder {
+  color: #888888;
+  font-weight: 400;
+}
+
+.sarlaxmi-header-search__submit {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #701424;
+  border: none;
+  color: #FAF6F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.sarlaxmi-header-search__submit:hover {
+  background: #C69A57;
+  color: #120306;
+  transform: translateY(-50%) scale(1.08);
+}
+
+/* Utility Links */
+.sarlaxmi-header-utility-link {
+  display: inline-flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+  color: #120306 !important;
+  padding: 0.3rem 0.6rem !important;
+  position: relative !important;
+  transition: all 0.25s ease !important;
+}
+
+.sarlaxmi-header-utility-link:hover {
+  color: #701424 !important;
+  transform: translateY(-2px) !important;
+}
+
+.sarlaxmi-header-icon-label {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-top: 0.3rem;
+  color: #555555;
+  transition: color 0.2s ease;
+}
+
+.sarlaxmi-header-utility-link:hover .sarlaxmi-header-icon-label {
+  color: #701424;
+}
+
+/* Official Sarlaxmi Brand Logo */
+.header--middle-left .header__heading,
+.header--middle-left .header__heading-link {
+  flex: 0 0 auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-decoration: none !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.sarlaxmi-official-brand {
+  display: flex !important;
+  align-items: center !important;
+}
+
+.sarlaxmi-official-logo-img {
+  height: 50px !important;
+  width: auto !important;
+  object-fit: contain !important;
+  display: block !important;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sarlaxmi-official-brand:hover .sarlaxmi-official-logo-img {
+  transform: scale(1.03);
+}
+
+/* Center Desktop Navigation Menu */
+.header--middle-left .header__inline-menu {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 1.5rem !important;
+}
+
+.header__inline-menu .list-menu--inline {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: clamp(0.4rem, 0.9vw, 1.2rem) !important;
+  align-items: center !important;
+  white-space: nowrap !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.header__inline-menu .header__menu-item {
+  color: #FAF6F2 !important;
+  font-size: 1.18rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  padding: 0.8rem 0.95rem !important;
+  text-decoration: none !important;
+  position: relative !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  transition: all 0.25s ease !important;
+}
+
+.header__inline-menu .header__menu-item:hover,
+.header__inline-menu summary[aria-expanded="true"] .header__menu-item,
+.header__inline-menu .header__active-menu-item {
+  color: #FFFFFF !important;
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Elegant Animated Sliding Underline */
+.header__inline-menu .header__menu-item::after {
+  content: '' !important;
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 50% !important;
+  width: 0 !important;
+  height: 3px !important;
+  background-color: #C69A57 !important;
+  transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1), left 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.header__inline-menu .header__menu-item:hover::after,
+.header__inline-menu summary[aria-expanded="true"] .header__menu-item::after,
+.header__inline-menu .header__active-menu-item::after {
+  width: 100% !important;
+  left: 0 !important;
+}
+
+/* Caret Chevron Animation */
+.nav-caret {
+  display: inline-flex;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.8) !important;
+  margin-top: 1px;
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s ease;
+}
+
+details[open] .nav-caret,
+header-menu:hover .nav-caret {
+  transform: rotate(180deg);
+  color: #701424;
+}
+
+/* Right: Icons */
+.header--middle-left .header__icons {
+  flex: 0 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 2rem !important;
+}
+
+.header__icon {
+  position: relative !important;
+  color: #222222 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 36px !important;
+  height: 36px !important;
+  padding: 0 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease, transform 0.2s ease !important;
+}
+
+.header__icon svg {
+  width: 22px !important;
+  height: 22px !important;
+  stroke: #222222 !important;
+  stroke-width: 1.6 !important;
+}
+
+.header__icon:hover {
+  color: #701424 !important;
+  transform: translateY(-1px) !important;
+}
+
+.header__icon:hover svg {
+  stroke: #701424 !important;
+}
+
+.sarlaxmi-header-badge {
+  position: absolute !important;
+  top: 1px !important;
+  right: 0px !important;
+  background-color: #A94356 !important;
+  color: #ffffff !important;
+  border-radius: 50% !important;
+  width: 16px !important;
+  height: 16px !important;
+  font-size: 9.5px !important;
+  font-weight: 700 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+}
+
+/* --------------------------------------------------------------------------
+   3. ULTRA-LUXURY MEGA MENU DROPDOWN & 3D ANIMATION
+   -------------------------------------------------------------------------- */
+.mega-menu {
+  position: static !important;
+}
+
+/* Keep details content rendered in DOM layout tree so CSS transitions interpolate 100% smoothly */
+details.mega-menu > summary ~ * {
+  display: block !important;
+}
+
+.mega-menu__content.sarlaxmi-mega-menu {
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  top: 100% !important;
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  border-top: 1px solid #ECE7E1 !important;
+  border-bottom: 2px solid #701424 !important;
+  box-shadow: 0 45px 100px -15px rgba(112, 20, 36, 0.22), 0 25px 50px rgba(0, 0, 0, 0.12) !important;
+  padding: 3.8rem 0 0 !important;
+  z-index: 99999999 !important;
+  
+  /* Initial hidden state */
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transform: perspective(1200px) rotateX(-6deg) translateY(-12px) scale(0.99) !important;
+  transform-origin: top center !important;
+  
+  /* Fluid bidirectional transition */
+  transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              visibility 0.35s ease !important;
+  backdrop-filter: blur(16px) !important;
+}
+
+/* Top Wine & Gold Ribbon Accent Glow with Animated Sheen */
+.mega-menu__content.sarlaxmi-mega-menu::after {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 2.5px !important;
+  background: linear-gradient(90deg, #701424 0%, #D4AF37 25%, #FFF0D0 50%, #D4AF37 75%, #701424 100%) !important;
+  background-size: 200% 100% !important;
+  opacity: 0 !important;
+  transform: scaleX(0) !important;
+  transform-origin: center !important;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease !important;
+}
+
+.mega-menu[open] .mega-menu__content.sarlaxmi-mega-menu::after,
+header-menu:hover .mega-menu__content.sarlaxmi-mega-menu::after {
+  opacity: 1 !important;
+  transform: scaleX(1) !important;
+  animation: goldSheenSlide 3s infinite linear !important;
+}
+
+@keyframes goldSheenSlide {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 200% 0%; }
+}
+
+/* Invisible Hover Bridge (No accidental gap closing) */
+.mega-menu__content.sarlaxmi-mega-menu::before {
+  content: '' !important;
+  position: absolute !important;
+  top: -24px !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 24px !important;
+  background: transparent !important;
+}
+
+/* Open Mega Menu State */
+.mega-menu[open] .mega-menu__content.sarlaxmi-mega-menu,
+header-menu:hover .mega-menu__content.sarlaxmi-mega-menu {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: perspective(1200px) rotateX(0deg) translateY(0) scale(1) !important;
+  pointer-events: auto !important;
+}
+
+/* Staggered Cascade for Columns and Cards */
+.mega-menu[open] .sarlaxmi-menu-col:nth-child(1),
+header-menu:hover .sarlaxmi-menu-col:nth-child(1) {
+  animation: luxuryCascade 0.42s cubic-bezier(0.16, 1, 0.3, 1) 0.04s both;
+}
+
+.mega-menu[open] .sarlaxmi-menu-col:nth-child(2),
+header-menu:hover .sarlaxmi-menu-col:nth-child(2) {
+  animation: luxuryCascade 0.42s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+}
+
+.mega-menu[open] .sarlaxmi-menu-col:nth-child(3),
+header-menu:hover .sarlaxmi-menu-col:nth-child(3) {
+  animation: luxuryCascade 0.42s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both;
+}
+
+.mega-menu[open] .sarlaxmi-promo-card:nth-of-type(1),
+header-menu:hover .sarlaxmi-promo-card:nth-of-type(1) {
+  animation: luxuryCascade 0.46s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
+}
+
+.mega-menu[open] .sarlaxmi-promo-card:nth-of-type(2),
+header-menu:hover .sarlaxmi-promo-card:nth-of-type(2) {
+  animation: luxuryCascade 0.46s cubic-bezier(0.16, 1, 0.3, 1) 0.20s both;
+}
+
+.mega-menu[open] .sarlaxmi-usp-bar,
+header-menu:hover .sarlaxmi-usp-bar {
+  animation: luxuryCascade 0.4s cubic-bezier(0.16, 1, 0.3, 1) 0.24s both;
+}
+
+@keyframes luxuryCascade {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+    filter: blur(5px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0px);
+  }
+}
+
+.sarlaxmi-mega-grid {
+  display: grid !important;
+  grid-template-columns: 1fr 1.2fr 1fr 1.35fr 1.35fr !important;
+  gap: 3.2rem !important;
+  align-items: flex-start !important;
+  padding-bottom: 3.8rem !important;
+  max-width: 1440px !important;
+  margin: 0 auto !important;
+  padding-left: 4rem !important;
+  padding-right: 4rem !important;
+  box-sizing: border-box !important;
+}
+
+/* Category Columns */
+.sarlaxmi-col-heading {
+  font-size: 1.18rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.1em !important;
+  color: #701424 !important;
+  margin: 0 0 1.8rem !important;
+  text-transform: uppercase !important;
+  position: relative !important;
+  padding-bottom: 0.6rem !important;
+}
+
+.sarlaxmi-col-heading::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 24px;
+  height: 1.5px;
+  background-color: #C69A57; /* Gold accent indicator */
+}
+
+.sarlaxmi-col-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.sarlaxmi-col-list li {
+  margin-bottom: 0.95rem !important;
+}
+
+/* Category Links with Sparkle Glide & Aura */
+.sarlaxmi-menu-link {
+  color: #333333 !important;
+  font-size: 1.35rem !important;
+  font-weight: 400 !important;
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.6rem !important;
+  position: relative !important;
+  padding: 0.35rem 0.8rem 0.35rem 0 !important;
+  border-radius: 6px !important;
+  transition: color 0.22s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), padding-left 0.25s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.22s ease !important;
+}
+
+.sarlaxmi-menu-link::before {
+  content: '✦' !important;
+  font-size: 10px !important;
+  color: #C69A57 !important;
+  position: absolute !important;
+  left: 4px !important;
+  opacity: 0 !important;
+  transform: scale(0) rotate(-45deg) !important;
+  transition: opacity 0.2s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.sarlaxmi-menu-link:hover {
+  color: #701424 !important;
+  padding-left: 18px !important;
+  background-color: rgba(112, 20, 36, 0.04) !important;
+  transform: translateX(4px) !important;
+}
+
+.sarlaxmi-menu-link:hover::before {
+  opacity: 1 !important;
+  transform: scale(1) rotate(0deg) !important;
+}
+
+.menu-emoji {
+  font-size: 1.4rem !important;
+  line-height: 1 !important;
+  display: inline-block !important;
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.sarlaxmi-menu-link:hover .menu-emoji {
+  transform: scale(1.3) rotate(-8deg) !important;
+}
+
+/* Promotional Showcase Cards with Shimmer Flare */
+.sarlaxmi-promo-card {
+  background: #ffffff !important;
+  border: 1px solid #ECE7E1 !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  position: relative !important;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.35s ease !important;
+}
+
+.sarlaxmi-promo-card:hover {
+  transform: translateY(-6px) scale(1.015) !important;
+  box-shadow: 0 20px 45px -10px rgba(112, 20, 36, 0.16), 0 10px 20px -5px rgba(0, 0, 0, 0.04) !important;
+  border-color: #D4AF37 !important;
+}
+
+.sarlaxmi-card-img-wrap {
+  width: 100% !important;
+  aspect-ratio: 4 / 3 !important;
+  overflow: hidden !important;
+  background: #f7f3ee !important;
+  position: relative !important;
+}
+
+.sarlaxmi-card-img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.sarlaxmi-promo-card:hover .sarlaxmi-card-img {
+  transform: scale(1.08) !important;
+}
+
+/* Diagonal Luxury Glare on Card Hover */
+.sarlaxmi-card-img-wrap::after {
+  content: '';
+  position: absolute;
+  top: -60%;
+  left: -70%;
+  width: 50%;
+  height: 220%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.45) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: rotate(35deg);
+  transition: left 0.8s ease;
+  pointer-events: none;
+}
+
+.sarlaxmi-promo-card:hover .sarlaxmi-card-img-wrap::after {
+  left: 150%;
+}
+
+.sarlaxmi-card-body {
+  padding: 1.8rem 1.6rem 2rem !important;
+  text-align: center !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+}
+
+.sarlaxmi-card-title {
+  font-family: 'Playfair Display', Georgia, serif !important;
+  font-size: 1.45rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.08em !important;
+  color: #701424 !important;
+  margin: 0 0 0.6rem !important;
+  text-transform: uppercase !important;
+}
+
+.sarlaxmi-card-desc {
+  font-size: 1.2rem !important;
+  color: #666666 !important;
+  margin: 0 0 1.6rem !important;
+  line-height: 1.4 !important;
+  max-width: 220px !important;
+}
+
+.sarlaxmi-card-btn {
+  background: linear-gradient(135deg, #701424 0%, #87192C 100%) !important;
+  color: #ffffff !important;
+  font-size: 1.15rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.05em !important;
+  padding: 1rem 1.8rem !important;
+  border-radius: 6px !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  box-shadow: 0 4px 12px rgba(112, 20, 36, 0.15) !important;
+}
+
+.sarlaxmi-card-btn:hover {
+  background: linear-gradient(135deg, #500a16 0%, #701424 100%) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(112, 20, 36, 0.32), 0 0 10px rgba(198, 154, 87, 0.25) !important;
+}
+
+/* Bottom USP / Trust Bar */
+.sarlaxmi-usp-bar {
+  background-color: #FAF6F2 !important;
+  border-top: 1px solid #EDE6DE !important;
+  padding: 1.4rem 0 !important;
+}
+
+.sarlaxmi-usp-inner {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4.8rem !important;
+  max-width: 1440px !important;
+  margin: 0 auto !important;
+  padding: 0 2rem !important;
+}
+
+.sarlaxmi-usp-item {
+  color: #444444 !important;
+  font-size: 1.18rem !important;
+  font-weight: 500 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.8rem !important;
+}
+
+.sarlaxmi-usp-item svg {
+  color: #701424 !important;
+}
+
+/* --------------------------------------------------------------------------
+   4. MOBILE DRAWER NAVIGATION MENU
+   -------------------------------------------------------------------------- */
+.menu-drawer {
+  background-color: #FFF9F5 !important;
+}
+
+.menu-drawer__inner-container {
+  background-color: #FFF9F5 !important;
+}
+
+.menu-drawer__menu li {
+  border: none !important;
+}
+
+.menu-drawer__menu-item {
+  color: #1a1a1a !important;
+  font-size: 1.55rem !important;
+  font-weight: 500 !important;
+  padding: 1.1rem 3rem !important;
+  letter-spacing: 0.01em !important;
+  display: flex !important;
+  align-items: center !important;
+  transition: color 0.2s ease, background-color 0.2s ease !important;
+}
+
+.menu-drawer__menu-item:hover {
+  color: #701424 !important;
+  background-color: rgba(112, 20, 36, 0.04) !important;
+}
+
+/* --------------------------------------------------------------------------
+   5. COMPREHENSIVE RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+
+/* LAPTOPS (990px to 1280px) */
+@media screen and (min-width: 990px) and (max-width: 1280px) {
+  .sarlaxmi-top-bar-inner {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+  .header--middle-left {
+    padding: 1.2rem 2rem !important;
+  }
+  .header__inline-menu .list-menu--inline {
+    gap: 1.6rem !important;
+  }
+  .header__inline-menu .header__menu-item {
+    font-size: 1.2rem !important;
+    letter-spacing: 0.03em !important;
+  }
+  .sarlaxmi-mega-grid {
+    grid-template-columns: 1fr 1.1fr 1fr 1.2fr 1.2fr !important;
+    gap: 1.8rem !important;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+  .sarlaxmi-usp-inner {
+    gap: 2.4rem !important;
+  }
+}
+
+/* ==========================================================================
+   RESPONSIVE HEADER: TABLET & MOBILE (< 990px)
+   ========================================================================== */
+@media screen and (max-width: 989px) {
+  /* HIDE DESKTOP INLINE MENU AND MEGA MENU ON SCREENS < 990px */
+  .header__inline-menu,
+  .mega-menu__content.sarlaxmi-mega-menu,
+  .header--middle-left .header__inline-menu {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  /* 1-Row Responsive Header Bar (Hamburger Left | Centered Logo | Icons Right) */
+  .header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    position: relative !important;
+    padding: 0.8rem 1.6rem !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    min-height: 56px !important;
+  }
+
+  header-drawer {
+    display: flex !important;
+    align-items: center !important;
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+    z-index: 10 !important;
+  }
+
+  .header__heading,
+  .header__heading-link {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    z-index: 5 !important;
+  }
+
+  .sarlaxmi-official-logo-img {
+    height: 38px !important;
+    width: auto !important;
+    display: block !important;
+  }
+
+  .header__icons {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 1.2rem !important;
+    flex: 0 0 auto !important;
+    margin-left: auto !important;
+    z-index: 10 !important;
+  }
+
+  /* Kill unwanted grey background in details summary */
+  header-drawer summary::before,
+  .menu-drawer-container summary::before,
+  .js details[open]:not(.menu-opening) > summary::before {
+    display: none !important;
+    background: transparent !important;
+  }
+}
+
+/* Tablet Only Adjustments (750px - 989px) */
+@media screen and (min-width: 750px) and (max-width: 989px) {
+  .sarlaxmi-top-bar-inner {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+  .header {
+    padding: 1rem 2.4rem !important;
+  }
+  .sarlaxmi-official-logo-img {
+    height: 42px !important;
+  }
+}
+
+/* Mobile Only Adjustments (< 750px) */
+@media screen and (max-width: 749px) {
+  .sarlaxmi-top-bar {
+    padding: 0.65rem 0 !important;
+  }
+  .sarlaxmi-top-bar-inner {
+    padding-left: 1.4rem !important;
+    padding-right: 1.4rem !important;
+    justify-content: center !important;
+  }
+  .sarlaxmi-top-left {
+    justify-content: center !important;
+    width: 100% !important;
+  }
+  .sarlaxmi-top-item {
+    font-size: 1.1rem !important;
+    text-align: center !important;
+    white-space: normal !important;
+    line-height: 1.3 !important;
+  }
+  .sarlaxmi-top-divider,
+  .sarlaxmi-top-right {
+    display: none !important;
+  }
+  .sarlaxmi-official-logo-img {
+    height: 34px !important;
+  }
+  .header {
+    padding: 0.7rem 1.2rem !important;
+  }
+  .header__icons {
+    gap: 0.8rem !important;
+  }
+}
+
+/* Tanishq Luxury Announcement Bar */
+.utility-bar {
+  background: #701424 !important;
+  color: #FAF6F2 !important;
+  border-bottom: 1px solid rgba(198, 154, 87, 0.4) !important;
+  padding: 0.4rem 0 !important;
+}
+
+.announcement-bar__message {
+  color: #FAF6F2 !important;
+  font-family: 'Century Gothic', -apple-system, sans-serif !important;
+  font-size: 1.18rem !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.04em !important;
+  text-align: center !important;
+  margin: 0 !important;
+}
+
+
+/* ==========================================================================
+   CARATLANE SIGNATURE HEADER ELEMENTS
+   - Utility Pills: Treasure Chest (NEW badge), Stores, eGold
+   - Pincode & Delivery prompt
+   - Language & Flag selector
+   - Active highlight underline (e.g. on Mangalsutras)
+   ========================================================================== */
+
+.cl-utility-pill {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.6rem !important;
+  padding: 0.65rem 1.2rem !important;
+  border-radius: 50px !important;
+  border: 1px solid rgba(112, 20, 36, 0.25) !important;
+  background: #FAF6F2 !important;
+  color: #120306 !important;
+  font-family: 'Century Gothic', -apple-system, sans-serif !important;
+  font-size: 1.15rem !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  position: relative !important;
+  transition: all 0.25s ease !important;
+  box-sizing: border-box !important;
+}
+
+.cl-utility-pill:hover {
+  background: #FFFFFF !important;
+  border-color: #701424 !important;
+  box-shadow: 0 4px 12px rgba(112, 20, 36, 0.12) !important;
+  transform: translateY(-1px) !important;
+}
+
+.cl-utility-pill--treasure {
+  border-color: rgba(112, 20, 36, 0.4) !important;
+  background: linear-gradient(135deg, #FAF6F2 0%, #F5EEF0 100%) !important;
+}
+
+.cl-utility-pill--gold {
+  border-color: rgba(198, 154, 87, 0.5) !important;
+  background: linear-gradient(135deg, #FFFDF8 0%, #FAF4E8 100%) !important;
+}
+
+.cl-pill-badge {
+  position: absolute !important;
+  top: -8px !important;
+  right: 12px !important;
+  background: #DE3163 !important;
+  color: #ffffff !important;
+  font-size: 0.8rem !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.05em !important;
+  padding: 0.15rem 0.5rem !important;
+  border-radius: 10px !important;
+  box-shadow: 0 2px 6px rgba(222, 49, 99, 0.4) !important;
+}
+
+.cl-pill-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #701424 !important;
+}
+
+.cl-pincode-block {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  line-height: 1.2 !important;
+  padding: 0 0.8rem !important;
+}
+
+.cl-pincode-hint {
+  font-size: 0.95rem !important;
+  color: #888888 !important;
+  font-weight: 500 !important;
+}
+
+.cl-pincode-btn {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  color: #DE3163 !important;
+  font-family: inherit !important;
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  text-decoration: underline !important;
+}
+
+.cl-pincode-btn:hover {
+  color: #701424 !important;
+}
+
+.cl-lang-pill {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  padding: 0.6rem 0.9rem !important;
+  border-radius: 6px !important;
+  background: rgba(0, 0, 0, 0.04) !important;
+  font-size: 1.15rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+}
+
+.header__inline-menu .header__menu-item {
+  font-size: 1.2rem !important;
+  padding: 0.95rem 1.3rem !important;
+  letter-spacing: 0.02em !important;
+  text-transform: capitalize !important;
+  font-weight: 500 !important;
+}
+
+.header__menu-item--highlight {
+  position: relative !important;
+}
+
+.cl-active-indicator {
+  position: absolute !important;
+  bottom: 0 !important;
+  left: 15% !important;
+  right: 15% !important;
+  height: 3px !important;
+  background: #FF69B4 !important;
+  border-radius: 3px 3px 0 0 !important;
+}
+
+
+/* Responsive & Perfect Fit for Navigation Bar */
+.header--middle-left .header__inline-menu {
+  grid-column: 1 / -1 !important;
+  grid-row: 2 !important;
+  width: 100% !important;
+  max-width: 100vw !important;
+  background: #701424 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 0 1rem !important;
+  border-top: none !important;
+  box-shadow: 0 4px 15px rgba(112, 20, 36, 0.2) !important;
+  overflow-x: auto !important;
+  scrollbar-width: none !important;
+}
+
+.header__inline-menu .list-menu--inline {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 0.4rem !important;
+  align-items: center !important;
+  justify-content: center !important;
+  white-space: nowrap !important;
+  list-style: none !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+.header__inline-menu .header__menu-item {
+  color: #FAF6F2 !important;
+  font-size: 1.15rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.03em !important;
+  text-transform: capitalize !important;
+  padding: 0.75rem 0.85rem !important;
+  text-decoration: none !important;
+  position: relative !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.35rem !important;
+  transition: all 0.25s ease !important;
+}
+
+
+
+/* Perfect Fit for CaratLane Navigation Bar */
+.header--middle-left .header__inline-menu {
+  grid-column: 1 / -1 !important;
+  grid-row: 2 !important;
+  width: 100vw !important;
+  margin-left: calc(-50vw + 50%) !important;
+  margin-right: calc(-50vw + 50%) !important;
+  background: #701424 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 0 !important;
+  box-shadow: 0 4px 15px rgba(112, 20, 36, 0.2) !important;
+  overflow-x: auto !important;
+  scrollbar-width: none !important;
+}
+
+.header__inline-menu .list-menu--inline {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 0.15rem !important;
+  align-items: center !important;
+  justify-content: center !important;
+  white-space: nowrap !important;
+  list-style: none !important;
+  margin: 0 auto !important;
+  padding: 0 1rem !important;
+}
+
+.header__inline-menu .header__menu-item {
+  color: #FAF6F2 !important;
+  font-size: 1.12rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  text-transform: capitalize !important;
+  padding: 0.75rem 0.65rem !important;
+  text-decoration: none !important;
+  position: relative !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.25rem !important;
+  transition: all 0.25s ease !important;
+}
+
+
+
+/* ==========================================================================
+   CARATLANE BULLETPROOF HOVER & FULL-WIDTH MEGA MENU
+   ========================================================================== */
+.header-wrapper {
+  position: relative !important;
+}
+
+header-menu,
+.header__inline-menu,
+.header__inline-menu li,
+details.mega-menu {
+  position: static !important;
+}
+
+.mega-menu__content.sarlaxmi-mega-menu {
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  top: 100% !important;
+  width: 100% !important;
+  background: #FFFFFF !important;
+  border-top: 1px solid #ECE7E1 !important;
+  border-bottom: 3px solid #701424 !important;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12) !important;
+  z-index: 99999999 !important;
+  transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease !important;
+}
+
+.header__inline-menu li:hover .mega-menu__content.sarlaxmi-mega-menu,
+header-menu:hover .mega-menu__content.sarlaxmi-mega-menu,
+details.mega-menu[open] .mega-menu__content.sarlaxmi-mega-menu {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  transform: translateY(0) !important;
+}
+
+
+
+/* ==========================================================================
+   CARATLANE MOBILE LUXURY RESPONSIVENESS (< 990px)
+   ========================================================================== */
+@media screen and (max-width: 989px) {
+  .cl-utility-pill,
+  .cl-pincode-block,
+  .cl-lang-pill,
+  .sarlaxmi-header-search-wrap,
+  .sarlaxmi-top-right {
+    display: none !important;
+  }
+
+  .sarlaxmi-top-bar {
+    padding: 5px 0 !important;
+    font-size: 11px !important;
+  }
+
+  .sarlaxmi-top-bar-inner {
+    padding: 0 12px !important;
+    justify-content: center !important;
+    text-align: center !important;
+  }
+
+  .header--middle-left {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    padding: 8px 12px 0 !important;
+  }
+
+  .header--middle-left .header__heading-link {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    width: 100% !important;
+  }
+
+  .sarlaxmi-official-logo-img {
+    height: 38px !important;
+    width: auto !important;
+  }
+
+  .header--middle-left .header__icons {
+    position: absolute !important;
+    right: 12px !important;
+    top: 14px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+
+  .header__icon {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .header__icon svg {
+    width: 19px !important;
+    height: 19px !important;
+  }
+
+  /* Smooth horizontal scrollable category pills on mobile */
+  .header--middle-left .header__inline-menu {
+    display: flex !important;
+    width: 100vw !important;
+    margin-left: -12px !important;
+    margin-right: -12px !important;
+    margin-top: 10px !important;
+    background: #701424 !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+    padding: 6px 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  .header--middle-left .header__inline-menu::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .header__inline-menu .list-menu--inline {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+    justify-content: flex-start !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .header__inline-menu .header__menu-item {
+    font-size: 11.5px !important;
+    padding: 5px 12px !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-radius: 20px !important;
+    color: #FFFFFF !important;
+    white-space: nowrap !important;
+  }
+
+  /* Don't open desktop mega dropdowns on touch scroll */
+  .mega-menu__content.sarlaxmi-mega-menu {
+    display: none !important;
+  }
+}
+

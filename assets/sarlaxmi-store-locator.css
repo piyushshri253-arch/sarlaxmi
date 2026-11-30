@@ -1,0 +1,233 @@
+/* ==========================================================================
+   SARLAXMI STORE LOCATOR BANNER (Clean Split Video Locator)
+   ========================================================================== */
+
+.sarlaxmi-store-locator-section {
+  padding-top: 2rem;
+  padding-bottom: 2.5rem;
+}
+
+/* --- Main Store Card --- */
+.sarlaxmi-store-card {
+  display: flex;
+  background: #FFF4ED;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(198, 154, 87, 0.3);
+  min-height: 340px;
+}
+
+/* Left Media Container */
+.sarlaxmi-store-card__media {
+  flex: 0 0 50%;
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+  background: #1A0D11;
+}
+
+.sarlaxmi-store-card__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sarlaxmi-store-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Right Content Container */
+.sarlaxmi-store-card__content {
+  flex: 0 0 50%;
+  background: #FFF4ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3.5rem 3.5rem;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.sarlaxmi-store-card__inner {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.8rem;
+}
+
+.sarlaxmi-store-card__heading {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: clamp(1.9rem, 2.3vw, 2.4rem);
+  font-weight: 700;
+  color: #381522;
+  line-height: 1.28;
+  margin: 0;
+  text-align: center;
+  letter-spacing: -0.015em;
+}
+
+/* Search Bar (Pill) */
+.sarlaxmi-store-search-form {
+  width: 100%;
+  margin: 0;
+}
+
+.sarlaxmi-store-search-bar {
+  display: flex;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: 40px;
+  padding: 0.35rem 0.5rem 0.35rem 1.15rem;
+  border: 1.5px solid rgba(198, 154, 87, 0.35);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  transition: all 0.25s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.sarlaxmi-store-search-bar:focus-within {
+  border-color: #701424;
+  box-shadow: 0 6px 22px rgba(112, 20, 36, 0.12);
+}
+
+.sarlaxmi-store-search-icon {
+  color: #4A1525;
+  display: flex;
+  align-items: center;
+  margin-right: 0.65rem;
+  flex-shrink: 0;
+}
+
+.sarlaxmi-store-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.25rem;
+  color: #2D2426;
+  min-width: 0;
+  padding: 0.45rem 0;
+}
+
+.sarlaxmi-store-search-input::placeholder {
+  color: #8C807C;
+}
+
+.sarlaxmi-store-search-btn {
+  background: transparent;
+  border: none;
+  color: #DE5738;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  padding: 0.45rem 0.85rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.sarlaxmi-store-search-btn:hover {
+  color: #701424;
+}
+
+/* Store Result Card (Hidden by default, shown on search) */
+.sarlaxmi-store-result {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  border: 1px solid rgba(198, 154, 87, 0.3);
+  width: 100%;
+  box-sizing: border-box;
+  text-align: left;
+  gap: 0.75rem;
+  animation: sarlaxmiFadeIn 0.3s ease forwards;
+}
+
+.sarlaxmi-store-result.is-visible {
+  display: flex;
+}
+
+@keyframes sarlaxmiFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sarlaxmi-store-result__icon {
+  color: #701424;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sarlaxmi-store-result__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.sarlaxmi-store-result__name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #261017;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sarlaxmi-store-result__meta {
+  font-size: 1.05rem;
+  color: #7A6F6C;
+}
+
+.sarlaxmi-store-result__action {
+  color: #701424;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.sarlaxmi-store-result__action:hover {
+  color: #DE5738;
+}
+
+/* --- Responsive Adjustments --- */
+@media screen and (max-width: 860px) {
+  .sarlaxmi-store-card {
+    flex-direction: column;
+  }
+
+  .sarlaxmi-store-card__media {
+    flex: 0 0 auto;
+    min-height: 250px;
+    height: 260px;
+  }
+
+  .sarlaxmi-store-card__content {
+    flex: 0 0 auto;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .sarlaxmi-store-card__heading {
+    font-size: 1.8rem;
+  }
+}

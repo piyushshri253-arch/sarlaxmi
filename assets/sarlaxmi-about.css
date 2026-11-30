@@ -1,0 +1,313 @@
+/* ==========================================================================
+   SARLAXMI LUXURY ABOUT US PAGE STYLES
+   ========================================================================== */
+
+.sarlaxmi-about {
+  background: #FAF6F2;
+  color: #2D2326;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow: hidden;
+}
+
+.sarlaxmi-about .page-width {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* 1. Hero Banner */
+.sarlaxmi-about__hero {
+  background: linear-gradient(135deg, #1C050B 0%, #350A14 60%, #160408 100%);
+  color: #FFFFFF;
+  text-align: center;
+  padding: 5rem 1.5rem 4.5rem;
+  position: relative;
+  border-bottom: 2px solid rgba(198, 154, 87, 0.3);
+}
+
+.sarlaxmi-about__eyebrow {
+  display: inline-block;
+  color: #E2BC82;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.sarlaxmi-about__heading {
+  font-family: 'Century Gothic', -apple-system, BlinkMacSystemFont, "Playfair Display", Georgia, serif;
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: #FFFBF8;
+  max-width: 820px;
+  margin: 0 auto 1.25rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.sarlaxmi-about__subheading {
+  font-size: 1.15rem;
+  color: #D3C3C6;
+  max-width: 680px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* 2. Founder's Note Section */
+.sarlaxmi-about__founder-section {
+  padding: 5rem 0;
+  background: #FFFDFB;
+}
+
+.sarlaxmi-about__founder-grid {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* Media Frame */
+.sarlaxmi-about__media {
+  position: relative;
+}
+
+.sarlaxmi-about__media-frame {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 48px rgba(112, 20, 36, 0.14);
+  border: 1.5px solid rgba(198, 154, 87, 0.4);
+  background: #1C080E;
+}
+
+.sarlaxmi-about__img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sarlaxmi-about__media-frame:hover .sarlaxmi-about__img {
+  transform: scale(1.04);
+}
+
+.sarlaxmi-about__media-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: rgba(28, 5, 11, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  border: 1px solid rgba(198, 154, 87, 0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+.sarlaxmi-about__media-badge .badge-title {
+  color: #E2BC82;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.sarlaxmi-about__media-badge .badge-sub {
+  color: #FFFFFF;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+/* Content */
+.sarlaxmi-about__content {
+  display: flex;
+  flex-direction: column;
+}
+
+.sarlaxmi-about__label {
+  color: #701424;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.sarlaxmi-about__quote-title {
+  font-family: Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 600;
+  color: #1F070C;
+  line-height: 1.35;
+  margin: 0 0 1.75rem 0;
+  font-style: italic;
+  position: relative;
+}
+
+.sarlaxmi-about__body {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #4A3C3F;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.sarlaxmi-about__highlight {
+  background: #FAF0E6;
+  border-left: 4px solid #701424;
+  padding: 1rem 1.25rem;
+  border-radius: 0 10px 10px 0;
+  font-weight: 500;
+  color: #2D141A;
+}
+
+.sarlaxmi-about__signature {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(112, 20, 36, 0.15);
+}
+
+.sarlaxmi-about__sign-name {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #701424;
+  letter-spacing: -0.01em;
+}
+
+.sarlaxmi-about__sign-role {
+  font-size: 0.9rem;
+  color: #8C7C80;
+  margin-top: 3px;
+}
+
+/* 3. Pillars Grid */
+.sarlaxmi-about__pillars {
+  padding: 5rem 0;
+  background: #FAF5F0;
+  border-top: 1px solid rgba(198, 154, 87, 0.2);
+  border-bottom: 1px solid rgba(198, 154, 87, 0.2);
+}
+
+.sarlaxmi-about__pillars-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.sarlaxmi-about__pillars-title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #1F070C;
+  margin: 0.5rem 0 0;
+}
+
+.sarlaxmi-about__pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.sarlaxmi-pillar-card {
+  background: #FFFFFF;
+  padding: 2.25rem 1.75rem;
+  border-radius: 18px;
+  border: 1.5px solid rgba(112, 20, 36, 0.12);
+  box-shadow: 0 8px 24px rgba(112, 20, 36, 0.05);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.sarlaxmi-pillar-card:hover {
+  transform: translateY(-6px);
+  border-color: #701424;
+  box-shadow: 0 16px 36px rgba(112, 20, 36, 0.14);
+}
+
+.sarlaxmi-pillar-card__num {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #C69A57;
+  font-family: 'Century Gothic', -apple-system, sans-serif;
+  margin-bottom: 1rem;
+}
+
+.sarlaxmi-pillar-card__title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1F070C;
+  margin: 0 0 0.85rem 0;
+  line-height: 1.35;
+}
+
+.sarlaxmi-pillar-card__text {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #605054;
+  margin: 0;
+}
+
+/* 4. Call to Action */
+.sarlaxmi-about__cta {
+  background: linear-gradient(135deg, #701424 0%, #4D0E19 100%);
+  color: #FFFFFF;
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.sarlaxmi-about__cta-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0 0 0.5rem 0;
+}
+
+.sarlaxmi-about__cta-sub {
+  font-size: 1.05rem;
+  color: #E2BC82;
+  margin: 0 0 2rem 0;
+}
+
+.sarlaxmi-about__cta-btn {
+  display: inline-block;
+  background: #FFFBF8;
+  color: #701424;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 0.9rem 2.2rem;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  border: 1.5px solid #E2BC82;
+}
+
+.sarlaxmi-about__cta-btn:hover {
+  background: #E2BC82;
+  color: #1C050B;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* Responsive */
+@media screen and (max-width: 989px) {
+  .sarlaxmi-about__founder-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .sarlaxmi-about__pillars-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .sarlaxmi-about__heading {
+    font-size: 2.1rem;
+  }
+}
